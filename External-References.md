@@ -1,8 +1,0 @@
-+	[Postman Scripting](https://www.getpostman.com/docs/v6/postman/scripts/intro_to_scripts)
-+	[Postman Dynamic Variables](https://www.getpostman.com/docs/v6/postman/environments_and_globals/variables#dynamic-variables)
-+	[Postman Environment Variables](https://medium.com/@codebyjeff/using-postman-environment-variables-auth-token-ea9c4fe9d3d7)
-+	[Postman Reusable Function Storage in Global Variable](https://github.com/postmanlabs/postman-app-support/issues/882#issuecomment-411299244)
-+	[AAD Client Assertion (JWT) for Access (Bearer) Token Guide](https://docs.microsoft.com/en-us/azure/architecture/multitenant-identity/client-assertion)
-+	[Client Assertion (JWT) for Access (Bearer) Token with Postman](https://medium.com/adobetech/using-postman-for-jwt-authentication-on-adobe-in-7573428ffe7f) 
-+	[JWT Authentication with Postman](https://developer.sallinggroup.com/api-reference#guides-jwt-authentication-in-postman) 
-+	[JsRsaSign Usage Tutorial](https://github.com/kjur/jsrsasign/wiki/Tutorial-for-JWS-generation)
