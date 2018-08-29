@@ -6,40 +6,56 @@
 # Initialization
 1. Open Postman, click drop-down triangle at top left corner.
 ![](https://github.com/MsaasAPI/API/blob/master/Postman/Images/001.png)
-2. Select "Environment" option to create a new [environment](https://www.getpostman.com/docs/v6/postman/environments_and_globals/manage_environments), which is a placeholder for key-value pairs.
+
+2. Select **Environment** to create a new [environment](https://www.getpostman.com/docs/v6/postman/environments_and_globals/manage_environments), which is a placeholder for key-value pairs.
 ![](https://github.com/MsaasAPI/API/blob/master/Postman/Images/002.png)
+
 3. Name the new environment (say, "Msaas Api Dev"). Click Add button.
 ![](https://github.com/MsaasAPI/API/blob/master/Postman/Images/003.png)
-4. Click "X" to dismiss the dialog (or simply press "Esc" key).
-![](https://github.com/MsaasAPI/API/blob/master/Postman/Images/004.png)
-5. Click [Import](https://www.getpostman.com/docs/v6/postman/collections/sharing_collections) button at top left corner to import a tiny [collection](https://www.getpostman.com/collection) compiled by Microsoft.
-![](https://github.com/MsaasAPI/API/blob/master/Postman/Images/005.png)
-6. Click "Import From Link" tab.
-![](https://github.com/MsaasAPI/API/blob/master/Postman/Images/006.png)
-7. Supply Collection Link provided by Microsoft, and click "Import".
-![](https://github.com/MsaasAPI/API/blob/master/Postman/Images/007.png)
-8. Alternatively, if Collection is available in JSON string, click "Paste Raw Text" tab, paste entire JSON string in the text box, and click "Import".
-![](https://github.com/MsaasAPI/API/blob/master/Postman/Images/008.png)
-9. After import, we are ready to work with collection. If Postman sidebar does not already appear, click “Hide Sidebar” button at bottom left corner to toggle sidebar.
-![](https://github.com/MsaasAPI/API/blob/master/Postman/Images/009.png)
-10. Click "Collection" tab.
-![](https://github.com/MsaasAPI/API/blob/master/Postman/Images/010.png)
-11. Click "Msaas API" folder to show the content.
-![](https://github.com/MsaasAPI/API/blob/master/Postman/Images/011.png)
-12. Click "GET 000 Environment Initialization" [Request](https://www.getpostman.com/docs/v6/postman/sending_api_requests/requests).
-![](https://github.com/MsaasAPI/API/blob/master/Postman/Images/012.png)
-13. Click "[Pre-request Script](https://www.getpostman.com/docs/v6/postman/scripts/pre_request_scripts)" tab.
-![](https://github.com/MsaasAPI/API/blob/master/Postman/Images/013.png)
-14. Please have a look at the brief "README" section regarding the uses and fine prints of the scripts under this request. In a nutshell, the script in "Pre-request Script" tab is run for preparation before sending GET request to [JsRsaSign repository](http://kjur.github.io/jsrsasign/) for [JsRsaSign script](https://raw.githubusercontent.com/kjur/jsrsasign/master/jsrsasign-all-min.js), while the script in "[Tests](https://www.getpostman.com/docs/v6/postman/scripts/test_scripts)" tab is run afterwards for post-request processing and token request.
-![](https://github.com/MsaasAPI/API/blob/master/Postman/Images/014.png)
-15. Further scroll down and find the following fields ThumbPrint, ClientId, TenantId, PrivateKey, and SupportAreaPath (SAP). They require user input to the blank string placeholder (as shown in red boxes).
 
-<center>
+4. Click **X** symbol to dismiss the dialog (or simply press **Esc** key).
+![](https://github.com/MsaasAPI/API/blob/master/Postman/Images/004.png)
+
+5. Click **[Import](https://www.getpostman.com/docs/v6/postman/collections/sharing_collections)** button at top left corner to import the sample [collection](https://www.getpostman.com/collection) compiled by Microsoft.
+![](https://github.com/MsaasAPI/API/blob/master/Postman/Images/005.png)
+
+6. Click **Import From Link** tab.
+![](https://github.com/MsaasAPI/API/blob/master/Postman/Images/006.png)
+
+7. Supply Collection Link provided by Microsoft, and click **Import** button.
+![](https://github.com/MsaasAPI/API/blob/master/Postman/Images/007.png)
+
+8. Alternatively, if Collection is available in JSON string, click **Paste Raw Text** tab, paste entire JSON string in the text box, and click **Import** button.
+![](https://github.com/MsaasAPI/API/blob/master/Postman/Images/008.png)
+
+9. After import, we are ready to work with collection. If Postman sidebar does not already appear, click *Hide Sidebar* button at bottom left corner to toggle sidebar.
+![](https://github.com/MsaasAPI/API/blob/master/Postman/Images/009.png)
+
+10. Click **Collections** tab.
+![](https://github.com/MsaasAPI/API/blob/master/Postman/Images/010.png)
+
+11. Click **Msaas API** folder to show the content.
+![](https://github.com/MsaasAPI/API/blob/master/Postman/Images/011.png)
+
+12. Click **GET 000 Environment Initialization** [Request](https://www.getpostman.com/docs/v6/postman/sending_api_requests/requests).
+![](https://github.com/MsaasAPI/API/blob/master/Postman/Images/012.png)
+
+13. Click **[Pre-request Script](https://www.getpostman.com/docs/v6/postman/scripts/pre_request_scripts)** tab.
+![](https://github.com/MsaasAPI/API/blob/master/Postman/Images/013.png)
+
+14. Please have a look at the brief *README* section regarding the uses and fine prints of the scripts under this request. In a nutshell, the script in **Pre-request Script** tab is run for preparation before sending GET request to [JsRsaSign repository](http://kjur.github.io/jsrsasign/) for [JsRsaSign script](https://raw.githubusercontent.com/kjur/jsrsasign/master/jsrsasign-all-min.js), while the script in **[Tests](https://www.getpostman.com/docs/v6/postman/scripts/test_scripts)** tab is run afterwards for post-request processing and token request.
+![](https://github.com/MsaasAPI/API/blob/master/Postman/Images/014.png)
+
+15. Further scroll down and find the following fields *ThumbPrint*, *ClientId*, *TenantId*, *PrivateKey*, and *SupportAreaPath* (SAP). The placeholders shown in red boxes below require user input.
+![](https://github.com/MsaasAPI/API/blob/master/Postman/Images/015.png)
 
 Attribute | Comment
 --------- | -------
-ThumbPrint | the public key certificate (*.cer) thumbprint, which may be retrieved in MMC in Windows OS
-ClientId | Client ID or App ID, which shall be provided by Microsoft
+ThumbPrint | The public key certificate (*.cer) thumbprint the partner provided to Microsoft
+ClientId | Client ID (aka App/Application ID) shall be provided by Microsoft
+TenantId | [Tenant](https://docs.microsoft.com/en-us/previous-versions/azure/azure-services/jj573650(v=azure.100)#what-is-an-azure-ad-tenant) refers to Azure Stack for our purpose, whose Tenant ID shall be provided by Microsoft
 PrivateKey | The private key string of the private key certificate (*.pem) which the user/partner securely keeps
+SupportAreaPath | The routing parameter used to direct request to Azure Stack team
 
-</center>
+16. Go to Menu bar > **View** > **Show Postman Console** to open Postman Console.
+![](https://github.com/MsaasAPI/API/blob/master/Postman/Images/016.png)
