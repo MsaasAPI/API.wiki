@@ -12,7 +12,7 @@
 ![](https://github.com/MsaasAPI/API/blob/master/Postman/Images/003.png)
 4. Click "X" to dismiss the dialog (or simply press “Esc” key).
 ![](https://github.com/MsaasAPI/API/blob/master/Postman/Images/004.png)
-5. Click Import button at top left corner.
+5. Click [Import](https://www.getpostman.com/docs/v6/postman/collections/sharing_collections) button at top left corner to import [collection](https://www.getpostman.com/collection) compiled by Microsoft.
 ![](https://github.com/MsaasAPI/API/blob/master/Postman/Images/005.png)
 6. Click "Import From Link" tab.
 ![](https://github.com/MsaasAPI/API/blob/master/Postman/Images/006.png)
@@ -24,3 +24,5 @@
 ![](https://github.com/MsaasAPI/API/blob/master/Postman/Images/009.png)
 10. Click “Collection” tab.
 ![](https://github.com/MsaasAPI/API/blob/master/Postman/Images/010.png)
+11. Click “Msaas API” folder to show the content.
+![](https://github.com/MsaasAPI/API/blob/master/Postman/Images/011.png)
