@@ -14,3 +14,5 @@
 ![](https://github.com/MsaasAPI/API/blob/master/Postman/Images/004.png)
 5. Click Import button at top left corner.
 ![](https://github.com/MsaasAPI/API/blob/master/Postman/Images/005.png)
+6. Click "Import From Link" tab.
+![](https://github.com/MsaasAPI/API/blob/master/Postman/Images/006.png)
