@@ -6,5 +6,8 @@
 # INITIALIZATION
 1. Open Postman, click drop-down triangle at top left corner.
 ![](https://github.com/MsaasAPI/API/blob/master/Postman/Images/001.png)
-2. Select "Environment" option.
+2. Select "Environment" option to create a new [environment](https://www.getpostman.com/docs/v6/postman/environments_and_globals/manage_environments), which is a placeholder for key-value pairs.
 ![](https://github.com/MsaasAPI/API/blob/master/Postman/Images/002.png)
+3. Name the new environment (say, “Msaas Api Dev”). Click Add button.
+![](https://github.com/MsaasAPI/API/blob/master/Postman/Images/003.png)
+4. 
