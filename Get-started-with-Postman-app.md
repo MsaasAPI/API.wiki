@@ -5,4 +5,6 @@
 
 # INITIALIZATION
 1. Open Postman, click drop-down triangle at top left corner.
-![](C:\Users\Public\Documents\Projects\Postman\Github\001.png)
+![](https://github.com/MsaasAPI/API/blob/master/Postman/Images/001.png)
+2. Select "Environment" option.
+![](https://github.com/MsaasAPI/API/blob/master/Postman/Images/002.png)
