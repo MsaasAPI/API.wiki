@@ -33,4 +33,13 @@
 14. Please have a look at the brief "README" section regarding the uses and fine prints of the scripts under this request. In a nutshell, the script in "Pre-request Script" tab is run for preparation before sending GET request to [JsRsaSign repository](http://kjur.github.io/jsrsasign/) for [JsRsaSign script](https://raw.githubusercontent.com/kjur/jsrsasign/master/jsrsasign-all-min.js), while the script in "[Tests](https://www.getpostman.com/docs/v6/postman/scripts/test_scripts)" tab is run afterwards for post-request processing and token request.
 ![](https://github.com/MsaasAPI/API/blob/master/Postman/Images/014.png)
 15. Further scroll down and find the following fields ThumbPrint, ClientId, TenantId, PrivateKey, and SupportAreaPath (SAP). They require user input to the blank string placeholder (as shown in red boxes).
-![](https://github.com/MsaasAPI/API/blob/master/Postman/Images/015.png)
+
+<center>
+
+Attribute | Comment
+--------- | -------
+ThumbPrint | the public key certificate (*.cer) thumbprint, which may be retrieved in MMC in Windows OS
+ClientId | Client ID or App ID, which shall be provided by Microsoft
+PrivateKey | The private key string of the private key certificate (*.pem) which the user/partner securely keeps
+
+</center>
