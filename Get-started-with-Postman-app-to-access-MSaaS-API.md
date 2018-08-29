@@ -20,3 +20,7 @@
 ![](https://github.com/MsaasAPI/API/blob/master/Postman/Images/007.png)
 8. Alternatively, if Collection is available in JSON string, click "Paste Raw Text" tab, paste entire JSON string in the text box, and click “Import”.
 ![](https://github.com/MsaasAPI/API/blob/master/Postman/Images/008.png)
+9. After import, we are ready to work with collection. If Postman sidebar does not already appear, click “Hide Sidebar” button at bottom left corner to toggle sidebar.
+![](https://github.com/MsaasAPI/API/blob/master/Postman/Images/009.png)
+10. Click “Collection” tab.
+![](https://github.com/MsaasAPI/API/blob/master/Postman/Images/010.png)
