@@ -30,5 +30,7 @@
 ![](https://github.com/MsaasAPI/API/blob/master/Postman/Images/012.png)
 13. Click "[Pre-request Script](https://www.getpostman.com/docs/v6/postman/scripts/pre_request_scripts)" tab.
 ![](https://github.com/MsaasAPI/API/blob/master/Postman/Images/013.png)
-14. Please have a look at the brief "README" section regarding the uses and fine prints of the scripts under this request. In a nutshell, the script in "Pre-request Script" tab is run for preparation before sending GET request to [JsRsaSign repository](https://raw.githubusercontent.com/kjur/jsrsasign/master/jsrsasign-all-min.js) for JsRsaSign script, while the script in "[Tests](https://www.getpostman.com/docs/v6/postman/scripts/test_scripts)" tab is run afterwards for post-request processing and token request.
+14. Please have a look at the brief "README" section regarding the uses and fine prints of the scripts under this request. In a nutshell, the script in "Pre-request Script" tab is run for preparation before sending GET request to [JsRsaSign repository](http://kjur.github.io/jsrsasign/) for [JsRsaSign script](https://raw.githubusercontent.com/kjur/jsrsasign/master/jsrsasign-all-min.js), while the script in "[Tests](https://www.getpostman.com/docs/v6/postman/scripts/test_scripts)" tab is run afterwards for post-request processing and token request.
 ![](https://github.com/MsaasAPI/API/blob/master/Postman/Images/014.png)
+15. Further scroll down and find the following fields ThumbPrint, ClientId, TenantId, PrivateKey, and SupportAreaPath (SAP). They require user input to the blank string placeholder (as shown in red boxes).
+![](https://github.com/MsaasAPI/API/blob/master/Postman/Images/015.png)
