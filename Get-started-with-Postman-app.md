@@ -10,4 +10,7 @@
 ![](https://github.com/MsaasAPI/API/blob/master/Postman/Images/002.png)
 3. Name the new environment (say, “Msaas Api Dev”). Click Add button.
 ![](https://github.com/MsaasAPI/API/blob/master/Postman/Images/003.png)
-4. 
+4. Click "X" to dismiss the dialog (or simply press “Esc” key).
+![](https://github.com/MsaasAPI/API/blob/master/Postman/Images/004.png)
+5. Click Import button at top left corner.
+![](https://github.com/MsaasAPI/API/blob/master/Postman/Images/005.png)
