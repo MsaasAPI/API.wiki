@@ -16,3 +16,7 @@
 ![](https://github.com/MsaasAPI/API/blob/master/Postman/Images/005.png)
 6. Click "Import From Link" tab.
 ![](https://github.com/MsaasAPI/API/blob/master/Postman/Images/006.png)
+7. Supply Collection Link provided by Microsoft, and click “Import”.
+![](https://github.com/MsaasAPI/API/blob/master/Postman/Images/007.png)
+8. Alternatively, if Collection is available in JSON string, click "Paste Raw Text" tab, paste entire JSON string in the text box, and click “Import”.
+![](https://github.com/MsaasAPI/API/blob/master/Postman/Images/008.png)
