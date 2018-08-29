@@ -57,5 +57,11 @@ TenantId | [Tenant](https://docs.microsoft.com/en-us/previous-versions/azure/azu
 PrivateKey | The private key string of the private key certificate (*.pem) which the user/partner securely keeps
 SupportAreaPath | The routing parameter used to direct request to Azure Stack team
 
-16. Go to Menu bar > **View** > **Show Postman Console** to open Postman Console.
+16. *(optional)* Go to Menu bar > **View** > **Show Postman Console** to open [Postman Console](http://blog.getpostman.com/2016/08/26/the-postman-console/).
 ![](https://github.com/MsaasAPI/API/blob/master/Postman/Images/016.png)
+
+17. *(optional)* Verify console is launched and ready.
+![](https://github.com/MsaasAPI/API/blob/master/Postman/Images/017.png)
+
+18. *(optional)* If clicking the eye symbol at top right corner, we can examine the existing [Global and Environment variables](https://www.getpostman.com/docs/v6/postman/environments_and_globals/variables).
+![](https://github.com/MsaasAPI/API/blob/master/Postman/Images/018.png)
