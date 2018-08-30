@@ -138,9 +138,9 @@ Signature is the digital signature computed by passing *header.claims* as input 
 
 5. Acquired access token (valid for one hour) was immediately persisted as Environment variable for later uses. Always take great care of the Bearer Tokens since whoever with this token has the same access as the intended user/partner to the MSaaS API. For details, see [this](https://docs.microsoft.com/en-us/azure/active-directory/develop/v1-id-and-access-tokens#types-of-tokens) and [this](https://tools.ietf.org/html/rfc6750#section-5).
 
-6. The third request, with the access token, created a new case and obtained its case number.
+6. The third request, with the access token, created a [new case](https://msegksdev.trafficmanager.net/swagger/ui/index?sapId=2e12ea69-0884-9b66-8431-13094bcbe81e#!/Cases/Cases_CreateCase) and obtained its case number.
 ![](https://github.com/MsaasAPI/API/blob/master/Postman/Images/027.png)
 
-7. The fourth request, with the access token and new case number, retrieved the case JSON of the same.
+7. The fourth request, with the access token and new case number, retrieved the [case JSON](https://msegksdev.trafficmanager.net/swagger/ui/index?sapId=2e12ea69-0884-9b66-8431-13094bcbe81e#!/Cases/Cases_GetCaseByCaseNumber) of the same.
 ![](https://github.com/MsaasAPI/API/blob/master/Postman/Images/028.png)
 
