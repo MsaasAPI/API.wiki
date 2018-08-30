@@ -136,3 +136,11 @@ Signature is the digital signature computed by passing *header.claims* as input 
 4. Second request acquired the [access token](https://docs.microsoft.com/en-us/azure/active-directory/develop/v1-id-and-access-tokens) in the form of *[Bearer Token](https://tools.ietf.org/html/rfc6750)* by submitting the JWT as *[Client Assertion](https://tools.ietf.org/html/rfc7521)* along with [other payload parameters](https://docs.microsoft.com/en-us/azure/architecture/multitenant-identity/client-assertion) to Authorization Server *(login.microsoftonline.com/ [tenant id] /oauth2/token)*. Note that a. This is a POST request instead of GET, and b. The access token is also in the form of JWT *(header.claims.signature)*, but this time the Authorization Server is the issuer and signer.
 ![](https://github.com/MsaasAPI/API/blob/master/Postman/Images/026.png)
 
+5. Acquired access token (valid for one hour) was immediately persisted as Environment variable for later uses. Always take great care of the Bearer Tokens since whoever with this token has the same access as the intended user/partner to the MSaaS API. For details, see [this](https://docs.microsoft.com/en-us/azure/active-directory/develop/v1-id-and-access-tokens#types-of-tokens) and [this](https://tools.ietf.org/html/rfc6750#section-5).
+
+6. The third request, with the access token, created a new case and obtained its case number.
+![](https://github.com/MsaasAPI/API/blob/master/Postman/Images/027.png)
+
+7. The fourth request, with the access token and new case number, retrieved the case JSON of the same.
+![](https://github.com/MsaasAPI/API/blob/master/Postman/Images/028.png)
+
