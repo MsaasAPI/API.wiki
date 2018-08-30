@@ -133,4 +133,4 @@ Claims (aka *payload* of [JWS](https://tools.ietf.org/html/rfc7515)) are a base6
 ```
 Signature is the digital signature computed by passing *header.claims* as input along with the private key through the RSA-SHA256 algorithm. This signing process was carried out by JsRsaSign static method [KJUR.jws.JWS.sign()](https://kjur.github.io/jsrsasign/api/symbols/KJUR.jws.JWS.html#.sign). For technical specification, see [RFC7515 A.2](https://tools.ietf.org/html/rfc7515#appendix-A.2).
 
-4. Second request acquired the access token *([Bearer Token](https://docs.microsoft.com/en-us/azure/active-directory/develop/v1-id-and-access-tokens))* by submitting the JWT as *[Client Assertion](https://tools.ietf.org/html/rfc7521)* to Authorization Server.
+4. Second request acquired the [access token](https://docs.microsoft.com/en-us/azure/active-directory/develop/v1-id-and-access-tokens) in the form of *[Bearer Token](https://tools.ietf.org/html/rfc6750)* by submitting the JWT as *[Client Assertion](https://tools.ietf.org/html/rfc7521)* to Authorization Server.
