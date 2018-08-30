@@ -1,8 +1,17 @@
-# Prerequites
+# Contents
++ [Prerequisite](#prerequisite)  
++ [Create Environment](#create-environment)
++ [Import Collection](#import-collection)
++ [*(Optional)* Additional Preparations](#optional-additional-preparations)
++ [Script Execution](#script-execution)
++ [*(Optional)* Script Execution Walk-through](#optional-script-execution-walk-through)
+
+# Prerequisite
 + [Install Postman](https://www.getpostman.com/apps).
 + Obtain MSaaS API credentials (Tenant ID, App/Client ID, Support Area Path, Entitlement ID, etc) from Microsoft.
 + Prepare a self-signed SSL [certificate](https://blogs.msdn.microsoft.com/kaushal/2010/11/04/various-ssltls-certificate-file-typesextensions/) (in DEV and UAT). Keep private key (preferrably *.pem) and register public key with Microsoft. This may be created in [various ways](https://www.google.com/search?q=how+to+create+self-signed+certificate&oq=how+to+create+self-signed+certificate&aqs=chrome..69i57.10550j0j1&sourceid=chrome&ie=UTF-8), depending on the system and resources at hand.
 + *(optional)* Gain some familiarity with [Postman debugging tools](https://www.getpostman.com/docs/v6/postman/collection_runs/debugging_a_collection_run).
+
 
 # Create [Environment](https://www.getpostman.com/docs/v6/postman/environments_and_globals/manage_environments)
 1. Open Postman, click drop-down triangle at top left corner.
@@ -16,6 +25,7 @@
 
 4. Click **X** symbol to dismiss the dialog (or simply press **Esc** key).
 ![](https://github.com/MsaasAPI/API/blob/master/Postman/Images/004.png)
+
 
 # Import [Collection](https://www.getpostman.com/collection)
 1. Click **[Import](https://www.getpostman.com/docs/v6/postman/collections/sharing_collections)** button at top left corner to import the sample collection compiled by Microsoft.
@@ -59,7 +69,8 @@ TenantId | [Tenant](https://docs.microsoft.com/en-us/previous-versions/azure/azu
 PrivateKey | The private key string of the private key certificate (*.pem) which the user/partner securely keeps
 SupportAreaPath | The routing parameter used to direct request to Azure Stack team
 
-# *(Optional)* Optional Preparations
+
+# *(Optional)* Additional Preparations
 1. Go to Menu bar > **View** > **Show Postman Console** to open [Postman Console](http://blog.getpostman.com/2016/08/26/the-postman-console/).
 ![](https://github.com/MsaasAPI/API/blob/master/Postman/Images/016.png)
 
@@ -71,6 +82,7 @@ SupportAreaPath | The routing parameter used to direct request to Azure Stack te
 
 4. If Postman is newly installed, there is likely no variable on the list, as shown below. On the other hand, if there is any existing variable on the list, please note that they will be erased by this script execution.
 ![](https://github.com/MsaasAPI/API/blob/master/Postman/Images/019.png)
+
 
 # Script Execution
 1. If there is any existing variable(s), which should not be erased, please comment out the following two lines of code in **Pre-request Scripts** tab.
@@ -88,6 +100,7 @@ pm.environment.clear();
 
 4. Click the eye symbol at top right corner again to verify the Global and Environment variables are populated on the list.
 ![](https://github.com/MsaasAPI/API/blob/master/Postman/Images/023.png)
+
 
 # *(Optional)* Script Execution Walk-through
 1. Switch to Postman Console, and verify the existence of various transactions with [successful response status codes](https://developer.mozilla.org/en-US/docs/Web/HTTP/Status#Successful_responses) (200 for GET, 201 for POST, 204 for PATCH, etc).
