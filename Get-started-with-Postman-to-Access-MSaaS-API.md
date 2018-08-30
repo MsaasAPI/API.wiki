@@ -141,6 +141,6 @@ Signature is the digital signature computed by passing *header.claims* as input 
 6. The third request, with the access token, [created a new case](https://msegksdev.trafficmanager.net/swagger/ui/index?sapId=2e12ea69-0884-9b66-8431-13094bcbe81e#!/Cases/Cases_CreateCase) and obtained its case number.
 ![](https://github.com/MsaasAPI/API/blob/master/Postman/Images/027.png)
 
-7. The fourth request, with the access token and new case number, retrieved the [case JSON](https://msegksdev.trafficmanager.net/swagger/ui/index?sapId=2e12ea69-0884-9b66-8431-13094bcbe81e#!/Cases/Cases_GetCaseByCaseNumber) of the same.
+7. The fourth request, with the access token and new case number, [retrieved the case JSON](https://msegksdev.trafficmanager.net/swagger/ui/index?sapId=2e12ea69-0884-9b66-8431-13094bcbe81e#!/Cases/Cases_GetCaseByCaseNumber) of the same.
 ![](https://github.com/MsaasAPI/API/blob/master/Postman/Images/028.png)
 
