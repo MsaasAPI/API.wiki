@@ -11,11 +11,10 @@
 + [Postman Dynamic Variables](https://www.getpostman.com/docs/v6/postman/environments_and_globals/variables#dynamic-variables)
 + [Postman Environment Variables](https://medium.com/@codebyjeff/using-postman-environment-variables-auth-token-ea9c4fe9d3d7)
 + [Postman Environments](https://www.getpostman.com/docs/v6/postman/environments_and_globals/manage_environments)
-certificate-file-typesextensions/)
 + [Postman Pre-request Scripts](https://www.getpostman.com/docs/v6/postman/scripts/pre_request_scripts)
 + [Postman Requests](https://www.getpostman.com/docs/v6/postman/sending_api_requests/requests)
 + [Postman Responses](https://www.getpostman.com/docs/v6/postman/sending_api_requests/responses)
 + [Postman Reusable Function Storage in Global Variable](https://github.com/postmanlabs/postman-app-support/issues/882#issuecomment-411299244)
 + [Postman Scripting](https://www.getpostman.com/docs/v6/postman/scripts/intro_to_scripts)
 + [Postman Test Scripts](https://www.getpostman.com/docs/v6/postman/scripts/test_scripts)
-+ [SSL/TLS Certificate File Types/Extensions](https://blogs.msdn.microsoft.com/kaushal/2010/11/04/various-ssltls-
++ [SSL/TLS Certificate File Types/Extensions](https://blogs.msdn.microsoft.com/kaushal/2010/11/04/various-ssltls-certificate-file-typesextensions/)
