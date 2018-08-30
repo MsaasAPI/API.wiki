@@ -2,9 +2,9 @@
 + [Prerequisite](#prerequisite)  
 + [Create Environment](#create-environment)
 + [Import Collection](#import-collection)
-+ [*(Optional)* Additional Preparations](#optional-additional-preparations)
++ [*(optional)* Additional Preparations](#optional-additional-preparations)
 + [Script Execution](#script-execution)
-+ [*(Optional)* Script Execution Walk-through](#optional-script-execution-walk-through)
++ [*(optional)* Script Execution Walk-through](#optional-script-execution-walk-through)
 
 # PREREQUISITE
 + [Install Postman](https://www.getpostman.com/apps).
