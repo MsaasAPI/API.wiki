@@ -77,7 +77,7 @@ SupportAreaPath | The routing parameter used to direct request to Azure Stack te
 2. Verify console is launched and ready.
 ![](https://github.com/MsaasAPI/API/blob/master/Postman/Images/017.png)
 
-3. If clicking the eye symbol at top right corner, we can examine the existing [Global and Environment variables](https://www.getpostman.com/docs/v6/postman/environments_and_globals/variables).
+3. If clicking the [eye symbol](https://www.getpostman.com/docs/v6/postman/environments_and_globals/variables#quick-look-for-variables) at top right corner, we can examine the existing [Global and Environment variables](https://www.getpostman.com/docs/v6/postman/environments_and_globals/variables).
 ![](https://github.com/MsaasAPI/API/blob/master/Postman/Images/018.png)
 
 4. If Postman is newly installed, there is likely no variable on the list, as shown below. On the other hand, if there is any existing variable on the list, please note that they will be erased by this script execution.
