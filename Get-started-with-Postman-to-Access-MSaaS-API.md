@@ -1,4 +1,4 @@
-## Contents
+# CONTENTS
 + [Prerequisite](#prerequisite)  
 + [Create Environment](#create-environment)
 + [Import Collection](#import-collection)
@@ -130,3 +130,5 @@ Claims (aka payload of [JWS](https://tools.ietf.org/html/rfc7515)) are a base64U
         sub: [clientId]
     }
 ```
+For details on the above *Registered Claim Names*, see [RFC7519 Section 4](https://tools.ietf.org/html/rfc7519#section-4).
+Signature is the digital signature produced by combination of header, payload, and private key string by means of RSA-SHA256 algorithm. This signing process was carried out by JsRsaSign scripts.
