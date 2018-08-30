@@ -1,0 +1,1 @@
+1. Click Scenarios folder under Msaas API collection.
