@@ -59,7 +59,7 @@ TenantId | [Tenant](https://docs.microsoft.com/en-us/previous-versions/azure/azu
 PrivateKey | The private key string of the private key certificate (*.pem) which the user/partner securely keeps
 SupportAreaPath | The routing parameter used to direct request to Azure Stack team
 
-# *(Optional)* Optional Preparation
+# *(Optional)* Optional Preparations
 1. Go to Menu bar > **View** > **Show Postman Console** to open [Postman Console](http://blog.getpostman.com/2016/08/26/the-postman-console/).
 ![](https://github.com/MsaasAPI/API/blob/master/Postman/Images/016.png)
 
@@ -89,18 +89,16 @@ pm.environment.clear();
 4. Click the eye symbol at top right corner again to verify the Global and Environment variables are populated on the list.
 ![](https://github.com/MsaasAPI/API/blob/master/Postman/Images/023.png)
 
-# *(Optional)* Script Execution Walkthrough
-1. Steps 24-30 walk through all requests and associated offline processing under this script. 
-
-2. Switch to Postman Console, and verify the existence of various transactions with [successful response status codes](https://developer.mozilla.org/en-US/docs/Web/HTTP/Status#Successful_responses) (200 for GET, 201 for POST, 204 for PATCH, etc).
+# *(Optional)* Script Execution Walk-through
+1. Switch to Postman Console, and verify the existence of various transactions with [successful response status codes](https://developer.mozilla.org/en-US/docs/Web/HTTP/Status#Successful_responses) (200 for GET, 201 for POST, 204 for PATCH, etc).
 ![](https://github.com/MsaasAPI/API/blob/master/Postman/Images/024.png)
 
-3. First request acquired JsRsaSign script. The script was then compiled at once. **WARNING**: [eval()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/eval) is vulnerable to malicious scripts and [should be avoided if possible](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/eval#Do_not_ever_use_eval!). It is used here as [last resort suggested by Postman team](http://blog.getpostman.com/2015/09/29/writing-a-behaviour-driven-api-testing-environment-within-postman/) due to [Postman Sandbox](https://www.getpostman.com/docs/v6/postman/scripts/postman_sandbox)’s limitation on introducing dependencies.
+2. First request acquired JsRsaSign script. The script was then compiled at once. **WARNING**: [eval()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/eval) is vulnerable to malicious scripts and [should be avoided if possible](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/eval#Do_not_ever_use_eval!). It is used here as [last resort suggested by Postman team](http://blog.getpostman.com/2015/09/29/writing-a-behaviour-driven-api-testing-environment-within-postman/) due to [Postman Sandbox](https://www.getpostman.com/docs/v6/postman/scripts/postman_sandbox)’s limitation on introducing dependencies.
 ![](https://github.com/MsaasAPI/API/blob/master/Postman/Images/025.png)
 
-4. Equipped with JsRsaSign dependency, [JWT](https://tools.ietf.org/html/rfc7519) was synthesized in the form of *[header . claims . signature](https://tools.ietf.org/html/rfc7519#section-3.1)*, where:  
+3. Equipped with JsRsaSign dependency, [JWT](https://tools.ietf.org/html/rfc7519) was synthesized in the form of *[header . claims . signature](https://tools.ietf.org/html/rfc7519#section-3.1)*, where:  
 
-- Header is a base64Url-encoded string of:
+Header is a base64Url-encoded string of:
 ```
     { 
         alg: "RS256", 
@@ -108,9 +106,7 @@ pm.environment.clear();
         x5t: [thumbprint converted from hex to base64Url]
     }
 ```
-- Claims (aka payload of [JWS](https://tools.ietf.org/html/rfc7515)) are a base64Url-encoded string of:
-
-
+Claims (aka payload of [JWS](https://tools.ietf.org/html/rfc7515)) are a base64Url-encoded string of:
 ```
     { 
         aud: https://login.microsoftonline.com/ [tenantid] /oauth2/token
