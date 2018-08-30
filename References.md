@@ -6,6 +6,7 @@
 + [JavaScript Function eval()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/eval)
 + [JsRsaSign Usage Tutorial](https://github.com/kjur/jsrsasign/wiki/Tutorial-for-JWS-generation)
 + [JWT Authentication with Postman](https://developer.sallinggroup.com/api-reference#guides-jwt-authentication-in-postman) 
++ [MSaas API Swagger Documentation](https://msegksdev.trafficmanager.net/swagger/ui/index?sapId=2e12ea69-0884-9b66-8431-13094bcbe81e#!/Cases)
 + [Postman Collections](https://www.getpostman.com/collection)
 + [Postman Collection Sharing](https://www.getpostman.com/docs/v6/postman/collections/sharing_collections)
 + [Postman Console](http://blog.getpostman.com/2016/08/26/the-postman-console/)
