@@ -92,4 +92,26 @@ pm.environment.clear();
 25. First request acquired JsRsaSign script. The script was then compiled at once. **WARNING**: [eval()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/eval) is vulnerable to malicious scripts and [should be avoided if possible](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/eval#Do_not_ever_use_eval!). It is used here as [last resort suggested by Postman team](http://blog.getpostman.com/2015/09/29/writing-a-behaviour-driven-api-testing-environment-within-postman/) due to [Postman Sandbox](https://www.getpostman.com/docs/v6/postman/scripts/postman_sandbox)’s limitation on introducing dependencies.
 ![](https://github.com/MsaasAPI/API/blob/master/Postman/Images/025.png)
 
-26. Equipped with JsRsaSign dependency, JWT was synthesized in the form of *[header.claims.signature](https://tools.ietf.org/html/rfc7519#section-3.1)*, where:
+26. Equipped with JsRsaSign dependency, [JWT](https://tools.ietf.org/html/rfc7519) was synthesized in the form of *[header . claims . signature](https://tools.ietf.org/html/rfc7519#section-3.1)*, where:  
+
+- Header is a base64Url-encoded string of:
+```
+    { 
+        alg: "RS256", 
+        typ: "JWT", 
+        x5t: [thumbprint converted from hex to base64Url]
+    }
+```
+- Claims (aka payload of [JWS](https://tools.ietf.org/html/rfc7515)) are a base64Url-encoded string of:
+
+
+```
+    { 
+        aud: https://login.microsoftonline.com/ [tenantid] /oauth2/token
+        nbf: [current 10-digit POSIX timestamp]
+        exp: [near-future (say, 10 min from now) 10-digit POSIX timestamp]
+        jti: [Random GUID]
+        iss: [clientId]
+        sub: [clientId]
+    }
+```
