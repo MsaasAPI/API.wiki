@@ -133,8 +133,6 @@ Claims (aka *payload* of [JWS](https://tools.ietf.org/html/rfc7515)) are a base6
 ```
 Signature is the digital signature computed by passing *header.claims* as input along with the private key through the RSA-SHA256 algorithm. This signing process was carried out by JsRsaSign static method [KJUR.jws.JWS.sign()](https://kjur.github.io/jsrsasign/api/symbols/KJUR.jws.JWS.html#.sign). For technical specification, see [RFC7515 A.2](https://tools.ietf.org/html/rfc7515#appendix-A.2).
 
-4. Second request acquired the [access token](https://docs.microsoft.com/en-us/azure/active-directory/develop/v1-id-and-access-tokens) in the form of *[Bearer Token](https://tools.ietf.org/html/rfc6750)* by submitting the JWT as *[Client Assertion](https://tools.ietf.org/html/rfc7521)* along with [other payload parameters](https://docs.microsoft.com/en-us/azure/architecture/multitenant-identity/client-assertion) to Authorization Server *(login.microsoftonline.com/ [tenant id] /oauth2/token)*. Note that 
-    + This is a POST request instead of GET
-    + The access token is also in the form of JWT *(header.claims.signature)*, but this time the Authorization Server is the issuer and signer.
+4. Second request acquired the [access token](https://docs.microsoft.com/en-us/azure/active-directory/develop/v1-id-and-access-tokens) in the form of *[Bearer Token](https://tools.ietf.org/html/rfc6750)* by submitting the JWT as *[Client Assertion](https://tools.ietf.org/html/rfc7521)* along with [other payload parameters](https://docs.microsoft.com/en-us/azure/architecture/multitenant-identity/client-assertion) to Authorization Server *(login.microsoftonline.com/ [tenant id] /oauth2/token)*. Note that a. This is a POST request instead of GET, and b. The access token is also in the form of JWT *(header.claims.signature)*, but this time the Authorization Server is the issuer and signer.
 ![](https://github.com/MsaasAPI/API/blob/master/Postman/Images/026.png)
 
