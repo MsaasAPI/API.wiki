@@ -72,6 +72,15 @@ SupportAreaPath | The routing parameter used to direct request to Azure Stack te
 20. If there is any existing variable(s), which should not be erased, please comment out the following two lines of code in **Pre-request Scripts** tab.
 ![](https://github.com/MsaasAPI/API/blob/master/Postman/Images/020.png)
 ```
-pm.globals.clear(); // Wipe out global variables
-pm.environment.clear(); // Wipe out environment variables
+pm.globals.clear();
+pm.environment.clear();
 ```
+
+21. Click **Send** button to run the scripts.
+![](https://github.com/MsaasAPI/API/blob/master/Postman/Images/021.png)
+
+22. After execution, verify response Status is *200 OK*.
+![](https://github.com/MsaasAPI/API/blob/master/Postman/Images/022.png)
+
+23. Click the eye symbol at top right corner again to verify the Global and Environment variables are populated on the list.
+![](https://github.com/MsaasAPI/API/blob/master/Postman/Images/023.png)
