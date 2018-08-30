@@ -84,3 +84,6 @@ pm.environment.clear();
 
 23. Click the eye symbol at top right corner again to verify the Global and Environment variables are populated on the list.
 ![](https://github.com/MsaasAPI/API/blob/master/Postman/Images/023.png)
+
+24. *(optional)* Switch to Postman Console, and verify the existence of various transactions with [successful response status codes](https://developer.mozilla.org/en-US/docs/Web/HTTP/Status#Successful_responses) (200 for GET, 201 for POST, 204 for PATCH, etc).
+![](https://github.com/MsaasAPI/API/blob/master/Postman/Images/024.png)
