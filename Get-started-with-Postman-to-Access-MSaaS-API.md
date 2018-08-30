@@ -130,4 +130,4 @@ Claims (aka *payload* of [JWS](https://tools.ietf.org/html/rfc7515)) are a base6
         sub: [clientId]
     }
 ```
-Signature is the digital signature computed by passing *header.claims* as input along with the private key through the RSA-SHA256 algorithm. This signing process was carried out by [JsRsaSign](https://kjur.github.io/jsrsasign/api/symbols/KJUR.jws.JWS.html#.sign). For technical specification, see [RFC7515 A.2](https://tools.ietf.org/html/rfc7515#appendix-A.2).
+Signature is the digital signature computed by passing *header.claims* as input along with the private key through the RSA-SHA256 algorithm. This signing process was carried out by JsRsaSign's [KJUR.jws.JWS.sign()](https://kjur.github.io/jsrsasign/api/symbols/KJUR.jws.JWS.html#.sign). For technical specification, see [RFC7515 A.2](https://tools.ietf.org/html/rfc7515#appendix-A.2).
