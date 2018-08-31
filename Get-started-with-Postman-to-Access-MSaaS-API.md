@@ -40,8 +40,7 @@
 4. Alternatively, click **Paste Raw Text** tab, copy Collection script from [github repository](https://raw.githubusercontent.com/MsaasAPI/API/master/Postman/MsaasApiCollection.js), paste entire JSON string in the text box, and click **Import** button.
 ![](https://github.com/MsaasAPI/API/blob/master/Postman/Images/008.png)
 
-5. Or, consider accessing the shortcut below.
-[![Run in Postman](https://run.pstmn.io/button.svg)](https://app.getpostman.com/run-collection/5a1faa03bcf285871321)
+5. Or, consider [![Run in Postman](https://run.pstmn.io/button.svg)](https://app.getpostman.com/run-collection/5a1faa03bcf285871321)
 
 6. After import, we are ready to work with collection. If Postman sidebar does not already appear, click *Hide Sidebar* button at bottom left corner to toggle sidebar.
 ![](https://github.com/MsaasAPI/API/blob/master/Postman/Images/009.png)
