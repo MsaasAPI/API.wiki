@@ -4,6 +4,7 @@
 + [Client Assertion (JWT) for Access (Bearer) Token with Postman](https://medium.com/adobetech/using-postman-for-jwt-authentication-on-adobe-in-7573428ffe7f) 
 + [HTTP Response Status Codes](https://developer.mozilla.org/en-US/docs/Web/HTTP/Status)
 + [JavaScript Function eval()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/eval)
++ [JavaScript Sanitize HTML Tags](https://ourcodeworld.com/articles/read/376/how-to-strip-html-from-a-string-extract-only-text-content-in-javascript)
 + [JsRsaSign Usage Tutorial](https://github.com/kjur/jsrsasign/wiki/Tutorial-for-JWS-generation)
 + [JWT Authentication with Postman](https://developer.sallinggroup.com/api-reference#guides-jwt-authentication-in-postman) 
 + [MSaas API Swagger Documentation](https://msegksdev.trafficmanager.net/swagger/ui/index?sapId=2e12ea69-0884-9b66-8431-13094bcbe81e#!/Cases)
