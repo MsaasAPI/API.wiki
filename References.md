@@ -2,6 +2,7 @@
 + [AAD Tenant](https://docs.microsoft.com/en-us/previous-versions/azure/azure-services/jj573650(v=azure.100)#what-is-an-azure-ad-tenant)
 + [AAD Token Reference](https://docs.microsoft.com/en-us/azure/active-directory/develop/v1-id-and-access-tokens)
 + [Client Assertion (JWT) for Access (Bearer) Token with Postman](https://medium.com/adobetech/using-postman-for-jwt-authentication-on-adobe-in-7573428ffe7f) 
++ [HTML Tag Sanitation by REGEX Warnings](https://stackoverflow.com/questions/1732348/regex-match-open-tags-except-xhtml-self-contained-tags/1732454#1732454)
 + [HTTP Response Status Codes](https://developer.mozilla.org/en-US/docs/Web/HTTP/Status)
 + [JavaScript Function eval()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/eval)
 + [JavaScript Sanitize HTML Tags](https://ourcodeworld.com/articles/read/376/how-to-strip-html-from-a-string-extract-only-text-content-in-javascript)
