@@ -37,7 +37,7 @@
 3. Supply Collection Link provided by Microsoft, and click **Import** button.
 ![](https://github.com/MsaasAPI/API/blob/master/Postman/Images/007.png)
 
-4. Alternatively, if Collection is available in JSON string, click **Paste Raw Text** tab, paste entire JSON string in the text box, and click **Import** button.
+4. Alternatively, click **Paste Raw Text** tab, copy Collection script from [github repository](https://github.com/MsaasAPI/API/blob/master/Postman/MsaasApiCollection.js), paste entire JSON string in the text box, and click **Import** button.
 ![](https://github.com/MsaasAPI/API/blob/master/Postman/Images/008.png)
 
 5. After import, we are ready to work with collection. If Postman sidebar does not already appear, click *Hide Sidebar* button at bottom left corner to toggle sidebar.
