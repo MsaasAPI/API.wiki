@@ -104,6 +104,8 @@ pm.environment.clear();
 4. Click the eye symbol at top right corner again to verify the Global and Environment variables are populated on the list.
 ![](https://github.com/MsaasAPI/API/blob/master/Postman/Images/023.png)
 
+5. Now, we are ready to [run some scenarios](https://github.com/MsaasAPI/API/wiki/Run-Postman-Scenarios) against MSaaS API. The rest of article below is optional but informational.
+
 
 # *(optional)* SCRIPT EXECUTION WALK-THROUGH
 1. Switch to Postman Console, and verify the existence of various transactions with [successful response status codes](https://developer.mozilla.org/en-US/docs/Web/HTTP/Status#Successful_responses) (200 for GET, 201 for POST, 204 for PATCH, etc).
@@ -146,4 +148,3 @@ Signature is the digital signature computed by passing *header.claims* as input 
 
 7. The fourth request, with the access token and new case number, [retrieved the case JSON](https://msegksdev.trafficmanager.net/swagger/ui/index?sapId=2e12ea69-0884-9b66-8431-13094bcbe81e#!/Cases/Cases_GetCaseByCaseNumber) of the same.
 ![](https://github.com/MsaasAPI/API/blob/master/Postman/Images/028.png)
-
