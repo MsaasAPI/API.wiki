@@ -16,6 +16,7 @@
 4. Click **Partner Scenarios** folder under Msaas API collection.
 ![](https://github.com/MsaasAPI/API/blob/master/Postman/Images/029.PNG)
 
-5. Multiple requests can be found with numbering and naming very similar with those in Field Mapping spreadsheet.
+5. Multiple requests can be found with numbering and naming very similar with those in Field Mapping spreadsheet provided by Microsoft.
 ![](https://github.com/MsaasAPI/API/blob/master/Postman/Images/030.PNG)
 
+6. Click on GET Case request, and click Tests tab. The script under Tests tab parses returned case JSON and stores the extracted attributes (such as ParnterCaseReferenceIdGuid, DefaultCustomerIdGuid, NewestContactIdGuid, etc) as Environment variables for later use.
