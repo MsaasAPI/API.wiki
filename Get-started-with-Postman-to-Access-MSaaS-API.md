@@ -43,25 +43,27 @@
 5. Or, consider this shortcut:  
 [![Run in Postman](https://run.pstmn.io/button.svg)](https://app.getpostman.com/run-collection/5a1faa03bcf285871321)
 
-6. After import, we are ready to work with collection. If Postman sidebar does not already appear, click *Hide Sidebar* button at bottom left corner to toggle sidebar.
+6. For other potential approaches, see [this](https://www.getpostman.com/docs/v6/postman/collections/data_formats) or [this](https://www.getpostman.com/docs/v6/postman/collections/sharing_collections).
+
+7. After import, we are ready to work with collection. If Postman sidebar does not already appear, click *Hide Sidebar* button at bottom left corner to toggle sidebar.
 ![](https://github.com/MsaasAPI/API/blob/master/Postman/Images/009.png)
 
-7. Click **Collections** tab.
+8. Click **Collections** tab.
 ![](https://github.com/MsaasAPI/API/blob/master/Postman/Images/010.png)
 
-8. Click **Msaas API** folder to show the content.
+9. Click **Msaas API** folder to show the content.
 ![](https://github.com/MsaasAPI/API/blob/master/Postman/Images/011.png)
 
-9. Click **GET 000 Environment Initialization** [Request](https://www.getpostman.com/docs/v6/postman/sending_api_requests/requests).
+10. Click **GET 000 Environment Initialization** [Request](https://www.getpostman.com/docs/v6/postman/sending_api_requests/requests).
 ![](https://github.com/MsaasAPI/API/blob/master/Postman/Images/012.png)
 
-10. Click **[Pre-request Script](https://www.getpostman.com/docs/v6/postman/scripts/pre_request_scripts)** tab.
+11. Click **[Pre-request Script](https://www.getpostman.com/docs/v6/postman/scripts/pre_request_scripts)** tab.
 ![](https://github.com/MsaasAPI/API/blob/master/Postman/Images/013.png)
 
-11. Please have a look at the brief *README* section regarding the uses and fine prints of the scripts under this request. In a nutshell, the script in **Pre-request Script** tab is run for preparation before sending GET request to [JsRsaSign repository](http://kjur.github.io/jsrsasign/) for [JsRsaSign script](https://raw.githubusercontent.com/kjur/jsrsasign/master/jsrsasign-all-min.js), while the script in **[Tests](https://www.getpostman.com/docs/v6/postman/scripts/test_scripts)** tab is run afterwards for post-request processing and token request.
+12. Please have a look at the brief *README* section regarding the uses and fine prints of the scripts under this request. In a nutshell, the script in **Pre-request Script** tab is run for preparation before sending GET request to [JsRsaSign repository](http://kjur.github.io/jsrsasign/) for [JsRsaSign script](https://raw.githubusercontent.com/kjur/jsrsasign/master/jsrsasign-all-min.js), while the script in **[Tests](https://www.getpostman.com/docs/v6/postman/scripts/test_scripts)** tab is run afterwards for post-request processing and token request.
 ![](https://github.com/MsaasAPI/API/blob/master/Postman/Images/014.png)
 
-12. Further scroll down and find the following fields *ThumbPrint*, *ClientId*, *TenantId*, *PrivateKey*, and *SupportAreaPath* (SAP). The placeholders shown in red boxes below require user input.
+13. Further scroll down and find the following fields *ThumbPrint*, *ClientId*, *TenantId*, *PrivateKey*, and *SupportAreaPath* (SAP). The placeholders shown in red boxes below require user input.
 ![](https://github.com/MsaasAPI/API/blob/master/Postman/Images/015.png)
 
 Attribute | Comment
