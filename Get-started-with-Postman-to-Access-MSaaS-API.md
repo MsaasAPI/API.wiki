@@ -87,7 +87,7 @@ SupportAreaPath | The routing parameter used to direct request to Azure Stack te
 ![](https://github.com/MsaasAPI/API/blob/master/Postman/Images/019.png)
 
 
-# Script Execution
+# SCRIPT EXECUTION
 1. If there is any existing variable(s), which should not be erased, please comment out the following two lines of code in **Pre-request Scripts** tab.
 ![](https://github.com/MsaasAPI/API/blob/master/Postman/Images/020.png)
 ```
