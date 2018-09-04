@@ -1,11 +1,21 @@
 # PREREQUISITE
-+ Complete [Get started with Postman to Access MSaaS API](https://github.com/MsaasAPI/API/wiki/Get-started-with-Postman-to-Access-MSaaS-API).
++ [Get started with Postman to Access MSaaS API](https://github.com/MsaasAPI/API/wiki/Get-started-with-Postman-to-Access-MSaaS-API).
 + *(optional)* Gain some familiarity with [Postman debugging tools](https://www.getpostman.com/docs/v6/postman/collection_runs/debugging_a_collection_run).
 
 
 # CREATE [ENVIRONMENT](https://www.getpostman.com/docs/v6/postman/environments_and_globals/manage_environments)
+1. Launch Postman. If Postman sidebar does not already appear, click *Hide Sidebar* button at bottom left corner to toggle sidebar.
+![](https://github.com/MsaasAPI/API/blob/master/Postman/Images/009.png)
 
-1. Click **Partner Scenarios** folder under Msaas API collection.
+2. Click **Collections** tab.
+![](https://github.com/MsaasAPI/API/blob/master/Postman/Images/010.png)
+
+3. Click **Msaas API** folder to show the content.
+![](https://github.com/MsaasAPI/API/blob/master/Postman/Images/011.png)
+
+4. Click **Partner Scenarios** folder under Msaas API collection.
 ![](https://github.com/MsaasAPI/API/blob/master/Postman/Images/029.PNG)
 
-2. 
+5. Multiple requests can be found with numbering and naming very similar with those in Field Mapping spreadsheet.
+![](https://github.com/MsaasAPI/API/blob/master/Postman/Images/030.PNG)
+
