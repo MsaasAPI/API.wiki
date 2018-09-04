@@ -10,7 +10,7 @@
 + [JWT Authentication with Postman](https://developer.sallinggroup.com/api-reference#guides-jwt-authentication-in-postman) 
 + [MSaas API Swagger Documentation](https://msegksdev.trafficmanager.net/swagger/ui/index?sapId=2e12ea69-0884-9b66-8431-13094bcbe81e#!/Cases)
 + [Postman Collection](https://www.getpostman.com/collection)
-+ [Postman Collection Data Format](https://www.getpostman.com/docs/v6/postman/collections/data_formats#validating-collection-json-files)
++ [Postman Collection Data Format](https://www.getpostman.com/docs/v6/postman/collections/data_formats)
 + [Postman Collection Sharing](https://www.getpostman.com/docs/v6/postman/collections/sharing_collections)
 + [Postman Console](http://blog.getpostman.com/2016/08/26/the-postman-console/)
 + [Postman Debugging a Collection Run](https://www.getpostman.com/docs/v6/postman/collection_runs/debugging_a_collection_run)
