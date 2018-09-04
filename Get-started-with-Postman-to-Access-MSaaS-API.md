@@ -37,7 +37,7 @@
 3. Supply Collection Link provided by Microsoft, and click **Import** button.
 ![](https://github.com/MsaasAPI/API/blob/master/Postman/Images/007.png)
 
-4. Alternatively, click **Paste Raw Text** tab, copy Collection script from [github repository](https://raw.githubusercontent.com/MsaasAPI/API/master/Postman/MsaasApiCollection.js), paste entire JSON string in the text box, and click **Import** button.
+4. Alternatively, click **Paste Raw Text** tab, copy Collection script from [github repository](https://raw.githubusercontent.com/MsaasAPI/API/master/Postman/MsaasApiCollection.json), paste entire JSON string in the text box, and click **Import** button.
 ![](https://github.com/MsaasAPI/API/blob/master/Postman/Images/008.png)
 
 5. Or, consider this shortcut:  
