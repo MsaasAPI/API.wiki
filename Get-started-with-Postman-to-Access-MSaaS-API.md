@@ -149,4 +149,4 @@ Signature is the digital signature computed by passing *header.claims* as input 
 7. The fourth request, with the access token and new case number, [retrieved the case JSON](https://msegksdev.trafficmanager.net/swagger/ui/index?sapId=2e12ea69-0884-9b66-8431-13094bcbe81e#!/Cases/Cases_GetCaseByCaseNumber) of the same.
 ![](https://github.com/MsaasAPI/API/blob/master/Postman/Images/028.png)
 
-8. With that, we can proceed to [Postman Scenarios](https://github.com/MsaasAPI/API/wiki/Run-Postman-Scenarios) section against MSaaS API.
+8. With that, we can now proceed to [Postman Scenarios](https://github.com/MsaasAPI/API/wiki/Run-Postman-Scenarios) section against MSaaS API.
