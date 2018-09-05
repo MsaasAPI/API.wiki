@@ -41,7 +41,7 @@
 ![](https://github.com/MsaasAPI/API/blob/master/Postman/Images/008.png)
 
 5. Or, consider this shortcut:  
-[![Run in Postman](https://run.pstmn.io/button.svg)](https://app.getpostman.com/run-collection/5a1faa03bcf285871321)
+[![Run in Postman](https://run.pstmn.io/button.svg)](https://app.getpostman.com/run-collection/130c8fe7169632329329)
 
 6. For other potential approaches, see [this](https://www.getpostman.com/docs/v6/postman/collections/data_formats) or [this](https://www.getpostman.com/docs/v6/postman/collections/sharing_collections).
 
