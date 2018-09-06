@@ -69,13 +69,13 @@
 13. Further scroll down and find the following fields *ThumbPrint*, *ClientId*, *TenantId*, *PrivateKey*, and *SupportAreaPath* (SAP). The placeholders shown in red boxes below require user input.
 ![](https://github.com/MsaasAPI/API/blob/master/Postman/Images/015.png)
 
-Attribute | Comment
---------- | -------
-ThumbPrint | The public key certificate (*.[cer](https://support.ssl.com/Knowledgebase/Article/View/19/0/der-vs-crt-vs-cer-vs-pem-certificates-and-how-to-convert-them)) thumbprint the partner provided to Microsoft
-ClientId | Client ID (aka App/Application ID) shall be provided by Microsoft
-TenantId | [Tenant](https://docs.microsoft.com/en-us/previous-versions/azure/azure-services/jj573650(v=azure.100)#what-is-an-azure-ad-tenant) refers to Azure Stack for our purpose, whose Tenant ID shall be provided by Microsoft
-PrivateKey | The private key string of the private key certificate (*.pem) which the user/partner securely keeps
-SupportAreaPath | The routing parameter used to direct request to Azure Stack team
+    Attribute | Comment
+    --------- | -------
+    ThumbPrint | The public key certificate (*.[cer](https://support.ssl.com/Knowledgebase/Article/View/19/0/der-vs-crt-vs-cer-vs-pem-certificates-and-how-to-convert-them)) thumbprint the partner provided to Microsoft
+    ClientId | Client ID (aka App/Application ID) shall be provided by Microsoft
+    TenantId | [Tenant](https://docs.microsoft.com/en-us/previous-versions/azure/azure-services/jj573650(v=azure.100)#what-is-an-azure-ad-tenant) refers to Azure Stack for our purpose, whose Tenant ID shall be provided by Microsoft
+    PrivateKey | The private key string of the private key certificate (*.pem) which the user/partner securely keeps
+    SupportAreaPath | The routing parameter used to direct request to Azure Stack team
 
 
 # *(optional)* ADDITIONAL PREPARATIONS
