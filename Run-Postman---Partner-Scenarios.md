@@ -1,7 +1,29 @@
 # PREREQUISITE
 + [Get started with Postman to Access MSaaS API](https://github.com/MsaasAPI/API/wiki/Get-started-with-Postman-to-Access-MSaaS-API).
-+ *(optional)* Gain some familiarity with [Postman debugging tools](https://www.getpostman.com/docs/v6/postman/collection_runs/debugging_a_collection_run)..
++ *(optional)* Gain some familiarity with [Postman debugging tools](https://www.getpostman.com/docs/v6/postman/collection_runs/debugging_a_collection_run).
 
+
+# Folder-level Pre-request Scripts Run
+:heavy_exclamation_mark::heavy_exclamation_mark: **[eval()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/eval) is vulnerable to malicious scripts and [should be avoided if possible](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/eval#Do_not_ever_use_eval!).**:heavy_exclamation_mark::heavy_exclamation_mark:  
++ Upon clicking **Send** button to run any one of the requests under the folder **Partner Scenarios**, the following script will be run behind the scene before the main request is actually sent.
+    ```
+    eval(pm.globals.get("validateAndUpdateToken"))(false);
+    ```
++ What this does is to 
+    1. Extract serialized *validateAndUpdateToken* script (pseudocode below) stored in the Global variable under the same name,
+    ```
+    if NOT forcing update, bearer token present, and token expiration is more than 10 seconds from now:
+        return
+    else
+        compile JsRsaSign script (stored as Global variable under the name "020_JsRsaSign")
+        draft jwt header and claims with auth end point, Client/APP ID, thumbprint, etc
+        compute jwt signature with private key via JsRsaSign
+        make request to Authorization Server endpoint for access token (Bearer Token)
+        store access token for later use
+    ```
+    2. Evaluate (compile and execute) the said script,
+    3. Make preliminary validation on the access token, and
+    4. Request for new access token if needed.
 
 # RUN GET CASE REQUEST
 1. Launch Postman. If Postman sidebar does not already appear, click *Hide Sidebar* button at bottom left corner to toggle sidebar.
