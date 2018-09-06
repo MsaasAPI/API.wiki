@@ -5,7 +5,7 @@
 
 # Folder-level Pre-request Scripts Run
 :heavy_exclamation_mark::heavy_exclamation_mark: **[eval()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/eval) is vulnerable to malicious scripts and [should be avoided if possible](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/eval#Do_not_ever_use_eval!).**:heavy_exclamation_mark::heavy_exclamation_mark:  
-+ Upon clicking **Send** button to run any one of the requests under the folder **Partner Scenarios**, the following script will be run behind the scene before the main request is actually sent.
++ Upon clicking **Send** button to run any one of the requests under the folder **Partner Scenarios**, the following script will be run behind the scene before the main request is actually sent. Note that *false* is passed as argument indicating it is NOT forcing token update.
     ```
     eval(pm.globals.get("validateAndUpdateToken"))(false);
     ```
@@ -24,6 +24,19 @@
     2. Evaluate (compile and execute) the said script,
     3. Make preliminary validation on the access token, and
     4. Request for new access token if needed.
+
+
+# Folder-level Tests Run
++ Upon receiving response from any one of the requests under the folder **Partner Scenarios**, the following script will be run behind the scene.
+    ```
+    if (pm.response.code == 401) {
+        eval(pm.globals.get("validateAndUpdateToken"))(true); // Forcibly/Unconditionally (hence "true" as argument) request a new token regardless if one is present.
+        console.log("Access Token is being updated. Please try again the originally intended request.");
+        return;
+    }
+
+    ```
+
 
 # RUN GET CASE REQUEST
 1. Launch Postman. If Postman sidebar does not already appear, click *Hide Sidebar* button at bottom left corner to toggle sidebar.
