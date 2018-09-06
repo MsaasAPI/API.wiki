@@ -96,10 +96,10 @@ SupportAreaPath | The routing parameter used to direct request to Azure Stack te
 :heavy_exclamation_mark::heavy_exclamation_mark:**Any existing variables will be erased if running the script as is.**:heavy_exclamation_mark::heavy_exclamation_mark:
 1. If there is any existing variable(s), which should not be erased, please comment out the following two lines of code in **Pre-request Scripts** tab.
 ![](https://github.com/MsaasAPI/API/blob/master/Postman/Images/020.png)
-```
-pm.globals.clear();
-pm.environment.clear();
-```
+    ```
+    pm.globals.clear();
+    pm.environment.clear();
+    ```
 
 2. Click **Send** button to run the scripts.
 ![](https://github.com/MsaasAPI/API/blob/master/Postman/Images/021.png)
@@ -118,23 +118,22 @@ pm.environment.clear();
 ![](https://github.com/MsaasAPI/API/blob/master/Postman/Images/024.png)
 
 :heavy_exclamation_mark::heavy_exclamation_mark: **[eval()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/eval) is vulnerable to malicious scripts and [should be avoided if possible](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/eval#Do_not_ever_use_eval!).**:heavy_exclamation_mark::heavy_exclamation_mark:  
-2. First request acquired JsRsaSign script, which was immediately compiled.  
-eval() is used here as [last resort suggested by Postman team](http://blog.getpostman.com/2015/09/29/writing-a-behaviour-driven-api-testing-environment-within-postman/) due to [Postman Sandbox](https://www.getpostman.com/docs/v6/postman/scripts/postman_sandbox)’s limitation on introducing dependencies.
+2. First request acquired JsRsaSign script, which was immediately compiled. *eval()* is used here as [last resort suggested by Postman team](http://blog.getpostman.com/2015/09/29/writing-a-behaviour-driven-api-testing-environment-within-postman/) due to [Postman Sandbox](https://www.getpostman.com/docs/v6/postman/scripts/postman_sandbox)’s limitation on introducing dependencies.
 ![](https://github.com/MsaasAPI/API/blob/master/Postman/Images/025.png)
 
 3. Equipped with JsRsaSign dependency, [JWT](https://tools.ietf.org/html/rfc7519) was synthesized in the form of *[header.claims.signature](https://tools.ietf.org/html/rfc7519#section-3.1)*, where:  
 
-Header is a base64Url-encoded string (For details, see [RFC7519 JOSE Header](https://tools.ietf.org/html/rfc7519#section-5)):
-```
++ Header is a base64Url-encoded string (For details, see [RFC7519 JOSE Header](https://tools.ietf.org/html/rfc7519#section-5)):
+    ```
     { 
         alg: "RS256", 
         typ: "JWT", 
         x5t: [thumbprint converted from hex to base64Url]
     }
-```
+    ```
 
-Claims (aka *payload* of [JWS](https://tools.ietf.org/html/rfc7515)) are a base64Url-encoded string (For details, see [RFC7519 Registered Claim Names](https://tools.ietf.org/html/rfc7519#section-4.1)):
-```
++ Claims (aka *payload* of [JWS](https://tools.ietf.org/html/rfc7515)) are a base64Url-encoded string (For details, see [RFC7519 Registered Claim Names](https://tools.ietf.org/html/rfc7519#section-4.1)):
+    ```
     { 
         aud: https://login.microsoftonline.com/ [tenantid] /oauth2/token
         nbf: [current 10-digit POSIX timestamp]
@@ -143,8 +142,8 @@ Claims (aka *payload* of [JWS](https://tools.ietf.org/html/rfc7515)) are a base6
         iss: [clientId]
         sub: [clientId]
     }
-```
-Signature is the digital signature computed by passing *header.claims* as input along with the private key through the RSA-SHA256 algorithm. This signing process was carried out by JsRsaSign static method [KJUR.jws.JWS.sign()](https://kjur.github.io/jsrsasign/api/symbols/KJUR.jws.JWS.html#.sign). For technical specification, see [RFC7515 A.2](https://tools.ietf.org/html/rfc7515#appendix-A.2).
+    ```
++ Signature is the digital signature computed by passing *header.claims* as input along with the private key through the RSA-SHA256 algorithm. This signing process was carried out by JsRsaSign static method [KJUR.jws.JWS.sign()](https://kjur.github.io/jsrsasign/api/symbols/KJUR.jws.JWS.html#.sign). For technical specification, see [RFC7515 A.2](https://tools.ietf.org/html/rfc7515#appendix-A.2).
 
 4. Second request acquired the [access token](https://docs.microsoft.com/en-us/azure/active-directory/develop/v1-id-and-access-tokens) in the form of *[Bearer Token](https://tools.ietf.org/html/rfc6750)* by submitting the JWT as *[Client Assertion](https://tools.ietf.org/html/rfc7521)* along with [other payload parameters](https://docs.microsoft.com/en-us/azure/architecture/multitenant-identity/client-assertion) to Authorization Server *(login.microsoftonline.com/ [tenant id] /oauth2/token)*. Note that a. This is a POST request instead of GET, and b. The access token is also in the form of JWT *(header.claims.signature)*, but this time the Authorization Server is the issuer and signer.
 ![](https://github.com/MsaasAPI/API/blob/master/Postman/Images/026.png)
