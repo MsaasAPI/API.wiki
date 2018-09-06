@@ -10,7 +10,7 @@
     eval(pm.globals.get("validateAndUpdateToken"))(false);
     ```
 + What this does is to 
-    1. Extract serialized *validateAndUpdateToken* script (pseudocode below) stored in the Global variable under the same name,
+    1. Extract the serialized *validateAndUpdateToken* script (pseudocode below) stored in the Global variable under the same name,
     ```
     if NOT forcing update, bearer token present, and token expiration is more than 10 seconds from now:
         return
@@ -27,6 +27,7 @@
 
 
 # Folder-level Tests Run
+:bookmark_tabs:The following scenario is NOT expected to occur often. More common scenarios shall be something like access token is expired or missing, which are well covered by []() :bookmark_tabs:
 + Upon receiving response from any one of the requests under the folder **Partner Scenarios**, the following script will be run behind the scene.
     ```
     if (pm.response.code == 401) {
@@ -34,8 +35,10 @@
         console.log("Access Token is being updated. Please try again the originally intended request.");
         return;
     }
-
     ```
++ What this does is to do the following should any given response code is HTTP 401 (Not Authorized):
+    1. Extract and evaluate the same serialized *validateAndUpdateToken* script, and request new access token without first validating the existing one (by passing *true* argument for *forcibly updating token),
+    2. Console-log the token update to notify user to re-run the same request. 
 
 
 # RUN GET CASE REQUEST
