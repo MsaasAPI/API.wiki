@@ -36,7 +36,7 @@
         return;
     }
     ```
-+ What this does is to do the following should any given response code is HTTP 401 (Not Authorized):
++ What this does is to do the following should the response code is HTTP 401 (Not Authorized):
     1. Extract and evaluate the same serialized *validateAndUpdateToken* script, and request new access token without first validating the existing one (by passing *true* argument for *forcibly updating token),
     2. Console-log the token update to notify user to re-run the same request.
 + Notice that no [Postman Test Scripts](https://www.getpostman.com/docs/v6/postman/scripts/test_scripts) are found above. Although **Tests** tab is intended mainly for testing, it is NOT exclusively for testing. **Tests** tab is simply a placeholder for scripts to be run after return of main requests.
@@ -53,13 +53,13 @@
 ![](https://github.com/MsaasAPI/API/blob/master/Postman/Images/011.png)
 
 4. Click **Partner Scenarios** folder under Msaas API collection.
-![](https://github.com/MsaasAPI/API/blob/master/Postman/Images/029.PNG)
-
-5. Multiple requests can be found with numbering and naming very similar with those in Field Mapping spreadsheet provided by Microsoft.
 ![](https://github.com/MsaasAPI/API/blob/master/Postman/Images/030.png)
 
-6. Click **GET 200 v1 Get Case** request, and click **Pre-request Script** tab.
+5. Multiple requests can be found with numbering and naming very similar with those in Field Mapping spreadsheet provided by Microsoft.
 ![](https://github.com/MsaasAPI/API/blob/master/Postman/Images/031.png)
+
+6. Click **GET 200 v1 Get Case** request, and click **Pre-request Script** tab.
+![](https://github.com/MsaasAPI/API/blob/master/Postman/Images/032.png)
 
 7. Notice that there is one-liner method call to *eval()*.  
 ```eval(pm.globals.get("validateAndUpdateToken"))(false);```
@@ -67,6 +67,6 @@
    This call first compiles and executes the serialized function *validateAndUpdateToken()*, which is stored as Global variable under the name *validateAndUpdateToken*. This Global variable is first assigned during the execution of *GET 000 Environment Initialization* request (see [Get started with Postman to Access MSaaS API](https://github.com/MsaasAPI/API/wiki/Get-started-with-Postman-to-Access-MSaaS-API#script-execution) for details).
 
 8. and click **Tests** tab. The script under **Tests** tab parses returned case JSON and stores the extracted attributes (such as *ParnterCaseReferenceIdGuid*, *DefaultCustomerIdGuid*, *NewestContactIdGuid*, etc) as Environment variables for later use.
-![](https://github.com/MsaasAPI/API/blob/master/Postman/Images/031.png)
+![](https://github.com/MsaasAPI/API/blob/master/Postman/Images/)
 
 7. Click any POST or PATCH request (say, 100 Create a case), and click Body tab. POST requests to MSaaS API generally have a JSON payload as the request body. For example, a case JSON for creating a case, and note JSON for creating a note, etc. Note that the expected response for a PATCH request is HTTP 204, which contains no content, while that for a POST request is HTTP 201, which contains an unique ID (Case Number, GUID, etc) of the entry created.
