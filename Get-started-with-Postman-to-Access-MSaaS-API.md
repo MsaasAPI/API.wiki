@@ -90,7 +90,7 @@ SupportAreaPath | The routing parameter used to direct request to Azure Stack te
 
 
 # SCRIPT EXECUTION
-:heavy_exclamation_mark::heavy_exclamation_mark:**Any existing variables will be erased if running script as is.**:heavy_exclamation_mark::heavy_exclamation_mark:
+:heavy_exclamation_mark::heavy_exclamation_mark:**Any existing variables will be erased if running the script as is.**:heavy_exclamation_mark::heavy_exclamation_mark:
 1. If there is any existing variable(s), which should not be erased, please comment out the following two lines of code in **Pre-request Scripts** tab.
 ![](https://github.com/MsaasAPI/API/blob/master/Postman/Images/020.png)
 ```
