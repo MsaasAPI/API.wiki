@@ -113,7 +113,7 @@ pm.environment.clear();
 1. Switch to Postman Console, and verify the existence of various transactions with [successful response status codes](https://developer.mozilla.org/en-US/docs/Web/HTTP/Status#Successful_responses) (200 for GET, 201 for POST, 204 for PATCH, etc).
 ![](https://github.com/MsaasAPI/API/blob/master/Postman/Images/024.png)
 
-2. First request acquired JsRsaSign script. The script was then compiled at once.  
+2. First request acquired JsRsaSign script, which was immediately compiled.  
 :warning::warning: [eval()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/eval) is vulnerable to malicious scripts and [should be avoided if possible](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/eval#Do_not_ever_use_eval!).:warning::warning:  
 eval() is used here as [last resort suggested by Postman team](http://blog.getpostman.com/2015/09/29/writing-a-behaviour-driven-api-testing-environment-within-postman/) due to [Postman Sandbox](https://www.getpostman.com/docs/v6/postman/scripts/postman_sandbox)’s limitation on introducing dependencies.
 ![](https://github.com/MsaasAPI/API/blob/master/Postman/Images/025.png)
