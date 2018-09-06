@@ -43,7 +43,7 @@
 5. Or, download the collection using the button below:  
 [![Run in Postman](https://run.pstmn.io/button.svg)](https://app.getpostman.com/run-collection/130c8fe7169632329329)
 
-6. For other potential approaches, see [this](https://www.getpostman.com/docs/v6/postman/collections/data_formats) or [this](https://www.getpostman.com/docs/v6/postman/collections/sharing_collections).
+6. For other potential approaches, check [this](https://www.getpostman.com/docs/v6/postman/collections/data_formats) and [this](https://www.getpostman.com/docs/v6/postman/collections/sharing_collections).
 
 7. After import, we are ready to work with collection. If Postman sidebar does not already appear, click *Hide Sidebar* button at bottom left corner to toggle sidebar.
 ![](https://github.com/MsaasAPI/API/blob/master/Postman/Images/009.png)
