@@ -27,7 +27,7 @@
 
 
 # Folder-level Tests Run
-:bookmark_tabs:The following scenario is NOT expected to occur often. More common scenarios shall be something like access token is expired or missing, which are well covered by []() :bookmark_tabs:
+:bookmark_tabs:The following scenario is NOT expected to occur often. More common scenarios shall be something like access token is expired or missing, which are well covered by [above scripts](https://github.com/MsaasAPI/API/wiki/Run-Postman---Partner-Scenarios#folder-level-pre-request-scripts-run):bookmark_tabs:
 + Upon receiving response from any one of the requests under the folder **Partner Scenarios**, the following script will be run behind the scene.
     ```
     if (pm.response.code == 401) {
