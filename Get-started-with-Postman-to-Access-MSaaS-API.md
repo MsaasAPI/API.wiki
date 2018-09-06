@@ -20,11 +20,14 @@
 2. Select **Environment** to create a new environment. Environment is functionally a placeholder for key-value pairs.
 ![](https://github.com/MsaasAPI/API/blob/master/Postman/Images/002.png)
 
-3. Name the new environment (say, "Msaas Api Dev"). Click Add button.
+3. Name the new environment (say, *Msaas Api Dev*). Click Add button.
 ![](https://github.com/MsaasAPI/API/blob/master/Postman/Images/003.png)
 
 4. Click **X** symbol to dismiss the dialog (or simply press **Esc** key).
 ![](https://github.com/MsaasAPI/API/blob/master/Postman/Images/004.png)
+
+5. Select *Msaas Api Dev* (or whichever name you made) from Environment dropdown list.
+![](https://github.com/MsaasAPI/API/blob/master/Postman/Images/029.png)
 
 
 # IMPORT [COLLECTION](https://www.getpostman.com/collection)
