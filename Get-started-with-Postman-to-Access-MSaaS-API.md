@@ -40,7 +40,7 @@
 4. Alternatively, click **Paste Raw Text** tab, copy Collection script from [github repository](https://raw.githubusercontent.com/MsaasAPI/API/master/Postman/MsaasApiCollection.json), paste entire JSON string in the text box, and click **Import** button.
 ![](https://github.com/MsaasAPI/API/blob/master/Postman/Images/008.png)
 
-5. Or, consider this shortcut:  
+5. Or, download the collection using the button below::  
 [![Run in Postman](https://run.pstmn.io/button.svg)](https://app.getpostman.com/run-collection/130c8fe7169632329329)
 
 6. For other potential approaches, see [this](https://www.getpostman.com/docs/v6/postman/collections/data_formats) or [this](https://www.getpostman.com/docs/v6/postman/collections/sharing_collections).
