@@ -27,7 +27,7 @@
 
 
 # Folder-level Tests Run
-:bookmark_tabs:The following scenario is NOT expected to occur often. More like corner cases.:bookmark_tabs:
+:bookmark_tabs:The following HTTP 401 scenario is NOT expected to occur often. More like corner cases.:bookmark_tabs:
 + Upon receiving response from any one of the requests under the folder **Partner Scenarios**, the following script will be run behind the scene.
     ```
     if (pm.response.code == 401) {
