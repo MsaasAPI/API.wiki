@@ -45,7 +45,7 @@
 
 6. For other potential approaches, check [this](https://www.getpostman.com/docs/v6/postman/collections/data_formats) and [this](https://www.getpostman.com/docs/v6/postman/collections/sharing_collections).
 
-7. After import, we are ready to work with collection. If Postman sidebar has not already appeared, click *Hide Sidebar* button at bottom left corner to toggle sidebar.
+7. After import, we are ready to work with collection. If Postman sidebar has not already appeared, click *Hide Sidebar* symbol at bottom left corner to toggle sidebar.
 ![](https://github.com/MsaasAPI/API/blob/master/Postman/Images/009.png)
 
 8. Click **Collections** tab.
