@@ -38,7 +38,8 @@
     ```
 + What this does is to do the following should any given response code is HTTP 401 (Not Authorized):
     1. Extract and evaluate the same serialized *validateAndUpdateToken* script, and request new access token without first validating the existing one (by passing *true* argument for *forcibly updating token),
-    2. Console-log the token update to notify user to re-run the same request. 
+    2. Console-log the token update to notify user to re-run the same request.
++ Notice that no [Postman Test Scripts](https://www.getpostman.com/docs/v6/postman/scripts/test_scripts) are found above. Although **Tests** tab is intended mainly for testing, it is NOT exclusively for testing. **Tests** tab is simply a placeholder for scripts to be run after return of main requests.
 
 
 # RUN GET CASE REQUEST
