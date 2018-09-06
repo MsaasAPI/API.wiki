@@ -90,6 +90,7 @@ SupportAreaPath | The routing parameter used to direct request to Azure Stack te
 
 
 # SCRIPT EXECUTION
+:heavy_exclamation_mark::heavy_exclamation_mark:**Any existing variables will be erased if running script as is.**:heavy_exclamation_mark::heavy_exclamation_mark:
 1. If there is any existing variable(s), which should not be erased, please comment out the following two lines of code in **Pre-request Scripts** tab.
 ![](https://github.com/MsaasAPI/API/blob/master/Postman/Images/020.png)
 ```
@@ -114,7 +115,7 @@ pm.environment.clear();
 ![](https://github.com/MsaasAPI/API/blob/master/Postman/Images/024.png)
 
 2. First request acquired JsRsaSign script, which was immediately compiled.  
-:warning::warning: [eval()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/eval) is vulnerable to malicious scripts and [should be avoided if possible](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/eval#Do_not_ever_use_eval!).:warning::warning:  
+:heavy_exclamation_mark::heavy_exclamation_mark: **[eval()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/eval) is vulnerable to malicious scripts and [should be avoided if possible](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/eval#Do_not_ever_use_eval!).**:heavy_exclamation_mark::heavy_exclamation_mark:  
 eval() is used here as [last resort suggested by Postman team](http://blog.getpostman.com/2015/09/29/writing-a-behaviour-driven-api-testing-environment-within-postman/) due to [Postman Sandbox](https://www.getpostman.com/docs/v6/postman/scripts/postman_sandbox)’s limitation on introducing dependencies.
 ![](https://github.com/MsaasAPI/API/blob/master/Postman/Images/025.png)
 
