@@ -70,7 +70,7 @@
 9. *(optional)* Alternatively, the case JSON can be found on **Response Body** of the request on [Postman console](http://blog.getpostman.com/2016/08/26/the-postman-console/) as well. Just to make sure the Postman console has to be launched and ready prior to sending the request.
 ![](https://github.com/MsaasAPI/API/blob/master/Postman/Images/035.png)
 
-:heavy_exclamation_mark::heavy_exclamation_mark:**Sanitizing HTML via REGEX can incur [security risk](https://stackoverflow.com/questions/1732348/regex-match-open-tags-except-xhtml-self-contained-tags/1732454#1732454). Use as last resort only on trusted source**:heavy_exclamation_mark::heavy_exclamation_mark:  
+:heavy_exclamation_mark::heavy_exclamation_mark:**Parsing HTML by REGEX incurs [security risk](https://stackoverflow.com/questions/1732348/regex-match-open-tags-except-xhtml-self-contained-tags/1732454#1732454). Use as last resort on trusted source**:heavy_exclamation_mark::heavy_exclamation_mark:  
 10. *(optional)* Click **Tests** tab, case attribute parsing script can be found. The pseudocode outlines the highlevels.
 
     if no JSON or JSON does not contain the case:
