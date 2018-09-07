@@ -100,7 +100,7 @@
 
 
 # RUN POST CASE REQUEST
-1. Follow [Run GET case](https://github.com/MsaasAPI/API/wiki/Run-Postman---Partner-Scenarios#run-get-case-request) step 1-5.
+1. Follow [Run GET Case](https://github.com/MsaasAPI/API/wiki/Run-Postman---Partner-Scenarios#run-get-case-request) step 1-5.
 
 2. Click **100 SandBox Create a Case** request.
 ![](https://github.com/MsaasAPI/API/blob/master/Postman/Images/036.png)
