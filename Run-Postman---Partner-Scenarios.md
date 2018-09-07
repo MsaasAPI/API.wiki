@@ -118,5 +118,6 @@
 ![](https://github.com/MsaasAPI/API/blob/master/Postman/Images/040.png)
 
 7. *(optional)* Click **Tests** tab of main Postman app, case number parsing script can be found. This is used to store the case number in variable "100s_200s_CaseNumber".
-
+    ```
     pm.environment.set("100s_200s_CaseNumber", pm.response.json().CaseNumber);
+    ```
