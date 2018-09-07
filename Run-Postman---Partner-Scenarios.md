@@ -108,5 +108,8 @@
 3. Make sure **100 SandBox Create a Case** request is in focus, Environment is set to **Msaas Api DEV**, and the request **Body** contains valid case JSON. Click **Send** button.
 ![](https://github.com/MsaasAPI/API/blob/master/Postman/Images/037.png)
 
-4. *(optional)* In the case JSON in the request **Body**, multiple occurrences of *{{xxx}}* can be found. They are variables, either [Global or Environment variables](https://www.getpostman.com/docs/v6/postman/environments_and_globals/variables#accessing-variables-in-the-request-builder) or [dynamic variables](https://www.getpostman.com/docs/v6/postman/environments_and_globals/variables#dynamic-variables).
+4. *(optional)* In the case JSON in the request **Body**, multiple occurrences of *{{xxx}}* can be found. They are either [Global/Environment variables](https://www.getpostman.com/docs/v6/postman/environments_and_globals/variables#accessing-variables-in-the-request-builder) or [dynamic variables](https://www.getpostman.com/docs/v6/postman/environments_and_globals/variables#dynamic-variables).
+![](https://github.com/MsaasAPI/API/blob/master/Postman/Images/038.png)
 
+5. After getting response, verify response status/code is *201 Created* and the new case number appears in the response **Body** tab.
+![](https://github.com/MsaasAPI/API/blob/master/Postman/Images/039.png)
