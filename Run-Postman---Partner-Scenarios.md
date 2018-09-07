@@ -4,7 +4,7 @@
 
 
 # Folder-level Pre-request Scripts Run
-:heavy_exclamation_mark::heavy_exclamation_mark: **[eval()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/eval) is vulnerable to malicious scripts and [should be avoided if possible](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/eval#Do_not_ever_use_eval!).**:heavy_exclamation_mark::heavy_exclamation_mark:  
+:heavy_exclamation_mark::heavy_exclamation_mark:**[eval()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/eval) is vulnerable to malicious scripts and [should be avoided if possible](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/eval#Do_not_ever_use_eval!).**:heavy_exclamation_mark::heavy_exclamation_mark:  
 + Upon clicking **Send** button to run any one of the requests under the folder **Partner Scenarios**, the following script will be run behind the scene before the main request is actually sent. Note that *false* is passed as argument indicating it is NOT forcing token update.
     ```
     eval(pm.globals.get("validateAndUpdateToken"))(false);
@@ -15,11 +15,11 @@
     if NOT forcing update, bearer token present, and token expiration is more than 10 seconds from now:
         return
     else
-        compile JsRsaSign script (stored as Global variable under the name "020_JsRsaSign")
+        compile JsRsaSign script (stored in Global variable "020_JsRsaSign")
         draft jwt header and claims with auth end point, Client/APP ID, thumbprint, etc
         compute jwt signature with private key via JsRsaSign
         make request to Authorization Server endpoint for access token (Bearer Token)
-        store access token for later use
+        store access token in variable "100s_200s_BearerToken"
     ```
     2. Evaluate (compile and execute) the said script,
     3. Make preliminary validation on the access token, and
@@ -70,6 +70,31 @@
 9. *(optional)* Alternatively, the case JSON can be found on **Response Body** of the request on [Postman console](http://blog.getpostman.com/2016/08/26/the-postman-console/) as well. Just to make sure the Postman console has to be launched and ready prior to sending the request.
 ![](https://github.com/MsaasAPI/API/blob/master/Postman/Images/035.png)
 
-10. *(optional)* Click **Tests** tab, 
+:heavy_exclamation_mark::heavy_exclamation_mark:**Sanitizing HTML via REGEX can incur [security risk](https://stackoverflow.com/questions/1732348/regex-match-open-tags-except-xhtml-self-contained-tags/1732454#1732454). APPLY REGEX AS LAST RESORT AND ONLY ON TRUSTED TEXT.**:heavy_exclamation_mark::heavy_exclamation_mark:  
+10. *(optional)* Click **Tests** tab, case attribute parsing script can be found. The pseudocode outlines the highlevels.
+    ```
+    if no JSON or JSON does not contain the case:
+        log message and return
+    
+    if no Partner Case References array in case JSON:
+        log message and return (this array's absence likely indicates the invalidity of the entire case)
+    else:
+        store user's own Partner Case References item ID in variable "110_PartnerCaseReferenceIdGuid"
+    
+    if no default Customer item in case JSON:
+        log message and return (default customer's absence likely indicates the invalidity of the entire case)
+    else:
+        store default Customer ID in variable "140_DefaultCustomerIdGuid"
+    
+    if no Contacts array in case JSON:
+        log message and return
+    else:
+        store newest Contact ID in variable "145_NewestContactIdGuid"
+    
+    if no Notes array in case JSON:
+        log message and return
+    else:
+        print all 
+    ```
 
 7. Click any POST or PATCH request (say, 100 Create a case), and click Body tab. POST requests to MSaaS API generally have a JSON payload as the request body. For example, a case JSON for creating a case, and note JSON for creating a note, etc. Note that the expected response for a PATCH request is HTTP 204, which contains no content, while that for a POST request is HTTP 201, which contains an unique ID (Case Number, GUID, etc) of the entry created.
