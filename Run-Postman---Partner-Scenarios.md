@@ -70,5 +70,6 @@
 9. *(optional)* Alternatively, the case JSON can be found on **Response Body** of the request on [Postman console](http://blog.getpostman.com/2016/08/26/the-postman-console/) as well. Just to make sure the Postman console has to be launched and ready prior to sending the request.
 ![](https://github.com/MsaasAPI/API/blob/master/Postman/Images/035.png)
 
+10. *(optional)* Click **Tests** tab, 
 
 7. Click any POST or PATCH request (say, 100 Create a case), and click Body tab. POST requests to MSaaS API generally have a JSON payload as the request body. For example, a case JSON for creating a case, and note JSON for creating a note, etc. Note that the expected response for a PATCH request is HTTP 204, which contains no content, while that for a POST request is HTTP 201, which contains an unique ID (Case Number, GUID, etc) of the entry created.
