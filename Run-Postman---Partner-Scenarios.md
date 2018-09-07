@@ -64,4 +64,11 @@
 7. Make sure **200 v1 Get Case** request is in focus and Environment is set to **Msaas Api DEV**. Click **Send** button.
 ![](https://github.com/MsaasAPI/API/blob/master/Postman/Images/033.png)
 
+8. After getting response, verify response status/code is *200 OK* and the case JSON appears in the response **Body** tab.
+![](https://github.com/MsaasAPI/API/blob/master/Postman/Images/034.png)
+
+9. *(optional)* Alternatively, the case JSON can be found on **Response Body** of the request on [Postman console](http://blog.getpostman.com/2016/08/26/the-postman-console/) as well. Just to make sure the Postman console has to be launched and ready prior to sending the request.
+![](https://github.com/MsaasAPI/API/blob/master/Postman/Images/035.png)
+
+
 7. Click any POST or PATCH request (say, 100 Create a case), and click Body tab. POST requests to MSaaS API generally have a JSON payload as the request body. For example, a case JSON for creating a case, and note JSON for creating a note, etc. Note that the expected response for a PATCH request is HTTP 204, which contains no content, while that for a POST request is HTTP 201, which contains an unique ID (Case Number, GUID, etc) of the entry created.
