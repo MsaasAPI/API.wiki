@@ -98,4 +98,15 @@
 
 11. As shown above, **GET 200 v1 Get Case** parses multiple crucial attributes useful for other scenarios. For example, the value stored in *110_PartnerCaseReferenceIdGuid* can be utilized in the requests **110 P. Agent Assigned** and **xxx clase closed** as part of the URL, and the value stored in *140_DefaultCustomerIdGuid* can be utilized in the requests **140 Contact Create** and **145 Contact Update** as part of the URL.
 
-7. Click any POST or PATCH request (say, 100 Create a case), and click Body tab. POST requests to MSaaS API generally have a JSON payload as the request body. For example, a case JSON for creating a case, and note JSON for creating a note, etc. Note that the expected response for a PATCH request is HTTP 204, which contains no content, while that for a POST request is HTTP 201, which contains an unique ID (Case Number, GUID, etc) of the entry created.
+
+# RUN POST CASE REQUEST
+1. Follow [Run GET case](https://github.com/MsaasAPI/API/wiki/Run-Postman---Partner-Scenarios#run-get-case-request) step 1-5.
+
+2. Click **100 SandBox Create a Case** request.
+![](https://github.com/MsaasAPI/API/blob/master/Postman/Images/036.png)
+
+3. Make sure **100 SandBox Create a Case** request is in focus, Environment is set to **Msaas Api DEV**, and the request **Body** contains valid case JSON. Click **Send** button.
+![](https://github.com/MsaasAPI/API/blob/master/Postman/Images/037.png)
+
+4. *(optional)* In the case JSON in the request **Body**, multiple occurrences of *{{xxx}}* can be found. They are variables, either [Global or Environment variables](https://www.getpostman.com/docs/v6/postman/environments_and_globals/variables#accessing-variables-in-the-request-builder) or [dynamic variables](https://www.getpostman.com/docs/v6/postman/environments_and_globals/variables#dynamic-variables).
+
