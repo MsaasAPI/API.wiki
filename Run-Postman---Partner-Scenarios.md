@@ -71,7 +71,7 @@
 ![](https://github.com/MsaasAPI/API/blob/master/Postman/Images/035.png)
 
 :heavy_exclamation_mark::heavy_exclamation_mark:**Parsing HTML by REGEX incurs [security risk](https://stackoverflow.com/questions/1732348/regex-match-open-tags-except-xhtml-self-contained-tags/1732454#1732454). Use as last resort on trusted source**:heavy_exclamation_mark::heavy_exclamation_mark:  
-10. *(optional)* Click **Tests** tab, case attribute parsing script can be found. The pseudocode outlines the highlevels.
+10. *(optional)* Click **Tests** tab, case attribute parsing script can be found. The pseudocode outlines the high-levels.
 
     if no JSON or JSON does not contain the case:
         log message and return
@@ -94,6 +94,8 @@
     if no Notes array in case JSON:
         log message and return
     else:
-        print all 
+        print all notes and the newest note without HTML tags
+
+11. As can be seen above, **GET 200 v1 Get Case** parses multiple crucial 
 
 7. Click any POST or PATCH request (say, 100 Create a case), and click Body tab. POST requests to MSaaS API generally have a JSON payload as the request body. For example, a case JSON for creating a case, and note JSON for creating a note, etc. Note that the expected response for a PATCH request is HTTP 204, which contains no content, while that for a POST request is HTTP 201, which contains an unique ID (Case Number, GUID, etc) of the entry created.
