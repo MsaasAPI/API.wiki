@@ -2,9 +2,10 @@
 + [Prerequisite](#prerequisite)  
 + [Folder-level Pre-request Script Run](#folder-level-pre-request-script-run)
 + [Folder-level Tests Run](#folder-level-tests-run)
-+ [RUN GET CASE REQUEST](#run-get-case-request)
-+ [RUN POST CASE REQUEST](#run-post-case-request)
-+ [RUN POST NOTE REQUEST](#run-post-note-request)
++ [Run GET Case Request](#run-get-case-request)
++ [Run POST Case Request](#run-post-case-request)
++ [Run POST Note Request](#run-post-note-request)
++ [Run POST Contact Request](#run-post-contact-request)
 
 
 # PREREQUISITE
@@ -155,3 +156,16 @@
     parse day
     store timestamp in the format of yr/mo/day/hr/min/sec in in variable "100s_200s_CurrentDateTime"
     ```
+
+
+# RUN POST CONTACT REQUEST
+1. Follow [Run GET Case](https://github.com/MsaasAPI/API/wiki/Run-Postman---Partner-Scenarios#run-get-case-request) step 1-5.
+
+2. Click **140 Contact Create** request.
+![](https://github.com/MsaasAPI/API/blob/master/Postman/Images/044.png)
+
+3. Make sure **140 Contact Create** request is in focus, Environment is set to **Msaas Api DEV**, and the request **Body** tab contains valid note JSON. Click **Send** button.
+![](https://github.com/MsaasAPI/API/blob/master/Postman/Images/045.png)
+
+4. After getting response, verify response status/code is *201 Created* and the new contact ID GUID appears in the response **Body** tab.
+![](https://github.com/MsaasAPI/API/blob/master/Postman/Images/046.png)
