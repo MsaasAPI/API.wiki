@@ -7,6 +7,7 @@
 + [Run POST Note Request](#run-post-note-request)
 + [Run POST Contact Request](#run-post-contact-request)
 + [Run PATCH Contact Request](#run-patch-contact-request)
++ [Run PATCH Partner Case References Request](#run-partner-case-references-request)
 
 
 # PREREQUISITE
@@ -140,7 +141,7 @@
 2. Click **120 Note Create** request.
 ![](https://github.com/MsaasAPI/API/blob/master/Postman/Images/041.png)
 
-3. Make sure **120 Note Create** request is in focus, Environment is set to **Msaas Api DEV**, and the request **Body** tab contains valid note JSON. Click **Send** button.
+3. Make sure **120 Note Create** request is in focus, Environment is set to **Msaas Api DEV**, and the request **Body** tab contains valid Note JSON. Click **Send** button.
 ![](https://github.com/MsaasAPI/API/blob/master/Postman/Images/042.png)
 
 4. After getting response, verify response status/code is *201 Created* and the new note ID GUID appears in the response **Body** tab.
@@ -165,13 +166,13 @@
 2. Click **140 Contact Create** request.
 ![](https://github.com/MsaasAPI/API/blob/master/Postman/Images/044.png)
 
-3. Make sure **140 Contact Create** request is in focus, Environment is set to **Msaas Api DEV**, and the request **Body** tab contains valid note JSON. Click **Send** button.
+3. Make sure **140 Contact Create** request is in focus, Environment is set to **Msaas Api DEV**, and the request **Body** tab contains valid Contact JSON. Click **Send** button.
 ![](https://github.com/MsaasAPI/API/blob/master/Postman/Images/045.png)
 
 4. After getting response, verify response status/code is *201 Created* and the new contact ID GUID appears in the response **Body** tab.
 ![](https://github.com/MsaasAPI/API/blob/master/Postman/Images/046.png)
 
-5. *(optional)* If response status/code is *404 Not Found*, one common reason may be that the value of variable *{{140_DefaultCustomerIdGuid}}* is not updated to match the Customer ID GUID of the target case. It is advisable to always run **200 v1 Get Case** request before adding contact so that the Customer ID GUID may be updated Programmatically, unless the user opt for manual update.
+5. *(optional)* If response status/code is *404 Not Found*, one common reason may be that the value of variable *{{140_DefaultCustomerIdGuid}}* is not updated to match the Customer ID GUID of the target case. It is advisable to always run **200 v1 Get Case** request before adding contact so that the Customer ID GUID may be updated programmatically, unless the user opt for manual update.
 ![](https://github.com/MsaasAPI/API/blob/master/Postman/Images/047.png)
 
 
@@ -181,11 +182,29 @@
 2. Click **145 Contact Update** request.
 ![](https://github.com/MsaasAPI/API/blob/master/Postman/Images/048.png)
 
-3. Make sure **145 Contact Update** request is in focus, Environment is set to **Msaas Api DEV**, and the request **Body** tab contains valid note JSON. Click **Send** button.
+3. Make sure **145 Contact Update** request is in focus, Environment is set to **Msaas Api DEV**, and the request **Body** tab contains valid Contact JSON. Click **Send** button.
 ![](https://github.com/MsaasAPI/API/blob/master/Postman/Images/049.png)
 
 4. After getting response, verify response status/code is *204 No Content*.
 ![](https://github.com/MsaasAPI/API/blob/master/Postman/Images/050.png)
 
-5. *(optional)* If response status/code is *404 Not Found*, one common reason may be that the value of variable *{{140_DefaultCustomerIdGuid}}* and/or *{{145_NewestContactIdGuid}}* is not updated to match the those of the target case. It is advisable to always run **200 v1 Get Case** request before adding contact so that the Customer ID GUID may be updated Programmatically, unless the user opt for manual update. Also note that *{{145_NewestContactIdGuid}}* points to the newest contact. Therefore, if update on older contact of the case is intended, please so modify manually.
+5. *(optional)* If response status/code is *404 Not Found*, one common reason may be that the value of variable *{{140_DefaultCustomerIdGuid}}* and/or *{{145_NewestContactIdGuid}}* is not updated to match the those of the target case. It is advisable to always run **200 v1 Get Case** request before modifying contact so that the Customer ID GUID may be updated programmatically, unless the user opt for manual update. Also note that *{{145_NewestContactIdGuid}}* points to the newest contact. Therefore, if update on older contact of the case is intended, please so modify manually.
 ![](https://github.com/MsaasAPI/API/blob/master/Postman/Images/051.png)
+
+
+# RUN PATCH PARTNER CASE REFERENCES REQUEST
+:bookmark_tabs:This section applies to both **110 P. Agent Assigned** or **xxx clase closed** requests:bookmark_tabs:
+1. Follow [Run GET Case](https://github.com/MsaasAPI/API/wiki/Run-Postman---Partner-Scenarios#run-get-case-request) step 1-5.
+
+2. Click **110 P. Agent Assigned** or **xxx clase closed** request.
+![](https://github.com/MsaasAPI/API/blob/master/Postman/Images/052.png)
+
+3. Make sure **110 P. Agent Assigned** or **xxx clase closed** request is in focus, Environment is set to **Msaas Api DEV**, and the request **Body** tab contains valid PartnerCaseReferences JSON. Click **Send** button.
+![](https://github.com/MsaasAPI/API/blob/master/Postman/Images/053.png)
+![](https://github.com/MsaasAPI/API/blob/master/Postman/Images/054.png)
+
+4. After getting response, verify response status/code is *204 No Content*.
+![](https://github.com/MsaasAPI/API/blob/master/Postman/Images/055.png)
+
+5. *(optional)* If response status/code is *404 Not Found*, one common reason may be that the value of variable *{{110_PartnerCaseReferenceIdGuid}}* is not updated to match the those of the target case. It is advisable to always run **200 v1 Get Case** request before adding contact so that the PartnerCaseReferences ID GUID may be updated programmatically, unless the user opt for manual update.
+![](https://github.com/MsaasAPI/API/blob/master/Postman/Images/056.png)
