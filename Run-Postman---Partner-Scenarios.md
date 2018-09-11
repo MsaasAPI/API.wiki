@@ -121,3 +121,28 @@
     ```
     pm.environment.set("100s_200s_CaseNumber", pm.response.json().CaseNumber);
     ```
+
+
+# RUN POST NOTE REQUEST
+1. Follow [Run GET Case](https://github.com/MsaasAPI/API/wiki/Run-Postman---Partner-Scenarios#run-get-case-request) step 1-5.
+
+2. Click **120 Note Create** request.
+![](https://github.com/MsaasAPI/API/blob/master/Postman/Images/041.png)
+
+3. Make sure **120 Note Create** request is in focus, Environment is set to **Msaas Api DEV**, and the request **Body** tab contains valid note JSON. Click **Send** button.
+![](https://github.com/MsaasAPI/API/blob/master/Postman/Images/042.png)
+
+4. After getting response, verify response status/code is *201 Created* and the new note ID GUID appears in the response **Body** tab.
+![](https://github.com/MsaasAPI/API/blob/master/Postman/Images/043.png)
+
+5. *(optional)* Click **Pre-request Script** tab, timestamp parsing script can be found (pseudocode below). This is used to store the the timestamp in variable "100s_200s_CurrentDateTime".
+    ```
+    get current datetime
+    parse hour
+    parse minute
+    parse second
+    parse year
+    parse month
+    parse day
+    store timestamp in the format of yr/mo/day/hr/min/sec in in variable "100s_200s_CurrentDateTime"
+    ```
