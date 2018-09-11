@@ -7,7 +7,7 @@
 + [Run POST Note Request](#run-post-note-request)
 + [Run POST Contact Request](#run-post-contact-request)
 + [Run PATCH Contact Request](#run-patch-contact-request)
-+ [Run PATCH Partner Case References Request](#run-partner-case-references-request)
++ [Run PATCH Partner Case References Request](#run-patch-partner-case-references-request)
 
 
 # PREREQUISITE
