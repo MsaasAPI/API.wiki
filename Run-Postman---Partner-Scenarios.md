@@ -1,9 +1,18 @@
+# CONTENTS
++ [Prerequisite](#prerequisite)  
++ [Folder-level Pre-request Script Run](#folder-level-pre-request-script-run)
++ [Folder-level Tests Run](#folder-level-tests-run)
++ [RUN GET CASE REQUEST](#run-get-case-request)
++ [RUN POST CASE REQUEST](#run-post-case-request)
++ [RUN POST NOTE REQUEST](#run-post-note-request)
+
+
 # PREREQUISITE
 + [Get started with Postman to Access MSaaS API](https://github.com/MsaasAPI/API/wiki/Get-started-with-Postman-to-Access-MSaaS-API).
 + *(optional)* Gain some familiarity with [Postman debugging tools](https://www.getpostman.com/docs/v6/postman/collection_runs/debugging_a_collection_run).
 
 
-# Folder-level Pre-request Scripts Run
+# FOLDER-LEVEL PRE-REQUEST SCRIPT RUN
 :heavy_exclamation_mark::heavy_exclamation_mark:**[eval()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/eval) is vulnerable to malicious scripts and [should be avoided if possible](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/eval#Do_not_ever_use_eval!).**:heavy_exclamation_mark::heavy_exclamation_mark:  
 + Upon clicking **Send** button to run any one of the requests under the folder **Partner Scenarios**, the following script will be run behind the scene before the main request is actually sent. Note that *false* is passed as argument indicating it is NOT forcing token update.
     ```
@@ -26,7 +35,7 @@
     4. Request for new access token if needed.
 
 
-# Folder-level Tests Run
+# FOLDER-LEVEL TESTS RUN
 :bookmark_tabs:The following HTTP 401 scenario is NOT expected to occur often. More like corner cases.:bookmark_tabs:
 + Upon receiving response from any one of the requests under the folder **Partner Scenarios**, the following script will be run behind the scene.
     ```
