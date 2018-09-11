@@ -6,6 +6,7 @@
 + [Run POST Case Request](#run-post-case-request)
 + [Run POST Note Request](#run-post-note-request)
 + [Run POST Contact Request](#run-post-contact-request)
++ [Run PATCH Contact Request](#run-patch-contact-request)
 
 
 # PREREQUISITE
@@ -172,3 +173,19 @@
 
 5. *(optional)* If response status/code is *404 Not Found*, one common reason may be that the value of variable *{{140_DefaultCustomerIdGuid}}* is not updated to match the Customer ID GUID of the target case. It is advisable to always run **200 v1 Get Case** request before adding contact so that the Customer ID GUID may be updated Programmatically, unless the user opt for manual update.
 ![](https://github.com/MsaasAPI/API/blob/master/Postman/Images/047.png)
+
+
+# RUN PATCH CONTACT REQUEST
+1. Follow [Run GET Case](https://github.com/MsaasAPI/API/wiki/Run-Postman---Partner-Scenarios#run-get-case-request) step 1-5.
+
+2. Click **145 Contact Update** request.
+![](https://github.com/MsaasAPI/API/blob/master/Postman/Images/048.png)
+
+3. Make sure **145 Contact Update** request is in focus, Environment is set to **Msaas Api DEV**, and the request **Body** tab contains valid note JSON. Click **Send** button.
+![](https://github.com/MsaasAPI/API/blob/master/Postman/Images/049.png)
+
+4. After getting response, verify response status/code is *204 No Content*.
+![](https://github.com/MsaasAPI/API/blob/master/Postman/Images/050.png)
+
+5. *(optional)* If response status/code is *404 Not Found*, one common reason may be that the value of variable *{{140_DefaultCustomerIdGuid}}* and/or *{{145_NewestContactIdGuid}}* is not updated to match the those of the target case. It is advisable to always run **200 v1 Get Case** request before adding contact so that the Customer ID GUID may be updated Programmatically, unless the user opt for manual update. Also note that *{{145_NewestContactIdGuid}}* points to the newest contact. Therefore, if update on older contact of the case is intended, please so modify manually.
+![](https://github.com/MsaasAPI/API/blob/master/Postman/Images/051.png)
