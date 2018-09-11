@@ -193,7 +193,7 @@
 
 
 # RUN PATCH PARTNER CASE REFERENCES REQUEST
-:bookmark_tabs:This section applies to both **110 P. Agent Assigned** or **xxx clase closed** requests:bookmark_tabs:
+:bookmark_tabs:This section applies to both **110 P. Agent Assigned** and **xxx clase closed** requests:bookmark_tabs:
 1. Follow [Run GET Case](https://github.com/MsaasAPI/API/wiki/Run-Postman---Partner-Scenarios#run-get-case-request) step 1-5.
 
 2. Click **110 P. Agent Assigned** or **xxx clase closed** request.
