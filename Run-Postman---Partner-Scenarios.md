@@ -169,3 +169,6 @@
 
 4. After getting response, verify response status/code is *201 Created* and the new contact ID GUID appears in the response **Body** tab.
 ![](https://github.com/MsaasAPI/API/blob/master/Postman/Images/046.png)
+
+5. *(optional)* If response status/code is *404 Not Found*, one common reason may be that the value of variable *{{140_DefaultCustomerIdGuid}}* is not updated to match the Customer ID GUID of the target case. It is advisable to always run **200 v1 Get Case** request before adding contact so that the Customer ID GUID may be updated Programmatically, unless the user opt for manual update.
+![](https://github.com/MsaasAPI/API/blob/master/Postman/Images/047.png)
