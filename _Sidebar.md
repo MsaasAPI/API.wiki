@@ -3,6 +3,8 @@
         + [Visual Studio](https://github.com/MsaasAPI/API/wiki/C%23-VS-Troubleshooting)
         + [VS Code](https://github.com/MsaasAPI/API/wiki/C%23-VSCode-Troubleshooting)
 + Java
+    + Get Started
+        + [VS Code](https://github.com/MsaasAPI/API/wiki/Get-Started-with-VS-Code-Project-in-Java)
     + Troubleshooting
         + [Eclipse](https://github.com/MsaasAPI/API/wiki/Java-Eclipse-Troubleshooting)
         + [VS Code](https://github.com/MsaasAPI/API/wiki/Java-VSCode-Troubleshooting)
