@@ -42,6 +42,15 @@
 4. Toggle open the *Integrated Terminal* by either a. click **View** > **Terminal** or b. hotkey *Ctrl `*.
 ![](https://github.com/MsaasAPI/API/blob/master/Java/Images/011.png)
 
-5. The Integrated Terminal shall appear at the bottom right corner. Note that there are [several shells available](https://code.visualstudio.com/docs/editor/integrated-terminal#_configuration): Windows Command Line, PowerShell, Bash, and Git Bash, which may be specified in [User Settings](https://code.visualstudio.com/docs/getstarted/settings).
+5. The Integrated Terminal shall appear at the bottom right corner. Note that there are [several shells available](https://code.visualstudio.com/docs/editor/integrated-terminal#_configuration): *Windows Command Line*, *PowerShell*, *Bash*, and *Git Bash*, which may be specified in [User Settings](https://code.visualstudio.com/docs/getstarted/settings).
 ![](https://github.com/MsaasAPI/API/blob/master/Java/Images/012.png)
 
+6. Run the following command based on the [prescribed template](https://stackoverflow.com/questions/46671308/how-to-create-a-java-maven-project-that-works-in-visual-studio-code/46727175#46727175) to create a new Maven project.
+![](https://github.com/MsaasAPI/API/blob/master/Java/Images/013.png)
+
+    ```
+    mvn archetype:generate -DgroupId=com.yourcompanyname.yourappname -DartifactId=yourappname -DarchetypeArtifactId=maven-archetype-quickstart -DinteractiveMode=false
+    ```
+
+7. *(optional)* If the following error occurs, follow [the steps](http://www.mkyong.com/maven/how-to-install-maven-in-windows/) to configure [environment variables](https://www.java.com/en/download/help/path.xml).
+![](https://github.com/MsaasAPI/API/blob/master/Java/Images/014.png)
