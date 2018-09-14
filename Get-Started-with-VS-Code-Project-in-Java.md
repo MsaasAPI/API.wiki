@@ -44,3 +44,4 @@
 
 5. The Integrated Terminal shall appear at the bottom right corner. Note that there are [several shells available](https://code.visualstudio.com/docs/editor/integrated-terminal#_configuration): Windows Command Line, PowerShell, Bash, and Git Bash, which may be specified in [User Settings](https://code.visualstudio.com/docs/getstarted/settings).
 ![](https://github.com/MsaasAPI/API/blob/master/Java/Images/012.png)
+
