@@ -38,3 +38,9 @@
 
 3. Select target folder on [*File Explorer*](https://en.wikipedia.org/wiki/File_Explorer), and click **Select Folder** button.
 ![](https://github.com/MsaasAPI/API/blob/master/Java/Images/010.png)
+
+4. Toggle open the *Integrated Terminal* by either a. click **View** > **Terminal** or b. hotkey *Ctrl `*.
+![](https://github.com/MsaasAPI/API/blob/master/Java/Images/011.png)
+
+5. The Integrated Terminal shall appear at the bottom right corner. Note that there are [several shells available](https://code.visualstudio.com/docs/editor/integrated-terminal#_configuration): Windows Command Line, PowerShell, Bash, and Git Bash, which may be specified in [User Settings](https://code.visualstudio.com/docs/getstarted/settings).
+![](https://github.com/MsaasAPI/API/blob/master/Java/Images/012.png)
