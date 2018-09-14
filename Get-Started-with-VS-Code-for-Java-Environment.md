@@ -15,7 +15,7 @@
 2. In the Extensions Market Place search bar, search for *Java Extension Pack*.
 ![](https://github.com/MsaasAPI/API/blob/master/Java/Images/002.png)
 
-3. Click Green **Install** icon to install.
+3. Click either **Install** icon to install.
 ![](https://github.com/MsaasAPI/API/blob/master/Java/Images/003.png)
 
 4. Multiple dependencies ([*Debugger for Java*](https://marketplace.visualstudio.com/items?itemName=vscjava.vscode-java-debug), [*Java Extension Pack*](https://marketplace.visualstudio.com/items?itemName=vscjava.vscode-java-pack), [*Java Test Runner*](https://marketplace.visualstudio.com/items?itemName=vscjava.vscode-java-test), [*Language Support for Java*](https://marketplace.visualstudio.com/items?itemName=redhat.java), and [*Maven for Java*](https://marketplace.visualstudio.com/items?itemName=vscjava.vscode-maven)) are automatically installed together.
@@ -36,3 +36,5 @@
 ![](https://github.com/MsaasAPI/API/blob/master/Java/Images/008.png)
 ![](https://github.com/MsaasAPI/API/blob/master/Java/Images/009.png)
 
+3. Select target folder on [*File Explorer*](https://en.wikipedia.org/wiki/File_Explorer), and click **Select Folder** button.
+![](https://github.com/MsaasAPI/API/blob/master/Java/Images/010.png)
