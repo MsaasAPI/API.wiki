@@ -4,6 +4,7 @@
         + [VS Code](https://github.com/MsaasAPI/API/wiki/C%23-VSCode-Troubleshooting)
 + Java
     + Troubleshooting
+        + [Eclipse](https://github.com/MsaasAPI/API/wiki/Java-Eclipse-Troubleshooting)
         + [VS Code](https://github.com/MsaasAPI/API/wiki/Java-VSCode-Troubleshooting)
 + NodeJs
     + Troubleshooting
