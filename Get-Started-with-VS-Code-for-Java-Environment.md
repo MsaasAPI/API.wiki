@@ -1,6 +1,7 @@
 # CONTENTS
 + [Prerequisite](#prerequisite)  
 + [Install Extensions](#install-extensions)
++ [Create A Project](#create-a-project)
 
 
 # PREREQUISITE
@@ -8,7 +9,7 @@
 
 
 # INSTALL [EXTENSIONS](https://code.visualstudio.com/docs/editor/extension-gallery)
-1. Open VS Code, click *Extensions* side bar to install the necessary extensions.
+1. Open VS Code, click *Extensions* icon on [activity bar](https://code.visualstudio.com/docs/getstarted/userinterface#_activity-bar) to install the necessary extensions.
 ![](https://github.com/MsaasAPI/API/blob/master/Java/Images/001.png)
 
 2. In the Extensions Market Place search bar, search for *Java Extension Pack*.
@@ -25,3 +26,13 @@
 
 6. Verify all five extensions have been installed without error.
 ![](https://github.com/MsaasAPI/API/blob/master/Java/Images/006.png)
+
+
+# CREATE A PROJECT
+1. Click [*Explorer*](https://code.visualstudio.com/docs/getstarted/userinterface#_explorer) icon on activity bar.
+![](https://github.com/MsaasAPI/API/blob/master/Java/Images/007.png)
+
+2. Open a folder by either a. click Open Folder button, b. hotkey Ctrl K + Ctrl O, or c. **File** > **Open Folder…**.
+![](https://github.com/MsaasAPI/API/blob/master/Java/Images/008.png)
+![](https://github.com/MsaasAPI/API/blob/master/Java/Images/009.png)
+
