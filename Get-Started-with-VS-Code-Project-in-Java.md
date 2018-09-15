@@ -1,3 +1,8 @@
+http://www.mkyong.com/maven/how-to-install-maven-in-windows/
+http://www.oracle.com/technetwork/java/javase/downloads/index.html
+https://stackoverflow.com/questions/2619584/how-to-set-java-home-on-windows-7
+
+
 # CONTENTS
 + [Prerequisite](#prerequisite)  
 + [Install Extensions](#install-extensions)
@@ -6,6 +11,8 @@
 
 # PREREQUISITE
 + [Install Visual Studio Code (VS Code)](https://code.visualstudio.com/download).
++ [Install Java JDK](http://www.oracle.com/technetwork/java/javase/downloads/index.html).
++ [Configure JAVA_HOME environment variable](https://stackoverflow.com/a/6521412).
 
 
 # INSTALL [EXTENSIONS](https://code.visualstudio.com/docs/editor/extension-gallery)
