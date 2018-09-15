@@ -11,8 +11,8 @@ https://stackoverflow.com/questions/2619584/how-to-set-java-home-on-windows-7
 
 # PREREQUISITE
 + [Install Visual Studio Code (VS Code)](https://code.visualstudio.com/download).
-+ [Install Java JDK](http://www.oracle.com/technetwork/java/javase/downloads/index.html).
-+ [Configure JAVA_HOME environment variable](https://stackoverflow.com/a/6521412).
++ [Install](http://www.oracle.com/technetwork/java/javase/downloads/index.html) and [Configure](https://stackoverflow.com/a/6521412) Java JDK.
++ [Install](http://maven.apache.org/download.cgi) and [configure](http://www.mkyong.com/maven/how-to-install-maven-in-windows/) Maven.
 
 
 # INSTALL [EXTENSIONS](https://code.visualstudio.com/docs/editor/extension-gallery)
