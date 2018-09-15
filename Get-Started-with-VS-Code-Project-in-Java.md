@@ -1,8 +1,3 @@
-http://www.mkyong.com/maven/how-to-install-maven-in-windows/
-http://www.oracle.com/technetwork/java/javase/downloads/index.html
-https://stackoverflow.com/questions/2619584/how-to-set-java-home-on-windows-7
-
-
 # CONTENTS
 + [Prerequisite](#prerequisite)  
 + [Install Extensions](#install-extensions)
@@ -11,9 +6,9 @@ https://stackoverflow.com/questions/2619584/how-to-set-java-home-on-windows-7
 
 # PREREQUISITE
 + [Install Visual Studio Code (VS Code)](https://code.visualstudio.com/download).
+:bookmark_tabs:Java JDK and MAVEN package installations are required regardless of the VS Code extensions:bookmark_tabs:
 + [Install](http://www.oracle.com/technetwork/java/javase/downloads/index.html) and [Configure](https://stackoverflow.com/a/6521412) Java JDK.
 + [Install](http://maven.apache.org/download.cgi) and [configure](http://www.mkyong.com/maven/how-to-install-maven-in-windows/) Maven.
-
 
 # INSTALL [EXTENSIONS](https://code.visualstudio.com/docs/editor/extension-gallery)
 1. Open VS Code, click *Extensions* icon on [activity bar](https://code.visualstudio.com/docs/getstarted/userinterface#_activity-bar) to install the necessary extensions.
