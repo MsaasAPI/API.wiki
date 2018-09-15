@@ -53,6 +53,3 @@
     ```
     mvn archetype:generate -DgroupId=com.yourcompanyname.yourappname -DartifactId=yourappname -DarchetypeArtifactId=maven-archetype-quickstart -DinteractiveMode=false
     ```
-
-7. *(optional)* If the following error occurs, follow [the steps](http://www.mkyong.com/maven/how-to-install-maven-in-windows/) to configure [environment variables](https://www.java.com/en/download/help/path.xml).
-![](https://github.com/MsaasAPI/API/blob/master/Java/Images/014.png)
