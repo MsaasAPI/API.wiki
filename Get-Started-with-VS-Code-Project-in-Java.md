@@ -1,7 +1,7 @@
 # CONTENTS
 + [Prerequisite](#prerequisite)  
 + [Install Extensions](#install-extensions)
-+ [Create A Project](#create-a-project)
++ [Create A Skeleton Project](#create-a-skeleton-project)
 
 
 # PREREQUISITE
@@ -30,7 +30,7 @@
 ![](https://github.com/MsaasAPI/API/blob/master/Java/Images/006.png)
 
 
-# CREATE A PROJECT
+# CREATE A SKELETON PROJECT
 1. Click [*Explorer*](https://code.visualstudio.com/docs/getstarted/userinterface#_explorer) icon on activity bar.
 ![](https://github.com/MsaasAPI/API/blob/master/Java/Images/007.png)
 
@@ -53,3 +53,6 @@
     ```
     mvn archetype:generate -DgroupId=com.yourcompanyname.yourappname -DartifactId=yourappname -DarchetypeArtifactId=maven-archetype-quickstart -DinteractiveMode=false
     ```
+
+7. The skeleton project build process may take up to minutes, if it is first ever Maven build on the machine. A successful build will be returned with the following message.
+![](https://github.com/MsaasAPI/API/blob/master/Java/Images/015.png)
