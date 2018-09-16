@@ -7,7 +7,7 @@
 
 # PREREQUISITE
 + [Install Visual Studio Code (VS Code)](https://code.visualstudio.com/download).  
-:bookmark_tabs:Java JDK and MAVEN installations are required regardless of the VS Code extensions:bookmark_tabs:  
+:bookmark_tabs:Java JDK and Maven installations are required regardless of the VS Code extensions:bookmark_tabs:  
 + [Install](http://www.oracle.com/technetwork/java/javase/downloads/index.html) and [Configure](https://stackoverflow.com/a/6521412) Java JDK.
 + [Install](http://maven.apache.org/download.cgi) and [configure](http://www.mkyong.com/maven/how-to-install-maven-in-windows/) Maven.
 
