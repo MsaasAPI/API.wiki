@@ -64,7 +64,7 @@
 # [CONFIGURE SKELETON PROJECT](https://stackoverflow.com/a/46727175)
 1. Switch folder by [opening folder](#create-a-skeleton-project) to the folder of the new project.
 
-2. As soon as the folder is opened, the project will undergo initialization process. After completion, the [side bar](https://code.visualstudio.com/docs/getstarted/userinterface) shall looks something like this.
+2. As soon as the folder is opened, the project will undergo initialization process. After completion, the [side bar](https://code.visualstudio.com/docs/getstarted/userinterface) shall looks something like this.  
 ![](https://github.com/MsaasAPI/API/blob/master/Java/Images/016.png)
 
 3. Open *Command Palette* by either a. hotkey **F1**, b. hotkey **Ctrl** + **Shift P**, or c. **View** > **Command Palette…**.
@@ -77,12 +77,13 @@
     ```
     Tasks: Configure Task
     ```
-![](https://github.com/MsaasAPI/API/blob/master/Java/Images/019.png)
+    ![](https://github.com/MsaasAPI/API/blob/master/Java/Images/019.png)
 
 :bookmark_tabs:Common follow-up command(s) may pop up and available for selection:bookmark_tabs:
-6. Then type the following command, and press **Enter** key.
+
+6. Then type the following command, and press **Enter** key.  
     ```
     Create tasks.json file from template
     ```
-![](https://github.com/MsaasAPI/API/blob/master/Java/Images/020.png)
+    ![](https://github.com/MsaasAPI/API/blob/master/Java/Images/020.png)
 
