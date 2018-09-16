@@ -2,6 +2,7 @@
 + [Prerequisite](#prerequisite)  
 + [Install Extensions](#install-extensions)
 + [Create A Skeleton Project](#create-a-skeleton-project)
++ [Configure Skeleton Project](#configure-skeleton-project)
 
 
 # PREREQUISITE
@@ -9,6 +10,7 @@
 :bookmark_tabs:Java JDK and MAVEN installations are required regardless of the VS Code extensions:bookmark_tabs:  
 + [Install](http://www.oracle.com/technetwork/java/javase/downloads/index.html) and [Configure](https://stackoverflow.com/a/6521412) Java JDK.
 + [Install](http://maven.apache.org/download.cgi) and [configure](http://www.mkyong.com/maven/how-to-install-maven-in-windows/) Maven.
+
 
 # INSTALL [EXTENSIONS](https://code.visualstudio.com/docs/editor/extension-gallery)
 1. Open VS Code, click *Extensions* icon on [activity bar](https://code.visualstudio.com/docs/getstarted/userinterface#_activity-bar) to install the necessary extensions.
@@ -56,3 +58,9 @@
 
 7. The skeleton project build process may take up to minutes, if it is first ever Maven build on the machine. A successful build will be returned with the following message.
 ![](https://github.com/MsaasAPI/API/blob/master/Java/Images/015.png)
+
+
+# [CONFIGURE SKELETON PROJECT](https://stackoverflow.com/questions/46671308/how-to-create-a-java-maven-project-that-works-in-visual-studio-code/46727175#46727175)
+1. Switch folder by [opening folder](#create-a-skeleton-project) to the folder of the new project.
+
+2. 
