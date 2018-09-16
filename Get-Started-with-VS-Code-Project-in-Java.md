@@ -88,3 +88,22 @@
     ```
     ![](https://github.com/MsaasAPI/API/blob/master/Java/Images/020.png)
 
+7. Then type the following command, and press **Enter** key.  
+    ```
+    maven Executes common maven commands
+    ```
+    ![](https://github.com/MsaasAPI/API/blob/master/Java/Images/021.png)
+
+8. The file tasks.json is created at once.
+    ![](https://github.com/MsaasAPI/API/blob/master/Java/Images/022.png)
+
+9. Add the following new item to tasks.json array, and save file.
+    ```
+    {
+      "label": "compile",
+      "type": "shell",
+      "command": "mvn -B compile",
+      "group": "build"
+    },
+    ```
+    ![](https://github.com/MsaasAPI/API/blob/master/Java/Images/023.png)
