@@ -35,3 +35,6 @@
 + [RFC 7521 - Client Authentication and Authorization Grants](https://tools.ietf.org/html/rfc7521)
 + [SSL/TLS Certificate File Types/Extensions](https://blogs.msdn.microsoft.com/kaushal/2010/11/04/various-ssltls-certificate-file-typesextensions/)
 + [VS Code - Steps to Create New Java Project](https://stackoverflow.com/a/46727175)
++ [VS Code - Official Get Started for C#](https://code.visualstudio.com/docs/languages/csharp)
++ [VS Code - Official Get Started for Java](https://code.visualstudio.com/docs/languages/java)
++ [VS Code - Official Get Started for JavaScript](https://code.visualstudio.com/docs/languages/javascript)
