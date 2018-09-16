@@ -94,7 +94,7 @@
     ```
     ![](https://github.com/MsaasAPI/API/blob/master/Java/Images/021.png)
 
-8. The file tasks.json is created at once.
+8. The file [tasks.json](https://code.visualstudio.com/Docs/editor/tasks) is created at once.
     ![](https://github.com/MsaasAPI/API/blob/master/Java/Images/022.png)
 
 9. Add the following new item to tasks.json array, and save file.
