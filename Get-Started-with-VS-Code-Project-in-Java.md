@@ -32,18 +32,18 @@
 ![](https://github.com/MsaasAPI/API/blob/master/Java/Images/006.png)
 
 
-# CREATE A SKELETON PROJECT
+# [CREATE A SKELETON PROJECT](https://stackoverflow.com/a/46727175)
 1. Click [*Explorer*](https://code.visualstudio.com/docs/getstarted/userinterface#_explorer) icon on activity bar.
 ![](https://github.com/MsaasAPI/API/blob/master/Java/Images/007.png)
 
-2. Open a folder by either a. click Open Folder button, b. hotkey Ctrl K + Ctrl O, or c. **File** > **Open Folder…**.
+2. Open a folder by either a. click Open Folder button, b. hotkey **Ctrl K** + **Ctrl O**, or c. **File** > **Open Folder…**.
 ![](https://github.com/MsaasAPI/API/blob/master/Java/Images/008.png)
 ![](https://github.com/MsaasAPI/API/blob/master/Java/Images/009.png)
 
 3. Select target folder on [*File Explorer*](https://en.wikipedia.org/wiki/File_Explorer), and click **Select Folder** button.
 ![](https://github.com/MsaasAPI/API/blob/master/Java/Images/010.png)
 
-4. Toggle open the *Integrated Terminal* by either a. click **View** > **Terminal** or b. hotkey *Ctrl `*.
+4. Toggle open the *Integrated Terminal* by either a. click **View** > **Terminal** or b. hotkey **Ctrl `**.
 ![](https://github.com/MsaasAPI/API/blob/master/Java/Images/011.png)
 
 5. The Integrated Terminal shall appear at the bottom right corner. Note that there are [several shells available](https://code.visualstudio.com/docs/editor/integrated-terminal#_configuration): *Windows Command Line*, *PowerShell*, *Bash*, and *Git Bash*, which may be specified in [User Settings](https://code.visualstudio.com/docs/getstarted/settings).
@@ -60,7 +60,10 @@
 ![](https://github.com/MsaasAPI/API/blob/master/Java/Images/015.png)
 
 
-# [CONFIGURE SKELETON PROJECT](https://stackoverflow.com/questions/46671308/how-to-create-a-java-maven-project-that-works-in-visual-studio-code/46727175#46727175)
+# [CONFIGURE SKELETON PROJECT](https://stackoverflow.com/a/46727175)
 1. Switch folder by [opening folder](#create-a-skeleton-project) to the folder of the new project.
 
-2. 
+2. As soon as the folder is opened, the project will undergo initialization process. After completion, the [side bar](https://code.visualstudio.com/docs/getstarted/userinterface) shall looks something like this.
+![](https://github.com/MsaasAPI/API/blob/master/Java/Images/016.png)
+
+3. Open *Command Palette* by either a. hotkey **F1**, b. hotkey **Ctrl** + **Shift P**, or c. **View** > **Command Palette…**.
