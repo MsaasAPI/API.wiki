@@ -68,3 +68,16 @@
 ![](https://github.com/MsaasAPI/API/blob/master/Java/Images/016.png)
 
 3. Open *Command Palette* by either a. hotkey **F1**, b. hotkey **Ctrl** + **Shift P**, or c. **View** > **Command Palette…**.
+![](https://github.com/MsaasAPI/API/blob/master/Java/Images/017.png)
+
+4. The following popup palette will appear at top center of VS Code window.
+![](https://github.com/MsaasAPI/API/blob/master/Java/Images/018.png)
+
+
+5. Type the following command, and press **Enter** key.
+    ```
+    Tasks: Configure Task
+    ```
+![](https://github.com/MsaasAPI/API/blob/master/Java/Images/019.png)
+
+
