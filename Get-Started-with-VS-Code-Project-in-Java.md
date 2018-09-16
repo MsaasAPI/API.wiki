@@ -73,11 +73,16 @@
 4. The following popup palette will appear at top center of VS Code window.
 ![](https://github.com/MsaasAPI/API/blob/master/Java/Images/018.png)
 
-
 5. Type the following command, and press **Enter** key.
     ```
     Tasks: Configure Task
     ```
 ![](https://github.com/MsaasAPI/API/blob/master/Java/Images/019.png)
 
+:bookmark_tabs:Common follow-up command(s) may pop up and available for selection:bookmark_tabs:
+6. Then type the following command, and press **Enter** key.
+    ```
+    Create tasks.json file from template
+    ```
+![](https://github.com/MsaasAPI/API/blob/master/Java/Images/020.png)
 
