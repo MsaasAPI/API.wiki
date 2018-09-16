@@ -107,3 +107,16 @@
     },
     ```
     ![](https://github.com/MsaasAPI/API/blob/master/Java/Images/023.png)
+
+10. Click [pom.xml](https://maven.apache.org/guides/introduction/introduction-to-the-pom.html#What_is_a_POM
+) on the side bar.
+    ![](https://github.com/MsaasAPI/API/blob/master/Java/Images/024.png)
+
+11. Add the [following attribute](https://maven.apache.org/plugins/maven-compiler-plugin/examples/set-compiler-source-and-target.html) to avoid [mvn compilation error](https://github.com/spring-guides/gs-maven/issues/21) and enable newer Java framework features, such as lambda expression.
+    ```
+    <properties>
+    <maven.compiler.source>1.8</maven.compiler.source>
+    <maven.compiler.target>1.8</maven.compiler.target>
+    </properties>
+    ```
+    ![](https://github.com/MsaasAPI/API/blob/master/Java/Images/025.png)
