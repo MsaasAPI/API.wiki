@@ -31,6 +31,8 @@
 6. Verify all five extensions have been installed without error.
 ![](https://github.com/MsaasAPI/API/blob/master/Java/Images/006.png)
 
+7. Now, you are ready to download [MSaaS Case API](https://github.com/MsaasAPI/API) or [Azure Service Bus listener](https://github.com/MsaasAPI/SB) sample applications. The rest of this wiki page may be skipped unless you would like to create a project from scratch.
+
 
 # [CREATE A SKELETON PROJECT](https://stackoverflow.com/a/46727175)
 1. Click [*Explorer*](https://code.visualstudio.com/docs/getstarted/userinterface#_explorer) icon on activity bar.
