@@ -112,6 +112,8 @@
 ) on the side bar.
     ![](https://github.com/MsaasAPI/API/blob/master/Java/Images/024.png)
 
+:bookmark_tabs:If JRE is newer, consider [higher Java Compiler Compliance level](https://www.eclipse.org/eclipse/news/4.8/jdt.php#Java10) than 1.8:bookmark_tabs:
+
 11. Add the [following attribute](https://maven.apache.org/plugins/maven-compiler-plugin/examples/set-compiler-source-and-target.html) to avoid [mvn compilation error](https://github.com/spring-guides/gs-maven/issues/21) and enable newer Java framework features, such as lambda expression.
     ```
     <properties>
