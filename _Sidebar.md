@@ -5,7 +5,7 @@
         + Get Started
 + Java (VS Code)
     + [Get Started](https://github.com/MsaasAPI/API/wiki/Get-Started-with-VS-Code---Java-Console-Application)
-    + [One-Pager Sample App](https://github.com/MsaasAPI/API/wiki/Build-VS-Code-Java-Case-API-Console-Application)
+    + [One-Pager Sample App](https://github.com/MsaasAPI/API/wiki/Java-VS-Code-Case-API-Single-Page-Console-Application)
 + NodeJs (VS Code)
     + Get Started
 + Postman
