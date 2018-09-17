@@ -112,8 +112,6 @@
 ) on the side bar.
     ![](https://github.com/MsaasAPI/API/blob/master/Java/Images/024.png)
 
-:bookmark_tabs:If JRE is newer, consider [higher Java Compiler Compliance level](https://www.eclipse.org/eclipse/news/4.8/jdt.php#Java10) than 1.8:bookmark_tabs:
-
 11. Add the [following attribute](https://maven.apache.org/plugins/maven-compiler-plugin/examples/set-compiler-source-and-target.html) to avoid [mvn compilation error](https://github.com/spring-guides/gs-maven/issues/21) and enable newer Java framework features, such as lambda expression.
     ```
     <properties>
@@ -123,23 +121,38 @@
     ```
     ![](https://github.com/MsaasAPI/API/blob/master/Java/Images/025.png)
 
-12. Compile - Again, open *Command Palette*, type the following command, and hit **Enter** key.
+12. *(optional)* If your JRE version is newer, consider setting to [higher Java Compiler Compliance level](https://www.eclipse.org/eclipse/news/4.8/jdt.php#Java10) than 1.8 to avoid compilation warning like *The compiler compliance for JRE 10 is used*, although it is optional.
+    ```
+    <properties>
+    <maven.compiler.source>9</maven.compiler.source>
+    <maven.compiler.target>9</maven.compiler.target>
+    </properties>
+    ```
+
+    ```
+    <properties>
+    <maven.compiler.source>10</maven.compiler.source>
+    <maven.compiler.target>10</maven.compiler.target>
+    </properties>
+    ```
+
+13. Compile - Again, open *Command Palette*, type the following command, and hit **Enter** key.
     ```
     Tasks: Run Build Task
     ```
     ![](https://github.com/MsaasAPI/API/blob/master/Java/Images/026.png)
 
-13. Then type the following command, and press **Enter** key.  
+14. Then type the following command, and press **Enter** key.  
     ```
     Compile
     ```
     ![](https://github.com/MsaasAPI/API/blob/master/Java/Images/027.png)
 
-14. Then type the following command, and press **Enter** key.  
+15. Then type the following command, and press **Enter** key.  
     ```
     Continue without scanning the task output
     ```
     ![](https://github.com/MsaasAPI/API/blob/master/Java/Images/028.png)
 
-15. On the pop-up *Integrated Terminal*, verify the build is successful.
+16. On the pop-up *Integrated Terminal*, verify the build is successful.
 ![](https://github.com/MsaasAPI/API/blob/master/Java/Images/029.png)
