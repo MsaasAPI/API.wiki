@@ -7,7 +7,7 @@
     + Eclipse
         + Get Started
     + VS Code
-        + [Get Started](https://github.com/MsaasAPI/API/wiki/Get-Started-with-VS-Code-Project-in-Java)
+        + [Get Started](https://github.com/MsaasAPI/API/wiki/Get-Started-with-VS-Code---Java-Console-Application)
 + NodeJs
     + VS Code
 + Postman
