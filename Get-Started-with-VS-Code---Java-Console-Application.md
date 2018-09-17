@@ -1,3 +1,4 @@
+:bookmark_tabs:For those interested in [API](https://github.com/MsaasAPI/API) or [SB](https://github.com/MsaasAPI/SB) sample apps, only first 2 sections are mandatory:bookmark_tabs:
 # CONTENTS
 + [Prerequisite](#prerequisite)  
 + [Install Extensions](#install-extensions)
