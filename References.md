@@ -44,7 +44,10 @@
 + [Postman Importing External Libraries](http://blog.getpostman.com/2015/09/29/writing-a-behaviour-driven-api-testing-environment-within-postman/)
 
 ## VS Code
-+ [VS Code - Official Get Started for C#](https://code.visualstudio.com/docs/languages/csharp)
-+ [VS Code - Official Get Started for Java](https://code.visualstudio.com/docs/languages/java)
-+ [VS Code - Official Get Started for JavaScript](https://code.visualstudio.com/docs/languages/javascript)
++ [On pom.xml](https://maven.apache.org/guides/introduction/introduction-to-the-pom.html)
++ [VS Code - Debugging](https://code.visualstudio.com/Docs/editor/debugging)
++ [VS Code - Official Get Started with C#](https://code.visualstudio.com/docs/languages/csharp)
++ [VS Code - Official Get Started with Java](https://code.visualstudio.com/docs/languages/java)
++ [VS Code - Official Get Started with JavaScript](https://code.visualstudio.com/docs/languages/javascript)
 + [VS Code - Steps to Create New Java Project](https://stackoverflow.com/a/46727175)
++ [VS Code - UI](https://code.visualstudio.com/docs/getstarted/userinterface)
