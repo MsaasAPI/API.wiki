@@ -156,3 +156,19 @@
 
 16. On the pop-up *Integrated Terminal*, verify the build is successful.
 ![](https://github.com/MsaasAPI/API/blob/master/Java/Images/029.png)
+
+17. Press **F5** key to launch the debugger. During the first-time launch, select **Java** for the following pop-up query.
+![](https://github.com/MsaasAPI/API/blob/master/Java/Images/030.png)
+
+18. Verify the *Hello World!* message appears on the *[Debug Console](https://code.visualstudio.com/Docs/editor/debugging#_debug-console-repl)*.
+![](https://github.com/MsaasAPI/API/blob/master/Java/Images/031.png)
+
+19. *(optional)* When launching console application in debug mode, there are three [console options](https://code.visualstudio.com/docs/editor/debugging#_launchjson-attributes) 1. internalConsole, 2. integratedTerminal, or 3. externalTerminal. This can be configured in *launch.json*. As seen below, there are two debug launch modes, each with its own console option. For consistency, consider assign same option for both launch modes.
+![](https://github.com/MsaasAPI/API/blob/master/Java/Images/032.png)
+    + Internal Console:
+    ![](https://github.com/MsaasAPI/API/blob/master/Java/Images/033.png)    
+    + Integrated Terminal:
+    ![](https://github.com/MsaasAPI/API/blob/master/Java/Images/034.png)    
+    + External Terminal:
+    ![](https://github.com/MsaasAPI/API/blob/master/Java/Images/035.png)    
+
