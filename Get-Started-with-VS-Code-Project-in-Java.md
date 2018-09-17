@@ -68,7 +68,7 @@
 2. As soon as the folder is opened, the project will undergo initialization process. After completion, the [side bar](https://code.visualstudio.com/docs/getstarted/userinterface) shall looks something like this.  
 ![](https://github.com/MsaasAPI/API/blob/master/Java/Images/016.png)
 
-3. Open *Command Palette* by either a. hotkey **F1**, b. hotkey **Ctrl** + **Shift P**, or c. **View** > **Command Palette…**.
+3. Create *tasks.json* - Open *Command Palette* by either a. hotkey **F1**, b. hotkey **Ctrl** + **Shift P**, or c. **View** > **Command Palette…**.
 ![](https://github.com/MsaasAPI/API/blob/master/Java/Images/017.png)
 
 4. The following popup palette will appear at top center of VS Code window.
@@ -120,3 +120,24 @@
     </properties>
     ```
     ![](https://github.com/MsaasAPI/API/blob/master/Java/Images/025.png)
+
+12. Compile - Again, open *Command Palette*, type the following command, and hit **Enter** key.
+    ```
+    Tasks: Run Build Task
+    ```
+    ![](https://github.com/MsaasAPI/API/blob/master/Java/Images/026.png)
+
+13. Then type the following command, and press **Enter** key.  
+    ```
+    Compile
+    ```
+    ![](https://github.com/MsaasAPI/API/blob/master/Java/Images/027.png)
+
+14. Then type the following command, and press **Enter** key.  
+    ```
+    Continue without scanning the task output
+    ```
+    ![](https://github.com/MsaasAPI/API/blob/master/Java/Images/028.png)
+
+15. On the pop-up *Integrated Terminal*, verify the build is successful.
+![](https://github.com/MsaasAPI/API/blob/master/Java/Images/029.png)
