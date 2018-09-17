@@ -1,6 +1,7 @@
 + [AAD Client Assertion (JWT) for Access (Bearer) Token Guide](https://docs.microsoft.com/en-us/azure/architecture/multitenant-identity/client-assertion)
 + [AAD Tenant](https://docs.microsoft.com/en-us/previous-versions/azure/azure-services/jj573650(v=azure.100)#what-is-an-azure-ad-tenant)
 + [AAD Token Reference](https://docs.microsoft.com/en-us/azure/active-directory/develop/v1-id-and-access-tokens)
++ [ADAL for Java](https://github.com/AzureAD/azure-activedirectory-library-for-java)
 + [Client Assertion (JWT) for Access (Bearer) Token with Postman](https://medium.com/adobetech/using-postman-for-jwt-authentication-on-adobe-in-7573428ffe7f) 
 + [Git - Get Started from Git](https://git-scm.com/book/en/v1/Getting-Started-About-Version-Control)
 + [Git - Get Started from GitHub](https://help.github.com/articles/set-up-git/)
