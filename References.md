@@ -1,17 +1,29 @@
+## AAD
 + [AAD Client Assertion (JWT) for Access (Bearer) Token Guide](https://docs.microsoft.com/en-us/azure/architecture/multitenant-identity/client-assertion)
 + [AAD Tenant](https://docs.microsoft.com/en-us/previous-versions/azure/azure-services/jj573650(v=azure.100)#what-is-an-azure-ad-tenant)
 + [AAD Token Reference](https://docs.microsoft.com/en-us/azure/active-directory/develop/v1-id-and-access-tokens)
 + [ADAL for Java](https://github.com/AzureAD/azure-activedirectory-library-for-java)
 + [Client Assertion (JWT) for Access (Bearer) Token with Postman](https://medium.com/adobetech/using-postman-for-jwt-authentication-on-adobe-in-7573428ffe7f) 
++ [RFC 6750 - Bearer Token](https://tools.ietf.org/html/rfc6750)
++ [RFC 7515 - JWS](https://tools.ietf.org/html/rfc7515)
++ [RFC 7519 - JWT](https://tools.ietf.org/html/rfc7519)
++ [RFC 7521 - Client Authentication and Authorization Grants](https://tools.ietf.org/html/rfc7521)
++ [SSL/TLS Certificate File Types/Extensions](https://blogs.msdn.microsoft.com/kaushal/2010/11/04/various-ssltls-certificate-file-typesextensions/)
+
+## GIT
 + [Git - Get Started from Git](https://git-scm.com/book/en/v1/Getting-Started-About-Version-Control)
 + [Git - Get Started from GitHub](https://help.github.com/articles/set-up-git/)
+
+## MSaaS Case API
++ [MSaas API Swagger Documentation](https://msegksdev.trafficmanager.net/swagger/ui/index?sapId=2e12ea69-0884-9b66-8431-13094bcbe81e#!/Cases)
+
+## POSTMAN
 + [HTTP Response Status Codes](https://developer.mozilla.org/en-US/docs/Web/HTTP/Status)
 + [JavaScript eval() Usage Warning](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/eval)
 + [JavaScript Sanitize HTML Tags](https://ourcodeworld.com/articles/read/376/how-to-strip-html-from-a-string-extract-only-text-content-in-javascript)
 + [JavaScript Sanitize HTML Tags with REGEX Warning](https://stackoverflow.com/questions/1732348/regex-match-open-tags-except-xhtml-self-contained-tags/1732454#1732454)
 + [JsRsaSign Usage Tutorial](https://github.com/kjur/jsrsasign/wiki/Tutorial-for-JWS-generation)
 + [JWT Authentication with Postman](https://developer.sallinggroup.com/api-reference#guides-jwt-authentication-in-postman) 
-+ [MSaas API Swagger Documentation](https://msegksdev.trafficmanager.net/swagger/ui/index?sapId=2e12ea69-0884-9b66-8431-13094bcbe81e#!/Cases)
 + [Postman Collection](https://www.getpostman.com/collection)
 + [Postman Collection Data Format](https://www.getpostman.com/docs/v6/postman/collections/data_formats)
 + [Postman Collection Sharing](https://www.getpostman.com/docs/v6/postman/collections/sharing_collections)
@@ -30,11 +42,8 @@
 + [Postman Test Scripts](https://www.getpostman.com/docs/v6/postman/scripts/test_scripts)
 + [Postman Collection/Folder-level Test Scripts](https://www.getpostman.com/docs/v6/postman/scripts/test_scripts#adding-a-test-script-to-a-collection-or-folder)
 + [Postman Importing External Libraries](http://blog.getpostman.com/2015/09/29/writing-a-behaviour-driven-api-testing-environment-within-postman/)
-+ [RFC 6750 - Bearer Token](https://tools.ietf.org/html/rfc6750)
-+ [RFC 7515 - JWS](https://tools.ietf.org/html/rfc7515)
-+ [RFC 7519 - JWT](https://tools.ietf.org/html/rfc7519)
-+ [RFC 7521 - Client Authentication and Authorization Grants](https://tools.ietf.org/html/rfc7521)
-+ [SSL/TLS Certificate File Types/Extensions](https://blogs.msdn.microsoft.com/kaushal/2010/11/04/various-ssltls-certificate-file-typesextensions/)
+
+## VS Code
 + [VS Code - Official Get Started for C#](https://code.visualstudio.com/docs/languages/csharp)
 + [VS Code - Official Get Started for Java](https://code.visualstudio.com/docs/languages/java)
 + [VS Code - Official Get Started for JavaScript](https://code.visualstudio.com/docs/languages/javascript)
