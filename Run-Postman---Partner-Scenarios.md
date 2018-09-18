@@ -12,7 +12,7 @@
 
 # PREREQUISITE
 + [Get started with Postman to Access MSaaS API](https://github.com/MsaasAPI/API/wiki/Get-started-with-Postman-to-Access-MSaaS-API).
-+ *(optional)* Gain some familiarity with [Postman debugging tools](https://www.getpostman.com/docs/v6/postman/collection_runs/debugging_a_collection_run).
++ Gain some familiarity with [Postman debugging tools] <sup>*optional*</sup>(https://www.getpostman.com/docs/v6/postman/collection_runs/debugging_a_collection_run).
 
 
 # FOLDER-LEVEL PRE-REQUEST SCRIPT RUN
@@ -79,11 +79,11 @@
 8. After getting response, verify response status/code is *200 OK* and the case JSON appears in the response **Body** tab.
 ![](https://github.com/MsaasAPI/API/blob/master/Postman/Images/034.png)
 
-9. *(optional)* Alternatively, the case JSON can be found on **Response Body** of the request on [Postman console](http://blog.getpostman.com/2016/08/26/the-postman-console/) as well. Just to make sure the Postman console has to be launched and ready prior to sending the request.
+9. <sup>*optional*</sup> Alternatively, the case JSON can be found on **Response Body** of the request on [Postman console](http://blog.getpostman.com/2016/08/26/the-postman-console/) as well. Just to make sure the Postman console has to be launched and ready prior to sending the request.
 ![](https://github.com/MsaasAPI/API/blob/master/Postman/Images/035.png)
 
 :heavy_exclamation_mark::heavy_exclamation_mark:**Parsing HTML by REGEX incurs [security risk](https://stackoverflow.com/questions/1732348/regex-match-open-tags-except-xhtml-self-contained-tags/1732454#1732454). Use as last resort on trusted source**:heavy_exclamation_mark::heavy_exclamation_mark:  
-10. *(optional)* Click **Tests** tab of main Postman app, case attribute parsing script can be found. The pseudocode outlines the high-levels.
+10. <sup>*optional*</sup> Click **Tests** tab of main Postman app, case attribute parsing script can be found. The pseudocode outlines the high-levels.
 
     if no JSON or JSON does not contain the case:
         log message and return
@@ -120,16 +120,16 @@
 3. Make sure **100 SandBox Create a Case** request is in focus, Environment is set to **Msaas Api DEV**, and the request **Body** tab contains valid case JSON. Click **Send** button.
 ![](https://github.com/MsaasAPI/API/blob/master/Postman/Images/037.png)
 
-4. *(optional)* In the case JSON in the request **Body** tab, multiple occurrences of *{{xxx}}* can be found. They are either [Global/Environment variables](https://www.getpostman.com/docs/v6/postman/environments_and_globals/variables#accessing-variables-in-the-request-builder) or [dynamic variables](https://www.getpostman.com/docs/v6/postman/environments_and_globals/variables#dynamic-variables).
+4. <sup>*optional*</sup> In the case JSON in the request **Body** tab, multiple occurrences of *{{xxx}}* can be found. They are either [Global/Environment variables](https://www.getpostman.com/docs/v6/postman/environments_and_globals/variables#accessing-variables-in-the-request-builder) or [dynamic variables](https://www.getpostman.com/docs/v6/postman/environments_and_globals/variables#dynamic-variables).
 ![](https://github.com/MsaasAPI/API/blob/master/Postman/Images/038.png)
 
 5. After getting response, verify response status/code is *201 Created* and the new case number appears in the response **Body** tab.
 ![](https://github.com/MsaasAPI/API/blob/master/Postman/Images/039.png)
 
-6. *(optional)* Alternatively, the new case number can be found on **Response Body** of the request on [Postman console](http://blog.getpostman.com/2016/08/26/the-postman-console/) as well. Just to make sure the Postman console has to be launched and ready prior to sending the request.
+6. <sup>*optional*</sup> Alternatively, the new case number can be found on **Response Body** of the request on [Postman console](http://blog.getpostman.com/2016/08/26/the-postman-console/) as well. Just to make sure the Postman console has to be launched and ready prior to sending the request.
 ![](https://github.com/MsaasAPI/API/blob/master/Postman/Images/040.png)
 
-7. *(optional)* Click **Tests** tab of main Postman app, case number parsing script can be found. This is used to store the case number in variable "100s_200s_CaseNumber".
+7. <sup>*optional*</sup> Click **Tests** tab of main Postman app, case number parsing script can be found. This is used to store the case number in variable "100s_200s_CaseNumber".
     ```
     pm.environment.set("100s_200s_CaseNumber", pm.response.json().CaseNumber);
     ```
@@ -147,7 +147,7 @@
 4. After getting response, verify response status/code is *201 Created* and the new note ID GUID appears in the response **Body** tab.
 ![](https://github.com/MsaasAPI/API/blob/master/Postman/Images/043.png)
 
-5. *(optional)* Click **Pre-request Script** tab, timestamp parsing script can be found (pseudocode below). This is used to store the the timestamp in variable "100s_200s_CurrentDateTime".
+5. <sup>*optional*</sup> Click **Pre-request Script** tab, timestamp parsing script can be found (pseudocode below). This is used to store the the timestamp in variable "100s_200s_CurrentDateTime".
     ```
     get current datetime
     parse hour
@@ -172,7 +172,7 @@
 4. After getting response, verify response status/code is *201 Created* and the new contact ID GUID appears in the response **Body** tab.
 ![](https://github.com/MsaasAPI/API/blob/master/Postman/Images/046.png)
 
-5. *(optional)* If response status/code is *404 Not Found*, one common reason may be that the value of variable *{{140_DefaultCustomerIdGuid}}* is not updated to match the Customer ID GUID of the target case. It is advisable to always run **200 v1 Get Case** request before adding contact so that the Customer ID GUID may be updated programmatically, unless the user opt for manual update.
+5. <sup>*optional*</sup> If response status/code is *404 Not Found*, one common reason may be that the value of variable *{{140_DefaultCustomerIdGuid}}* is not updated to match the Customer ID GUID of the target case. It is advisable to always run **200 v1 Get Case** request before adding contact so that the Customer ID GUID may be updated programmatically, unless the user opt for manual update.
 ![](https://github.com/MsaasAPI/API/blob/master/Postman/Images/047.png)
 
 
@@ -188,7 +188,7 @@
 4. After getting response, verify response status/code is *204 No Content*.
 ![](https://github.com/MsaasAPI/API/blob/master/Postman/Images/050.png)
 
-5. *(optional)* If response status/code is *404 Not Found*, one common reason may be that the value of variable *{{140_DefaultCustomerIdGuid}}* and/or *{{145_NewestContactIdGuid}}* is not updated to match the those of the target case. It is advisable to always run **200 v1 Get Case** request before modifying contact so that the Customer ID GUID may be updated programmatically, unless the user opt for manual update. Also note that *{{145_NewestContactIdGuid}}* points to the newest contact. Therefore, if update on older contact of the case is intended, please so modify manually.
+5. <sup>*optional*</sup> If response status/code is *404 Not Found*, one common reason may be that the value of variable *{{140_DefaultCustomerIdGuid}}* and/or *{{145_NewestContactIdGuid}}* is not updated to match the those of the target case. It is advisable to always run **200 v1 Get Case** request before modifying contact so that the Customer ID GUID may be updated programmatically, unless the user opt for manual update. Also note that *{{145_NewestContactIdGuid}}* points to the newest contact. Therefore, if update on older contact of the case is intended, please so modify manually.
 ![](https://github.com/MsaasAPI/API/blob/master/Postman/Images/051.png)
 
 
@@ -206,5 +206,5 @@
 4. After getting response, verify response status/code is *204 No Content*.
 ![](https://github.com/MsaasAPI/API/blob/master/Postman/Images/055.png)
 
-5. *(optional)* If response status/code is *404 Not Found*, one common reason may be that the value of variable *{{110_PartnerCaseReferenceIdGuid}}* is not updated to match the those of the target case. It is advisable to always run **200 v1 Get Case** request before adding contact so that the PartnerCaseReferences ID GUID may be updated programmatically, unless the user opt for manual update.
+5. <sup>*optional*</sup> If response status/code is *404 Not Found*, one common reason may be that the value of variable *{{110_PartnerCaseReferenceIdGuid}}* is not updated to match the those of the target case. It is advisable to always run **200 v1 Get Case** request before adding contact so that the PartnerCaseReferences ID GUID may be updated programmatically, unless the user opt for manual update.
 ![](https://github.com/MsaasAPI/API/blob/master/Postman/Images/056.png)
