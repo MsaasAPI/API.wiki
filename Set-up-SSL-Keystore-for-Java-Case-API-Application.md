@@ -26,7 +26,7 @@
 
 5. Import private key certificate with the following command.
     ```
-    keytool -importkeystore -srckeystore "C:\Users\v-juili\OneDrive - Microsoft\Partners\Contoso\Certs\msaas-contoso-caseexchange-test.pfx" -srcstoretype pkcs12 -destkeystore myFavKeyStoreName.jks -deststoretype JKS
+    keytool -importkeystore -srckeystore "yourPath\yourPrivateKey.pfx" -srcstoretype pkcs12 -destkeystore myFavKeyStoreName.jks -deststoretype JKS
     ```
     ![](https://github.com/MsaasAPI/API/blob/master/Java/Images/040.png)
 
