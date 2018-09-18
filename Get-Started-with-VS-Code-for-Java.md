@@ -29,4 +29,4 @@
 6. Verify all five extensions have been installed without error.
 ![](https://github.com/MsaasAPI/API/blob/master/Java/Images/006.png)
 
-7. Now, you are ready to download and run [MSaaS Case API](https://github.com/MsaasAPI/API) or [Azure Service Bus listener](https://github.com/MsaasAPI/SB) sample applications. The rest of this wiki page may be skipped unless you would like to create a project from scratch.
+7. Now, you are ready to download and run [MSaaS Case API](https://github.com/MsaasAPI/API) or [Azure Service Bus listener](https://github.com/MsaasAPI/SB) sample applications.
