@@ -12,7 +12,7 @@
 
 # PREREQUISITE
 + [Get started with Postman to Access MSaaS API](https://github.com/MsaasAPI/API/wiki/Get-started-with-Postman-to-Access-MSaaS-API).
-+ Gain some familiarity with [Postman debugging tools] <sup>*optional*</sup>(https://www.getpostman.com/docs/v6/postman/collection_runs/debugging_a_collection_run).
++ Gain some familiarity with [Postman debugging tools](https://www.getpostman.com/docs/v6/postman/collection_runs/debugging_a_collection_run) <sup>*optional*</sup>.
 
 
 # FOLDER-LEVEL PRE-REQUEST SCRIPT RUN
