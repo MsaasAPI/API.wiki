@@ -11,7 +11,7 @@
 + [Set Up Keystore](https://github.com/MsaasAPI/API/wiki/Set-up-SSL-Keystore-for-Java-Case-API-Application)
 + [One-Pager Sample App](https://github.com/MsaasAPI/API/wiki/Java-VS-Code-Case-API-Single-Page-Console-Application)
 + [SOLID Sample App](https://github.com/MsaasAPI/API/wiki/Java-VS-Code-Case-API-SOLID-Console-Application)
-+ *optional* [Start from Scratch](https://github.com/MsaasAPI/API/wiki/Get-Started-with-Skeleton-Project)
++ [Start from Scratch](https://github.com/MsaasAPI/API/wiki/Get-Started-with-Skeleton-Project) *optional*
 
 # NODEJS
 #### VS Code
