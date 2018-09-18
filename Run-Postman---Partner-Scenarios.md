@@ -108,7 +108,7 @@
     else:
         print all notes and the newest note without HTML tags
 
-11. As shown above, **GET 200 v1 Get Case** parses multiple crucial attributes useful for other scenarios. For example, the value stored in *110_PartnerCaseReferenceIdGuid* can be utilized in the requests **110 P. Agent Assigned** and **xxx clase closed** as part of the URL, and the value stored in *140_DefaultCustomerIdGuid* can be utilized in the requests **140 Contact Create** and **145 Contact Update** as part of the URL.
+11. <sup>*optional*</sup> As shown above, **GET 200 v1 Get Case** parses multiple crucial attributes useful for other scenarios. For example, the value stored in *110_PartnerCaseReferenceIdGuid* can be utilized in the requests **110 P. Agent Assigned** and **xxx clase closed** as part of the URL, and the value stored in *140_DefaultCustomerIdGuid* can be utilized in the requests **140 Contact Create** and **145 Contact Update** as part of the URL.
 
 
 # RUN POST CASE REQUEST
