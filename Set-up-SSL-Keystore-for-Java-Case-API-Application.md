@@ -24,7 +24,7 @@
 4. Answer several questions (or left some blank). Type y or yes to confirm the information. If prompted for domain password, it may be left blank and simply press Return/Enter to proceed.
 ![](https://github.com/MsaasAPI/API/blob/master/Java/Images/039.png)
 
-5. Import private key certificate with the following command.
+5. [Import private key certificate](https://docs.oracle.com/javase/7/docs/technotes/tools/solaris/keytool.html) with the following command.
     ```
     keytool -importkeystore -srckeystore "yourPath\yourPrivateKey.pfx" -srcstoretype pkcs12 -destkeystore myFavKeyStoreName.jks -deststoretype JKS
     ```
