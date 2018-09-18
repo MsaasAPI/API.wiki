@@ -11,9 +11,9 @@
 + [SSL/TLS Certificate File Types/Extensions](https://blogs.msdn.microsoft.com/kaushal/2010/11/04/various-ssltls-certificate-file-typesextensions/)
 
 ## GIT
-+ [Git - Get Started from Git](https://git-scm.com/book/en/v1/Getting-Started-About-Version-Control)
-+ [Git - Get Started from GitHub](https://help.github.com/articles/set-up-git/)
-+ [Git - Complete List of GitHub Markdown Emoji Markup](https://gist.github.com/rxaviers/7360908)
++ [Complete List of GitHub Markdown Emoji Markup](https://gist.github.com/rxaviers/7360908)
++ [Get Started from Git](https://git-scm.com/book/en/v1/Getting-Started-About-Version-Control)
++ [Get Started from GitHub](https://help.github.com/articles/set-up-git/)
 
 ## MSaaS Case API
 + [MSaas API Swagger Documentation](https://msegksdev.trafficmanager.net/swagger/ui/index?sapId=2e12ea69-0884-9b66-8431-13094bcbe81e#!/Cases)
