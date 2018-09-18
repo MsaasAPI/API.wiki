@@ -33,7 +33,7 @@
     ```
     openssl ciphers
     ```
-    ![](https://github.com/MsaasAPI/API/blob/master/Java/Images/045.png)
+    ![](https://github.com/MsaasAPI/API/blob/master/Java/Images/047.png)
 
 10. <sup>*optional*</sup> For other common commands and usages, see [Command Line Utilies](https://wiki.openssl.org/index.php/Command_Line_Utilities) wiki page.
 ![](https://github.com/MsaasAPI/API/blob/master/Java/Images/046.png)
