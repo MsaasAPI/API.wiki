@@ -2,9 +2,9 @@
 + [Prerequisite](#prerequisite)  
 + [Create Environment](#create-environment)
 + [Import Collection](#import-collection)
-+ [Additional Preparations](#optional-additional-preparations)<sup>*optional*</sup>
++ [Additional Preparations](#additional-preparations-optional)<sup>*optional*</sup>
 + [Script Execution](#script-execution)
-+ [Script Execution Walk-through](#optional-script-execution-walk-through)<sup>*optional*</sup>
++ [Script Execution Walk-through](#script-execution-walk-through-optional)<sup>*optional*</sup>
 
 # PREREQUISITE
 + [Install Postman](https://www.getpostman.com/apps).
@@ -78,7 +78,7 @@
     SupportAreaPath | The routing parameter used to direct request to Azure Stack team
 
 
-# ADDITIONAL PREPARATIONS<sup>*optional*</sup>
+# ADDITIONAL PREPARATIONS <sup>*optional*</sup>
 1. Go to Menu bar > **View** > **Show Postman Console** to open [Postman Console](http://blog.getpostman.com/2016/08/26/the-postman-console/).
 ![](https://github.com/MsaasAPI/API/blob/master/Postman/Images/016.png)
 
@@ -113,7 +113,7 @@
 5. Now, we are ready to [run some scenarios](https://github.com/MsaasAPI/API/wiki/Run-Postman-Scenarios) against MSaaS API. The rest of article below is optional but informational.
 
 
-# SCRIPT EXECUTION WALK-THROUGH<sup>*optional*</sup>
+# SCRIPT EXECUTION WALK-THROUGH <sup>*optional*</sup>
 1. Switch to Postman Console, and verify the existence of various transactions with [successful response status codes](https://developer.mozilla.org/en-US/docs/Web/HTTP/Status#Successful_responses) (200 for GET, 201 for POST, 204 for PATCH, etc).
 ![](https://github.com/MsaasAPI/API/blob/master/Postman/Images/024.png)
 
