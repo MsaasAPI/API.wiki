@@ -32,6 +32,6 @@
 
 
 # NEXT STEPS
-1. Before proceed further on MSaaS Case API app implementation, make sure to [set up keystore](https://github.com/MsaasAPI/API/wiki/Set-up-SSL-Keystore-for-Java-Case-API-Application#create-keystore) and [import self-signed private key certificate](https://github.com/MsaasAPI/API/wiki/Set-up-SSL-Keystore-for-Java-Case-API-Application#import-private-key). For details, see 
+1. Before proceed further on MSaaS Case API app implementation, make sure to [set up keystore](https://github.com/MsaasAPI/API/wiki/Set-up-SSL-Keystore-for-Java-Case-API-Application#create-keystore) and [import self-signed private key certificate](https://github.com/MsaasAPI/API/wiki/Set-up-SSL-Keystore-for-Java-Case-API-Application#import-private-key).
 
 2. Now, you are ready to download and run [MSaaS Case API](https://github.com/MsaasAPI/API) or [Azure Service Bus listener](https://github.com/MsaasAPI/SB) sample applications.
