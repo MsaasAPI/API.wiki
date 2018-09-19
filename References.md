@@ -16,9 +16,9 @@
 + [Get Started from GitHub](https://help.github.com/articles/set-up-git/)
 
 ## Java Keytool
-+ [Java keytool - Import *pfx into keystore](https://stackoverflow.com/a/4714112)
-+ [Java keytool - Key and Certificate Management Tool](https://docs.oracle.com/javase/7/docs/technotes/tools/solaris/keytool.html)
-+ [Java keytool - References](https://docs.oracle.com/javase/10/tools/keytool.htm#JSWOR-GUID-5990A2E4-78E3-47B7-AE75-6D1826259549)
++ [Import *pfx into keystore](https://stackoverflow.com/a/4714112)
++ [Key and Certificate Management Tool](https://docs.oracle.com/javase/7/docs/technotes/tools/solaris/keytool.html)
++ [Oracle Keytool References](https://docs.oracle.com/javase/10/tools/keytool.htm#JSWOR-GUID-5990A2E4-78E3-47B7-AE75-6D1826259549)
 
 ## MSaaS Case API
 + [MSaas API Swagger Documentation](https://msegksdev.trafficmanager.net/swagger/ui/index?sapId=2e12ea69-0884-9b66-8431-13094bcbe81e#!/Cases)
