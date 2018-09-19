@@ -33,13 +33,13 @@
     ```
     ![](https://github.com/MsaasAPI/API/blob/master/Java/Images/048.png)
 
-2. *<sup>optional</sup> Supply both keystore *(Enter destination keystore password)* and private key *(Enter source keystore password)* passwords. Press **Enter** key and verify the result.
+2. *<sup>optional</sup>* Supply both keystore *(Enter destination keystore password)* and private key *(Enter source keystore password)* passwords. Press **Enter** key and verify the result.
     ![](https://github.com/MsaasAPI/API/blob/master/Java/Images/049.png)
 
-3. *<sup>optional</sup> Verify the Certificate info inside the keystore with the following command.
+3. *<sup>optional</sup>* Verify the Certificate info inside the keystore with the following command.
     ```
     keytool -list -keystore myFavKeyStoreName.jks
     ```
 
-4. *<sup>optional</sup> After supplying Keystore password, at least 2 certificates will appear. Ignore *mydomain* certificate.
+4. *<sup>optional</sup>* After supplying Keystore password, at least 2 certificates will appear. Ignore *mydomain* certificate.
     ![](https://github.com/MsaasAPI/API/blob/master/Java/Images/050.png)
