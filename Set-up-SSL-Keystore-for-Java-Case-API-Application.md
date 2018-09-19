@@ -33,7 +33,7 @@
     ```
     ![](https://github.com/MsaasAPI/API/blob/master/Java/Images/048.png)
 
-2. *<sup>optional</sup>* Supply both keystore *(Enter destination keystore password)* and private key *(Enter source keystore password)* passwords. Press **Enter** key and verify the result.
+2. Supply both keystore *(Enter destination keystore password)* and private key *(Enter source keystore password)* passwords. Press **Enter** key and verify the result.
     ![](https://github.com/MsaasAPI/API/blob/master/Java/Images/049.png)
 
 3. *<sup>optional</sup>* Verify the Certificate info inside the keystore with the following command.
