@@ -1,6 +1,7 @@
 # CONTENTS
 + [Prerequisite](#prerequisite)  
 + [Install Extensions](#install-extensions)
++ [Next Steps](#next-steps)
 
 
 # PREREQUISITE
@@ -29,4 +30,8 @@
 6. Verify all five extensions have been installed without error.
 ![](https://github.com/MsaasAPI/API/blob/master/Java/Images/006.png)
 
-7. Now, you are ready to download and run [MSaaS Case API](https://github.com/MsaasAPI/API) or [Azure Service Bus listener](https://github.com/MsaasAPI/SB) sample applications.
+
+# NEXT STEPS
+1. Before proceed further on MSaaS Case API app implementation, make sure to [set up keystore](https://github.com/MsaasAPI/API/wiki/Set-up-SSL-Keystore-for-Java-Case-API-Application#create-keystore) and [import self-signed private key certificate](https://github.com/MsaasAPI/API/wiki/Set-up-SSL-Keystore-for-Java-Case-API-Application#import-private-key). For details, see 
+
+2. Now, you are ready to download and run [MSaaS Case API](https://github.com/MsaasAPI/API) or [Azure Service Bus listener](https://github.com/MsaasAPI/SB) sample applications.
