@@ -1,6 +1,7 @@
 # CONTENTS
 + [Prerequisite](#prerequisite)  
 + [Create Keystore](#create-keystore)
++ [Import Private Key](#import-private-key)
 
 
 # PREREQUISITE
@@ -24,9 +25,21 @@
 4. Answer several questions (or left some blank). Type y or yes to confirm the information. If prompted for domain password, it may be left blank and simply press Return/Enter to proceed.
 ![](https://github.com/MsaasAPI/API/blob/master/Java/Images/039.png)
 
-5. [Import private key certificate](https://docs.oracle.com/javase/7/docs/technotes/tools/solaris/keytool.html) with the following command.
+
+# IMPORT PRIVATE KEY
+1. [Import private key certificate](https://docs.oracle.com/javase/7/docs/technotes/tools/solaris/keytool.html) with the following command.
     ```
     keytool -importkeystore -srckeystore "yourPath\yourPrivateKey.pfx" -srcstoretype pkcs12 -destkeystore myFavKeyStoreName.jks -deststoretype JKS
     ```
-    ![](https://github.com/MsaasAPI/API/blob/master/Java/Images/040.png)
+    ![](https://github.com/MsaasAPI/API/blob/master/Java/Images/048.png)
 
+2. *<sup>optional</sup> Supply both keystore *(Enter destination keystore password)* and private key *(Enter source keystore password)* passwords. Press **Enter** key and verify the result.
+    ![](https://github.com/MsaasAPI/API/blob/master/Java/Images/049.png)
+
+3. *<sup>optional</sup> Verify the Certificate info inside the keystore with the following command.
+    ```
+    keytool -list -keystore myFavKeyStoreName.jks
+    ```
+
+4. *<sup>optional</sup> After supplying Keystore password, at least 2 certificates will appear. Ignore *mydomain* certificate.
+    ![](https://github.com/MsaasAPI/API/blob/master/Java/Images/050.png)
