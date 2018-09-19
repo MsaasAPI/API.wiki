@@ -1,6 +1,6 @@
 Per [OpenSSL](https://www.openssl.org/) and [IBM](https://www.ibm.com/support/knowledgecenter/en/SSWHYP_4.0.0/com.ibm.apimgmt.cmc.doc/task_apionprem_gernerate_self_signed_openSSL.html) sources, OpenSSL is a robust, commercial-grade, and full-featured toolkit for the Transport Layer Security (TLS) and Secure Sockets Layer (SSL) protocols. It is also a general-purpose cryptography library, which provides an encryption transport layer on top of the normal communications layer, allowing it to be intertwined with many network applications and services. 
 
-OpenSSL may be installed from various source, such as the [official website](https://www.openssl.org/source/), [GitHub repository](https://github.com/openssl/openssl), or [OpenSSL Wiki - Binary Distribution](https://wiki.openssl.org/index.php/Binaries). In this page, [Shining Light Productions](http://slproweb.com/products/Win32OpenSSL.html) will be leveraged.
+OpenSSL may be installed from various source, such as the [official website](https://www.openssl.org/source/), [GitHub repository](https://github.com/openssl/openssl), or [OpenSSL Wiki - Binary Distribution](https://wiki.openssl.org/index.php/Binaries). In this page, [Shining Light Productions](http://slproweb.com/products/Win32OpenSSL.html) will be leveraged, since the installer executable shields us from directly dealing with binaries.
 ![](https://github.com/MsaasAPI/API/blob/master/Java/Images/040.png)
 
 1. Download proper OpenSSL installer. In this document, *Win64 OpenSSL v1.1.1* installer will be downloaded.
