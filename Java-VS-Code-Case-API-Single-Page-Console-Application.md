@@ -6,7 +6,8 @@
 
 
 # PREREQUISITE
-Complete [Get Started with VS Code Java Console Application](https://github.com/MsaasAPI/API/wiki/Get-Started-with-VS-Code---Java-Console-Application).
++ Complete [Get Started with VS Code Java Console Application](https://github.com/MsaasAPI/API/wiki/Get-Started-with-VS-Code---Java-Console-Application).
++ Complete [Set up SSL Keystore for Java Case API Application](https://github.com/MsaasAPI/API/wiki/Set-up-SSL-Keystore-for-Java-Case-API-Application).
 
 
 # INSTALL [EXTENSIONS](https://code.visualstudio.com/docs/editor/extension-gallery)
