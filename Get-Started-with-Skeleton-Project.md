@@ -1,4 +1,4 @@
-:bookmark_tabs:For those interested in [API](https://github.com/MsaasAPI/API) or [SB](https://github.com/MsaasAPI/SB) sample apps, skip this wiki page:bookmark_tabs:
+📑For those interested in [API](https://github.com/MsaasAPI/API) or [SB](https://github.com/MsaasAPI/SB) sample apps, skip this wiki page📑
 
 # CONTENTS
 + [Prerequisite](#prerequisite)  
@@ -21,7 +21,7 @@
 3. Select target folder on [*File Explorer*](https://en.wikipedia.org/wiki/File_Explorer), and click **Select Folder** button.
 ![](https://github.com/MsaasAPI/API/blob/master/Java/Images/010.png)
 
-:bookmark_tabs:Earlier version might have **Integrated Terminal** instead of **Terminal** selection:bookmark_tabs:
+📑Earlier version might have **Integrated Terminal** instead of **Terminal** selection📑
 
 4. Toggle open the *Integrated Terminal* by either a. click **View** > **Terminal** or b. hotkey **Ctrl `**.
 ![](https://github.com/MsaasAPI/API/blob/master/Java/Images/011.png)
@@ -58,7 +58,7 @@
     ```
     ![](https://github.com/MsaasAPI/API/blob/master/Java/Images/019.png)
 
-:bookmark_tabs:Common follow-up command(s) may pop up and available for selection:bookmark_tabs:
+📑Common follow-up command(s) may pop up and available for selection📑
 
 6. Then type the following command, and press **Enter** key.  
     ```
