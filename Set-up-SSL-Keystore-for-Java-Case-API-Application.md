@@ -41,7 +41,7 @@
     keytool -list -keystore myFavKeyStoreName.jks
     ```
 
-:bookmark_tabs:Record the certificate *alias* for later reference in the code:bookmark_tabs:
+📑Record the certificate *alias* for later reference in the code📑  
 
 4. After supplying Keystore password, at least 2 certificates will appear. Ignore *mydomain* certificate.
     ![](https://github.com/MsaasAPI/API/blob/master/Java/Images/050.png)
@@ -51,7 +51,7 @@
     keytool -list -keystore myFavKeyStoreName.jks -v
     ```
 
-:bookmark_tabs:Record the folder path to this keystore for later reference in the code:bookmark_tabs:
+📑Record the folder path to this keystore for later reference in the code📑
 
 6. Unless specifically specified otherwise, the newly-created keystore will be located in Java JRE bin folder.
 ![](https://github.com/MsaasAPI/API/blob/master/Java/Images/051.png)
