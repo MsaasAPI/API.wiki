@@ -1,7 +1,9 @@
 📑This list is NOT intended to be exhaustive.📑
 # CONTENTS
-+ [Dependency resolution issue](#dependency-resolution-issue)  
++ [Dependency Resolution Issue](#dependency-resolution-issue)  
 + [GIT Detached HEAD](#git-detached-head)
++ [Log4j StaticLoggerBinder Loading Warnings](#log4j-staticLoggerBinder-loading-warnings)
++ [Logger Appenders Not Found](#logger-appenders-not-found)
 
 # COMMON ISSUES
 ### Dependency Resolution Issue
@@ -60,3 +62,36 @@
     git branch -d temp
     git push origin master
     ```
+
+### Log4j StaticLoggerBinder Loading Warnings
++ Symptom: When running console debugger, the following warning appears.
+    ```
+    SLF4J: Failed to load class "org.slf4j.impl.StaticLoggerBinder".
+    SLF4J: Defaulting to no-operation (NOP) logger implementation
+    SLF4J: See http://www.slf4j.org/codes.html#StaticLoggerBinder for further details.
+    ```
+    ![](https://github.com/MsaasAPI/API/blob/master/Java/Images/055.png)
++ [Suggestions](https://stackoverflow.com/a/21787813): Add following dependency to pom.xml.
+    ```
+    <dependency>
+    <groupId>org.slf4j</groupId>
+    <artifactId>slf4j-log4j12</artifactId>
+    <version>1.7.25</version>
+    </dependency>
+    ```
+
+### Logger Appenders Not Found
++ Symptom: When running console debugger (especially after resolving [StaticLoggerBinder Loading issue](#log4j-staticLoggerBinder-loading-warnings), the following warning appears.
+    ```
+    log4j:WARN No appenders could be found for logger (adal4jPii.class com.microsoft.aad.adal4j.AuthenticationContext).
+    log4j:WARN Please initialize the log4j system properly.
+    log4j:WARN See http://logging.apache.org/log4j/1.2/faq.html#noconfig for more info.
+    ```
+    ![](https://github.com/MsaasAPI/API/blob/master/Java/Images/056.png)
++ [Suggestions](https://stackoverflow.com/a/12532442): Add following snippets to Program.java.
+    ```
+    import org.apache.log4j.BasicConfigurator;
+    BasicConfigurator.configure();
+    ```
+
+
