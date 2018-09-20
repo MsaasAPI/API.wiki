@@ -15,7 +15,7 @@
 + [SSL/TLS Certificate File Types/Extensions](https://blogs.msdn.microsoft.com/kaushal/2010/11/04/various-ssltls-certificate-file-typesextensions/)
 
 ## GIT
-+ [Pro GIT eBook](https://git-scm.com/book/tr/v2)<sup>*free*</sup>
++ [Pro GIT](https://git-scm.com/book/tr/v2)<sup>*free ebook*</sup>
 + [Complete List of GitHub Markdown Emoji Markup](https://gist.github.com/rxaviers/7360908)
 + [Get Started from Git](https://git-scm.com/book/en/v1/Getting-Started-About-Version-Control)
 + [Get Started from GitHub](https://help.github.com/articles/set-up-git/)
@@ -31,7 +31,7 @@
 + [JavaScript Sanitize HTML Tags](https://ourcodeworld.com/articles/read/376/how-to-strip-html-from-a-string-extract-only-text-content-in-javascript)
 + [JavaScript Sanitize HTML Tags with REGEX Warning](https://stackoverflow.com/questions/1732348/regex-match-open-tags-except-xhtml-self-contained-tags/1732454#1732454)
 + [JsRsaSign Usage Tutorial](https://github.com/kjur/jsrsasign/wiki/Tutorial-for-JWS-generation)
-+ [You Don't Know JS (Book Series)](https://github.com/getify/You-Dont-Know-JS)<sup>*free*</sup>
++ [You Don't Know JS (Book Series)](https://github.com/getify/You-Dont-Know-JS)<sup>*free ebooks*</sup>
 
 ## MSaaS Case API
 + [MSaas API Swagger Documentation](https://msegksdev.trafficmanager.net/swagger/ui/index?sapId=2e12ea69-0884-9b66-8431-13094bcbe81e#!/Cases)
