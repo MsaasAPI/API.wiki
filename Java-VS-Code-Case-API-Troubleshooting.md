@@ -2,7 +2,7 @@
 # CONTENTS
 + [Dependency Resolution Issue](#dependency-resolution-issue)  
 + [GIT Detached HEAD](#git-detached-head)
-+ [Log4j StaticLoggerBinder Loading Warnings](#log4j-staticLoggerbinder-loading-warnings)
++ [Log4j StaticLoggerBinder Loading Warnings](#log4j-staticloggerbinder-loading-warnings)
 + [Logger Appenders Not Found](#logger-appenders-not-found)
 
 # COMMON ISSUES
