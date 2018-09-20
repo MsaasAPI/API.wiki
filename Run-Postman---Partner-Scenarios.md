@@ -16,7 +16,7 @@
 
 
 # FOLDER-LEVEL PRE-REQUEST SCRIPT RUN
-:heavy_exclamation_mark::heavy_exclamation_mark:**[eval()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/eval) is vulnerable to malicious scripts and [should be avoided if possible](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/eval#Do_not_ever_use_eval!).**:heavy_exclamation_mark::heavy_exclamation_mark:  
+❗️❗️**[eval()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/eval) is vulnerable to malicious scripts and [should be avoided if possible](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/eval#Do_not_ever_use_eval!).**❗️❗️  
 + Upon clicking **Send** button to run any one of the requests under the folder **Partner Scenarios**, the following script will be run behind the scene before the main request is actually sent. Note that *false* is passed as argument indicating it is NOT forcing token update.
     ```
     eval(pm.globals.get("validateAndUpdateToken"))(false);
@@ -39,7 +39,7 @@
 
 
 # FOLDER-LEVEL TESTS RUN
-:bookmark_tabs:The following HTTP 401 scenario is NOT expected to occur often. More like corner cases.:bookmark_tabs:
+📑The following HTTP 401 scenario is NOT expected to occur often. More like corner cases.📑  
 + Upon receiving response from any one of the requests under the folder **Partner Scenarios**, the following script will be run behind the scene.
     ```
     if (pm.response.code == 401) {
@@ -82,7 +82,7 @@
 9. <sup>*optional*</sup> Alternatively, the case JSON can be found on **Response Body** of the request on [Postman console](http://blog.getpostman.com/2016/08/26/the-postman-console/) as well. Just to make sure the Postman console has to be launched and ready prior to sending the request.
 ![](https://github.com/MsaasAPI/API/blob/master/Postman/Images/035.png)
 
-:heavy_exclamation_mark::heavy_exclamation_mark:**Parsing HTML by REGEX incurs [security risk](https://stackoverflow.com/questions/1732348/regex-match-open-tags-except-xhtml-self-contained-tags/1732454#1732454). Use as last resort on trusted source**:heavy_exclamation_mark::heavy_exclamation_mark:  
+❗️❗️**Parsing HTML by REGEX incurs [security risk](https://stackoverflow.com/questions/1732348/regex-match-open-tags-except-xhtml-self-contained-tags/1732454#1732454). Use as last resort on trusted source**❗️❗️  
 10. <sup>*optional*</sup> Click **Tests** tab of main Postman app, case attribute parsing script can be found. The pseudocode outlines the high-levels.
 
     if no JSON or JSON does not contain the case:
@@ -193,7 +193,7 @@
 
 
 # RUN PATCH PARTNER CASE REFERENCES REQUEST
-:bookmark_tabs:This section applies to both **110 P. Agent Assigned** and **xxx clase closed** requests:bookmark_tabs:
+📑This section applies to both **110 P. Agent Assigned** and **xxx clase closed** requests📑  
 1. Follow [Run GET Case](https://github.com/MsaasAPI/API/wiki/Run-Postman---Partner-Scenarios#run-get-case-request) step 1-5.
 
 2. Click **110 P. Agent Assigned** or **xxx clase closed** request.
