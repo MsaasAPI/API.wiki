@@ -26,15 +26,18 @@
 + [Key and Certificate Management Tool](https://docs.oracle.com/javase/7/docs/technotes/tools/solaris/keytool.html)
 + [Oracle Keytool References](https://docs.oracle.com/javase/10/tools/keytool.htm#JSWOR-GUID-5990A2E4-78E3-47B7-AE75-6D1826259549)
 
+## JavaScript
++ [JavaScript eval() Usage Warning](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/eval)
++ [JavaScript Sanitize HTML Tags](https://ourcodeworld.com/articles/read/376/how-to-strip-html-from-a-string-extract-only-text-content-in-javascript)
++ [JavaScript Sanitize HTML Tags with REGEX Warning](https://stackoverflow.com/questions/1732348/regex-match-open-tags-except-xhtml-self-contained-tags/1732454#1732454)
++ [JsRsaSign Usage Tutorial](https://github.com/kjur/jsrsasign/wiki/Tutorial-for-JWS-generation)
++ [You Don't Know JS (Book Series)](https://github.com/getify/You-Dont-Know-JS)<sup>*free*</sup>
+
 ## MSaaS Case API
 + [MSaas API Swagger Documentation](https://msegksdev.trafficmanager.net/swagger/ui/index?sapId=2e12ea69-0884-9b66-8431-13094bcbe81e#!/Cases)
 
 ## POSTMAN
 + [HTTP Response Status Codes](https://developer.mozilla.org/en-US/docs/Web/HTTP/Status)
-+ [JavaScript eval() Usage Warning](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/eval)
-+ [JavaScript Sanitize HTML Tags](https://ourcodeworld.com/articles/read/376/how-to-strip-html-from-a-string-extract-only-text-content-in-javascript)
-+ [JavaScript Sanitize HTML Tags with REGEX Warning](https://stackoverflow.com/questions/1732348/regex-match-open-tags-except-xhtml-self-contained-tags/1732454#1732454)
-+ [JsRsaSign Usage Tutorial](https://github.com/kjur/jsrsasign/wiki/Tutorial-for-JWS-generation)
 + [JWT Authentication with Postman](https://developer.sallinggroup.com/api-reference#guides-jwt-authentication-in-postman) 
 + [Postman Collection](https://www.getpostman.com/collection)
 + [Postman Collection Data Format](https://www.getpostman.com/docs/v6/postman/collections/data_formats)
