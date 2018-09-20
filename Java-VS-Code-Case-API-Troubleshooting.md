@@ -10,4 +10,6 @@ This list is NOT intended to be exhaustive.
         [Java] The import xxx cannot be resolved
         ```
         ![](https://github.com/MsaasAPI/API/blob/master/Java/Images/052.png)
-    + [Suggestion](https://github.com/redhat-developer/vscode-java/wiki/Troubleshooting#clean-the-workspace-directory)
+    + Suggestions
+        + Restart VS Code.
+        + [Clean the workspace directory](https://github.com/redhat-developer/vscode-java/wiki/Troubleshooting#clean-the-workspace-directory).
