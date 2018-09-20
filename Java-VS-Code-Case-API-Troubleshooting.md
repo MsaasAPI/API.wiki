@@ -4,7 +4,7 @@ This list is NOT intended to be exhaustive.
 + [Redhat-Developer/VSCode-Java Troubleshooting](https://github.com/redhat-developer/vscode-java/wiki/Troubleshooting)
 
 # Common Issues
-+ Dependency resolution issue
++ Dependency resolution issue, despite the fact that dependency has been introduced in pom.xml.
     + Symptom
         ```
         [Java] The import xxx cannot be resolved
