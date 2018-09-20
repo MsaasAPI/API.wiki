@@ -18,6 +18,7 @@
 + [Complete List of GitHub Markdown Emoji Markup](https://gist.github.com/rxaviers/7360908)
 + [Get Started from Git](https://git-scm.com/book/en/v1/Getting-Started-About-Version-Control)
 + [Get Started from GitHub](https://help.github.com/articles/set-up-git/)
++ [Resolve Detached HEAD Issue](https://stackoverflow.com/a/5772882)
 
 ## Java Keytool
 + [Import *pfx into keystore](https://stackoverflow.com/a/4714112)
