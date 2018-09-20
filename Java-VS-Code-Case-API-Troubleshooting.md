@@ -1,0 +1,13 @@
+This list is NOT intended to be exhaustive.
+
+# Resources
++ [Redhat-Developer/VSCode-Java Troubleshooting](https://github.com/redhat-developer/vscode-java/wiki/Troubleshooting)
+
+# Common Issues
++ Dependency resolution issue
+    + Symptom
+        ```
+        [Java] The import xxx cannot be resolved
+        ```
+        ![](https://github.com/MsaasAPI/API/blob/master/Java/Images/052.png)
+    + [Suggestion](https://github.com/redhat-developer/vscode-java/wiki/Troubleshooting#clean-the-workspace-directory))
