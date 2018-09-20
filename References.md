@@ -15,6 +15,7 @@
 + [SSL/TLS Certificate File Types/Extensions](https://blogs.msdn.microsoft.com/kaushal/2010/11/04/various-ssltls-certificate-file-typesextensions/)
 
 ## GIT
++ [Pro GIT eBook](https://git-scm.com/book/tr/v2)<sup>*Free*</sup>
 + [Complete List of GitHub Markdown Emoji Markup](https://gist.github.com/rxaviers/7360908)
 + [Get Started from Git](https://git-scm.com/book/en/v1/Getting-Started-About-Version-Control)
 + [Get Started from GitHub](https://help.github.com/articles/set-up-git/)
