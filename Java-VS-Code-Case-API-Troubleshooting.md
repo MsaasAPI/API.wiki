@@ -29,6 +29,16 @@
     
     When running GIT command:
     ```
+    git merge
+    ```
+        
+    It returns:
+    ```
+    fatal: No current branch.
+    ```
+    
+    When running GIT command:
+    ```
     git symbolic-ref HEAD
     ```
         
@@ -36,7 +46,6 @@
     ```
     fatal: ref HEAD is not a symbolic ref
     ```
-    ![](https://github.com/MsaasAPI/API/blob/master/Java/Images/054.png)
     ![](https://github.com/MsaasAPI/API/blob/master/Java/Images/053.png)
 + Analysis: per [Stack Overflow article](https://stackoverflow.com/a/5772882): HEAD is the symbolic name for the currently checked out commit. When HEAD is not detached (the “normal”1 situation: you have a branch checked out), HEAD actually points to a branch’s “ref” and the branch points to the commit. HEAD is thus “attached” to a branch. When HEAD is detached, it points directly to a commit—instead of indirectly pointing to one through a branch. You can think of a detached HEAD as being on an unnamed branch.
 + Suggestions: Run the following commands per [same Stack Overflow article](https://stackoverflow.com/a/5772882).
