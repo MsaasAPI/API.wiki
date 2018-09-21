@@ -25,6 +25,7 @@
 + [On .gitignore](https://git-scm.com/docs/gitignore)
 + [Resolve Detached HEAD Issue](https://stackoverflow.com/a/5772882)
 + [Where to Place .gitignore](https://stackoverflow.com/a/19098654)
++ [Repository Partial Download](https://stackoverflow.com/questions/7106012/download-a-single-folder-or-directory-from-a-github-repo)
 
 ## Java
 + [Documentation Comments](https://www.oracle.com/technetwork/java/javase/tech/index-137868.html)
