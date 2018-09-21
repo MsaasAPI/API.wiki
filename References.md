@@ -29,6 +29,7 @@
 + [Keytool - Import *pfx into keystore](https://stackoverflow.com/a/4714112)
 + [Keytool - Key and Certificate Management Tool](https://docs.oracle.com/javase/7/docs/technotes/tools/solaris/keytool.html)
 + [Keytool - Oracle Keytool References](https://docs.oracle.com/javase/10/tools/keytool.htm#JSWOR-GUID-5990A2E4-78E3-47B7-AE75-6D1826259549)
++ [On pom.xml](https://maven.apache.org/guides/introduction/introduction-to-the-pom.html)
 
 ## JavaScript
 + [Documentation Comments](http://usejsdoc.org/)
@@ -64,11 +65,11 @@
 + [Postman Importing External Libraries](http://blog.getpostman.com/2015/09/29/writing-a-behaviour-driven-api-testing-environment-within-postman/)
 
 ## VS Code
-+ [On pom.xml](https://maven.apache.org/guides/introduction/introduction-to-the-pom.html)
 + [Debugging](https://code.visualstudio.com/Docs/editor/debugging)
 + [Java Troubleshooting by RedHat Developer](https://github.com/redhat-developer/vscode-java/wiki/Troubleshooting)
 + [Official Get Started with C#](https://code.visualstudio.com/docs/languages/csharp)
 + [Official Get Started with Java](https://code.visualstudio.com/docs/languages/java)
 + [Official Get Started with JavaScript](https://code.visualstudio.com/docs/languages/javascript)
++ [Keyboard Shortcuts](https://code.visualstudio.com/docs/getstarted/keybindings#_keyboard-shortcuts-reference)
 + [Steps to Create New Java Project](https://stackoverflow.com/a/46727175)
 + [UI](https://code.visualstudio.com/docs/getstarted/userinterface)
