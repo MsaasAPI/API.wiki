@@ -1,8 +1,6 @@
 # CONTENTS
 + [Prerequisite](#prerequisite)  
-+ [Install Extensions](#install-extensions)
-+ [Create A Skeleton Project](#create-a-skeleton-project)
-+ [Configure Skeleton Project](#configure-skeleton-project)
++ [Download Demo01](#download-demo01)
 
 
 # PREREQUISITE
@@ -10,9 +8,15 @@
 + Complete [Set up SSL Keystore for Java Case API Application](https://github.com/MsaasAPI/API/wiki/Set-up-SSL-Keystore-for-Java-Case-API-Application).
 
 
-# INSTALL [EXTENSIONS](https://code.visualstudio.com/docs/editor/extension-gallery)
-1. Open VS Code, click *Extensions* icon on [activity bar](https://code.visualstudio.com/docs/getstarted/userinterface#_activity-bar) to install the necessary extensions.
-![](https://github.com/MsaasAPI/API/blob/master/Java/Images/001.png)
+# DOWNLOAD DEMO01
+1. There are multiple approaches to accomplish this:
+    + Download entire repository: Navigate to [repository home page](https://github.com/MsaasAPI/API), and then click **Clone or download** button to download entire folder. This is less advisable due to its huge size (containing many images for wiki pages and projects in multiple programming languages. 
+    ![](https://github.com/MsaasAPI/API/blob/master/Java/Images/057.png)
+    + Download specific folder (Demo01) via [SVN](https://stackoverflow.com/a/18194523).
+    + Download specific folder (Demo01) via [browser extension/addon](https://stackoverflow.com/a/33753575). In this article, we will only download via Chrome extension [*GitZip for github*](https://chrome.google.com/webstore/detail/gitzip-for-github/ffabmkklhbepgcgfonabamgnfafbdlkn).
+    ![](https://github.com/MsaasAPI/API/blob/master/Java/Images/058.png)
+    ![](https://github.com/MsaasAPI/API/blob/master/Java/Images/059.png)
 
+2. Add extension *GitZip for github* to Chrome.
+![](https://github.com/MsaasAPI/API/blob/master/Java/Images/060.png)
 
-https://github.com/MsaasAPI/API/tree/master/Java/Demo01
