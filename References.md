@@ -22,7 +22,9 @@
 + [Complete List of GitHub Markdown Emoji Markup](https://gist.github.com/rxaviers/7360908)
 + [Get Started from Git](https://git-scm.com/book/en/v1/Getting-Started-About-Version-Control)
 + [Get Started from GitHub](https://help.github.com/articles/set-up-git/)
++ [On .gitignore](https://git-scm.com/docs/gitignore)
 + [Resolve Detached HEAD Issue](https://stackoverflow.com/a/5772882)
++ [Where to Place .gitignore](https://stackoverflow.com/a/19098654)
 
 ## Java
 + [Documentation Comments](https://www.oracle.com/technetwork/java/javase/tech/index-137868.html)
