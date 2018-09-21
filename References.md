@@ -14,6 +14,9 @@
 + [RFC 7521 - Client Authentication and Authorization Grants](https://tools.ietf.org/html/rfc7521)
 + [SSL/TLS Certificate File Types/Extensions](https://blogs.msdn.microsoft.com/kaushal/2010/11/04/various-ssltls-certificate-file-typesextensions/)
 
+## C#
++ [Documentation Comments](https://docs.microsoft.com/en-us/dotnet/csharp/codedoc)
+
 ## GIT
 + [Pro GIT](https://git-scm.com/book/tr/v2)<sup>*free ebook*</sup>
 + [Complete List of GitHub Markdown Emoji Markup](https://gist.github.com/rxaviers/7360908)
@@ -21,12 +24,14 @@
 + [Get Started from GitHub](https://help.github.com/articles/set-up-git/)
 + [Resolve Detached HEAD Issue](https://stackoverflow.com/a/5772882)
 
-## Java Keytool
-+ [Import *pfx into keystore](https://stackoverflow.com/a/4714112)
-+ [Key and Certificate Management Tool](https://docs.oracle.com/javase/7/docs/technotes/tools/solaris/keytool.html)
-+ [Oracle Keytool References](https://docs.oracle.com/javase/10/tools/keytool.htm#JSWOR-GUID-5990A2E4-78E3-47B7-AE75-6D1826259549)
+## Java
++ [Documentation Comments](https://www.oracle.com/technetwork/java/javase/tech/index-137868.html)
++ [Keytool - Import *pfx into keystore](https://stackoverflow.com/a/4714112)
++ [Keytool - Key and Certificate Management Tool](https://docs.oracle.com/javase/7/docs/technotes/tools/solaris/keytool.html)
++ [Keytool - Oracle Keytool References](https://docs.oracle.com/javase/10/tools/keytool.htm#JSWOR-GUID-5990A2E4-78E3-47B7-AE75-6D1826259549)
 
 ## JavaScript
++ [Documentation Comments](http://usejsdoc.org/)
 + [JavaScript eval() Usage Warning](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/eval)
 + [JavaScript Sanitize HTML Tags](https://ourcodeworld.com/articles/read/376/how-to-strip-html-from-a-string-extract-only-text-content-in-javascript)
 + [JavaScript Sanitize HTML Tags with REGEX Warning](https://stackoverflow.com/questions/1732348/regex-match-open-tags-except-xhtml-self-contained-tags/1732454#1732454)
