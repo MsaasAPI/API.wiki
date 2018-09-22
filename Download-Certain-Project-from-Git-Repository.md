@@ -13,9 +13,9 @@
 ![](https://github.com/MsaasAPI/API/blob/master/Java/Images/061.png)
 
 4. For Get Token requirement, click *Private* option.
-![](https://github.com/MsaasAPI/API/blob/master/Java/Images/060.png)
+![](https://github.com/MsaasAPI/API/blob/master/Java/Images/062.png)
 
 5. In the pop-up tab, click **Authorize GitZip** button.
-![](https://github.com/MsaasAPI/API/blob/master/Java/Images/061.png)
-![](https://github.com/MsaasAPI/API/blob/master/Java/Images/062.png)
+![](https://github.com/MsaasAPI/API/blob/master/Java/Images/063.png)
+![](https://github.com/MsaasAPI/API/blob/master/Java/Images/064.png)
 
