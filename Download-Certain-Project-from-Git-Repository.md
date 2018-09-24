@@ -28,4 +28,4 @@
 8. [Click the *downward arrow*](https://lh3.googleusercontent.com/wtEmjF6lOz3_MtotboW1O4eiywE1f55EF0vaAxwtzJ7qk0QAkVFjrZU522_FTjU3znXxRKXWfw=w640-h400-e365) at bottom right corner of the browser to download the project zip file.
 ![](https://github.com/MsaasAPI/API/blob/master/Java/Images/067.png)
 
-9. The benefit is the tiny file size since only fraction of the repository is downloaded. This way, huge amount of images associated with this repository wiki pages and other project folders associated with different programming languages may be omitted.
+9. The benefit of taking extension/add-on approach is the tiny file size since only fraction of the repository is downloaded. This way, huge amount of images associated with this repository wiki pages and other project folders associated with different programming languages may be omitted.
