@@ -76,11 +76,30 @@
 17. If no error is found in log file and on the console, we are ready to take deep look at the source code.
 
 # DEMO01 ANATOMY
-1. This project is architected in such a way that all Java codes are condensed in single file **Project.java**, at the expense of poor object-oriented design. There are only two files warrants our attention:
+1. This project is architected in such a way that all Java codes are condensed in one single file **Project.java**, at the expense of poor object-oriented design. Only two files warrants our attention:
     + Program.java: Java codes.
     + pom.xml: dependencies.
 
 2. On *Explorer*, navigate to **src** > **main** > **java** > **com** > **contoso** > **The Project Name** > **Program.java**. **Program.java** will open on the right.
 ![](https://github.com/MsaasAPI/API/blob/master/Java/Images/071.png)
 
-3. 
+3. In this application, the basic flow is:
+    + Get access token (Bearer Token).
+    ```
+    GetRequestToken()
+    ```
+    + Compile header and payload (if any).
+    ```
+    SetPayloads()
+    AddMetaDataToHttpRequest()
+    ```
+    + Make HTTP request (GET, POST, or PATCH).
+    + Log returns.
+
+4. In *Get access token* stage, the [*ADAL for Java*](https://github.com/AzureAD/azure-activedirectory-library-for-java) library is leveraged. The steps are as follow:
+    + Retrieve SSL certificate from keystore configured in [Set up SSL Keystore](https://github.com/MsaasAPI/API/wiki/Set-up-SSL-Keystore-for-Java-Case-API-Application).
+    + Extract private key and compile JWT to instantiate authContext.
+    + Make POST request for token.
+    + Receive and store access token.
+
+
