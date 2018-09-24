@@ -1,1 +1,1 @@
-Please proceed with the right side bar on the right based on your specific interest.
+Please proceed with the side bar on the right based on your specific interest.
