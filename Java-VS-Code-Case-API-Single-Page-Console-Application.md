@@ -94,6 +94,10 @@
     AddMetaDataToHttpRequest()
     ```
     + Make HTTP request (GET, POST, or PATCH).
+    ```
+    Run()
+    MakeRequest()
+    ```
     + Log returns.
 
 4. In *Get access token* stage, the [*ADAL for Java*](https://github.com/AzureAD/azure-activedirectory-library-for-java) library is leveraged. The steps are as follow:
@@ -101,5 +105,37 @@
     + Extract private key and compile JWT to instantiate authContext.
     + Make POST request for token.
     + Receive and store access token.
+
+5. In *Compile header and payload* stage, the steps are as follow:
+    + In *SetPayloads()*, pre-drafted attributes are added to _payloads cache for later use.
+    + In *AddMetaDataToHttpRequest()*, header(s) and payload(s) are added to *request* instance.
+
+6. In *Make HTTP request* stage, the steps are as follow:
+    + In *Run()*, it serves as a wrapper/facade for MakeRequest() by configuring/converting argument to proper values to MakeRequest(). At the end, it also log results.
+    + In *MakeRequest()*, it invokes *AddMetaDataToHttpRequest()* configure header/payload, execute request, and cache transactions for later use.
+    + Note that logging and caching is different in that the former persists returned payload into file system, while the latter persists some important values in memory for immediate later use during the same session.
+    + It is worth-noting that, besides individual scenario runs, there is also a Demo() run, which has this flow
+        + Invokes *Run()*.
+        ```
+        Run(Api.DEMO, "");
+        ```
+        + Which in turn invokes *Demo()*.
+        ```
+        Demo();
+        ```
+        + In *Demo()*, the following methods are invoked to simulate a common scenario which any partner would use:
+        ```
+        Scenario100_1a_CreateCase()
+        Scenario100_2a_GetNewCase()
+        Scenario100_2a_GetPartnerCaseReferenceIdGuidFromNewCase()
+        Scenario100_2a_GetDefaultCustomerFromNewCase()
+        Scenario100_2a_GetDefaultCustomerIdGuidFromDefaultCustomer()
+        Scenario100_2a_GetContactIdGuidByKeywordFromDefaultCustomer()
+        Scenario110_AssignReassignPartnerCaseReferencesAgent()
+        Scenario115_ChangePartnerCaseReferencesPartnerCaseState()
+        Scenario120_CreateNote()
+        Scenario145_UpdateContact()
+        Scenario190_CloseCase()
+        ```
 
 
