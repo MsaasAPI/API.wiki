@@ -72,8 +72,8 @@
 
 # DEMO01 ANATOMY
 1. This project is architected in such a way that all Java codes are condensed in one single file **Project.java**, at the expense of poor object-oriented design. Only two files warrants our attention:
-    + Program.java: Java codes.
-    + pom.xml: dependencies.
+    + *Program.java*: Java codes.
+    + *pom.xml*: dependencies.
 
 2. On *Explorer*, navigate to **src** > **main** > **java** > **com** > **contoso** > **The Project Name** > **Program.java**. **Program.java** will open on the right.
 ![](https://github.com/MsaasAPI/API/blob/master/Java/Images/071.png)
@@ -133,4 +133,12 @@
         Scenario190_CloseCase()
         ```
 
+7. On *Explorer*, click **pom.xml**, which will then open on the right.
+![](https://github.com/MsaasAPI/API/blob/master/Java/Images/072.png)
 
+8. It contains the following dependencies:
+    + [junit](http://www.java2s.com/Open-Source/Maven_Repository/JUnit/junit/).
+    + [ADAL for Java](https://maven-repository.com/artifact/com.microsoft.azure/adal4j/1.0.0).
+    + [slf for Java](https://mvnrepository.com/artifact/org.slf4j/slf4j-log4j12).
+    + [Apache Http Client](http://mvnrepository.com/artifact/org.apache.httpcomponents/httpclient).
+    + [JSON in Java](https://mvnrepository.com/artifact/org.json/json).
