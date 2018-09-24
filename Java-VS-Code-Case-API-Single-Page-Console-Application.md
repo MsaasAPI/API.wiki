@@ -1,6 +1,8 @@
 # CONTENTS
 + [Prerequisite](#prerequisite)  
 + [Download Demo01](#download-demo01)
++ [Compile Demo01](#compile-demo01)
++ [Run Demo01](#run-demo01)
 
 
 # PREREQUISITE
@@ -18,39 +20,60 @@
 
 2. Unzip/Extract the folder.
 
-3. Open VS Code. Then open the project folder by either a. click Open Folder button, b. hotkey **Ctrl K** + **Ctrl O**, or c. **File** > **Open Folder…**.
+
+# COMPILE DEMO01
+1. Open VS Code. Then open the project folder by either a. click Open Folder button, b. hotkey **Ctrl K** + **Ctrl O**, or c. **File** > **Open Folder…**.
 ![](https://github.com/MsaasAPI/API/blob/master/Java/Images/008.png)
 ![](https://github.com/MsaasAPI/API/blob/master/Java/Images/009.png)
 
-4. Select target folder (extracted zip file folder) on [*File Explorer*](https://en.wikipedia.org/wiki/File_Explorer), and click **Select Folder** button.
+2. Select target folder (extracted zip file folder) on [*File Explorer*](https://en.wikipedia.org/wiki/File_Explorer), and click **Select Folder** button.
 ![](https://github.com/MsaasAPI/API/blob/master/Java/Images/010.png)
 
-5. Build project - Open *Command Palette* by either a. hotkey **F1**, b. hotkey **Ctrl** + **Shift P**, or c. **View** > **Command Palette…**.
+3. Build project - Open *Command Palette* by either a. hotkey **F1**, b. hotkey **Ctrl** + **Shift P**, or c. **View** > **Command Palette…**.
 ![](https://github.com/MsaasAPI/API/blob/master/Java/Images/017.png)
 
-6. The following popup palette will appear at top center of VS Code window.
+4. The following popup palette will appear at top center of VS Code window.
 ![](https://github.com/MsaasAPI/API/blob/master/Java/Images/018.png)
 
-7. Type the following command, and press **Enter** key.
+5. Type the following command, and press **Enter** key.
     ```
     Tasks: Run Build Task
     ```
     ![](https://github.com/MsaasAPI/API/blob/master/Java/Images/026.png)
 
-8. Then type the following command, and press **Enter** key.  
+6. Then type the following command, and press **Enter** key.  
     ```
     Compile
     ```
     ![](https://github.com/MsaasAPI/API/blob/master/Java/Images/027.png)
 
-9. Then type the following command, and press **Enter** key.  
+7. Then type the following command, and press **Enter** key.  
     ```
     Continue without scanning the task output
     ```
     ![](https://github.com/MsaasAPI/API/blob/master/Java/Images/028.png)
 
-10. On the pop-up *Integrated Terminal*, verify the build is successful.
+8. On the pop-up *Integrated Terminal*, verify the build is successful.
 ![](https://github.com/MsaasAPI/API/blob/master/Java/Images/029.png)
 
-11. Press **F5** key to launch the debugger. During the first-time launch, select **Java** for the following pop-up query.
+
+# RUN DEMO01
+1. Press **F5** key to launch the debugger. During the first-time launch, select **Java** for the following pop-up query if prompted.
 ![](https://github.com/MsaasAPI/API/blob/master/Java/Images/030.png)
+
+2. If *log4j* verbose option is activated, hundreds of message lines may appear on console. Verify there is no error.
+![](https://github.com/MsaasAPI/API/blob/master/Java/Images/068.png)
+
+3. Click [*Explorer*](https://code.visualstudio.com/docs/getstarted/userinterface#_explorer) icon on activity bar.
+![](https://github.com/MsaasAPI/API/blob/master/Java/Images/007.png)
+
+4. Click **Logs** folder (This folder shall be automatically created during the project initial run).
+![](https://github.com/MsaasAPI/API/blob/master/Java/Images/069.png)
+
+5. Click the first ever log file created under **Logs** folder, and log file will be opened on the right.
+![](https://github.com/MsaasAPI/API/blob/master/Java/Images/070.png)
+
+6. The log generally contains at least one of the following:
+    + Case number of a new case just created.
+    + Case JSON of the case just created.
+    + HTTP Status Code (200, 201, 204, etc).
