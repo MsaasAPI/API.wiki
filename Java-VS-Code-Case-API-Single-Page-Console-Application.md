@@ -1,6 +1,6 @@
 # CONTENTS
 + [Prerequisite](#prerequisite)  
-+ [Install Demo01](#download-demo01)
++ [Install Demo01](#install-demo01)
 + [Demo01 Anatomy](#demo01-anatomy) 
 
 
