@@ -25,7 +25,7 @@
 4. Select target folder (extracted zip file folder) on [*File Explorer*](https://en.wikipedia.org/wiki/File_Explorer), and click **Select Folder** button.
 ![](https://github.com/MsaasAPI/API/blob/master/Java/Images/010.png)
 
-5. Create *tasks.json* - Open *Command Palette* by either a. hotkey **F1**, b. hotkey **Ctrl** + **Shift P**, or c. **View** > **Command Palette…**.
+5. Build project - Open *Command Palette* by either a. hotkey **F1**, b. hotkey **Ctrl** + **Shift P**, or c. **View** > **Command Palette…**.
 ![](https://github.com/MsaasAPI/API/blob/master/Java/Images/017.png)
 
 6. The following popup palette will appear at top center of VS Code window.
