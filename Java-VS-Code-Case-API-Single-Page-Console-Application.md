@@ -10,7 +10,7 @@
 
 
 # INSTALL DEMO01
-1. There are multiple approaches to accomplish this:
+1. There are multiple approaches to download the project source code:
     + Download entire repository: Navigate to [repository home page](https://github.com/MsaasAPI/API), and then click **Clone or download** button to download entire folder. This is NOT advisable due to its huge size (containing many images for wiki pages and projects in multiple programming languages). 
     ![](https://github.com/MsaasAPI/API/blob/master/Java/Images/057.png)
     + Download specific folder (Demo01) via [SVN](https://stackoverflow.com/a/18194523).
