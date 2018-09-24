@@ -14,6 +14,7 @@
     ![](https://github.com/MsaasAPI/API/blob/master/Java/Images/057.png)
     + Download specific folder (Demo01) via [SVN](https://stackoverflow.com/a/18194523).
     + Download specific folder (Demo01) via [browser extension/addon](https://stackoverflow.com/a/33753575). The demo may be found in [Download Certain Project from Git Repository](https://github.com/MsaasAPI/API/wiki/Download-Certain-Project-from-Git-Repository) wiki page.
+    ![](https://github.com/MsaasAPI/API/blob/master/Java/Images/058.png)
 
 2. Unzip/Extract the folder.
 
@@ -24,15 +25,13 @@
 4. Select target folder (extracted zip file folder) on [*File Explorer*](https://en.wikipedia.org/wiki/File_Explorer), and click **Select Folder** button.
 ![](https://github.com/MsaasAPI/API/blob/master/Java/Images/010.png)
 
-📑Earlier version might have **Integrated Terminal** instead of **Terminal** selection📑
+5. Create *tasks.json* - Open *Command Palette* by either a. hotkey **F1**, b. hotkey **Ctrl** + **Shift P**, or c. **View** > **Command Palette…**.
+![](https://github.com/MsaasAPI/API/blob/master/Java/Images/017.png)
 
-5. Toggle open the *Integrated Terminal* by either a. click **View** > **Terminal** or b. hotkey **Ctrl `**.
-![](https://github.com/MsaasAPI/API/blob/master/Java/Images/011.png)
+6. The following popup palette will appear at top center of VS Code window.
+![](https://github.com/MsaasAPI/API/blob/master/Java/Images/018.png)
 
-6. The Integrated Terminal shall appear at the bottom right corner. Note that there are [several shells available](https://code.visualstudio.com/docs/editor/integrated-terminal#_configuration): *Windows Command Line*, *PowerShell*, *Bash*, and *Git Bash*, which may be specified in [User Settings](https://code.visualstudio.com/docs/getstarted/settings).
-![](https://github.com/MsaasAPI/API/blob/master/Java/Images/012.png)
-
-7. Compile project by opening *Command Palette*, type the following command, and hit **Enter** key.
+7. Type the following command, and press **Enter** key.
     ```
     Tasks: Run Build Task
     ```
