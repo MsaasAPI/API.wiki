@@ -73,6 +73,7 @@
     + Case JSON of the case just created.
     + HTTP Status Code (200, 201, 204, etc).
 
+17. If no error is found in log file and on the console, we are ready to take deep look at the source code.
 
 # DEMO01 ANATOMY
 1. This project is architected in such a way that all Java codes are condensed in single file **Project.java**, at the expense of poor object-oriented design. There are only two files warrants our attention:
