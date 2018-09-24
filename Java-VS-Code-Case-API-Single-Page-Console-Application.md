@@ -75,6 +75,7 @@
     + *Program.java*: Java codes.
     + *pom.xml*: dependencies.
 
+#### Program.java
 2. On *Explorer*, navigate to **src** > **main** > **java** > **com** > **contoso** > **The Project Name** > **Program.java**. **Program.java** will open on the right.
 ![](https://github.com/MsaasAPI/API/blob/master/Java/Images/071.png)
 
@@ -133,6 +134,7 @@
         Scenario190_CloseCase()
         ```
 
+#### pom.xml
 7. On *Explorer*, click **pom.xml**, which will then open on the right.
 ![](https://github.com/MsaasAPI/API/blob/master/Java/Images/072.png)
 
