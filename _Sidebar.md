@@ -24,4 +24,4 @@
 + [Run Scenarios](https://github.com/MsaasAPI/API/wiki/Run-Postman---Partner-Scenarios)
 
 # [REFERENCES](https://github.com/MsaasAPI/API/wiki/References)
-+ [Git Repository Partial Download](https://github.com/MsaasAPI/API/wiki/Download-Certain-Project-from-Git-Repository)
++ [Git Partial Download](https://github.com/MsaasAPI/API/wiki/Download-Certain-Project-from-Git-Repository)
