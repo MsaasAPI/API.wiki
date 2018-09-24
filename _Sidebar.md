@@ -23,5 +23,6 @@
 + [Get Started](https://github.com/MsaasAPI/API/wiki/Get-started-with-Postman-to-Access-MSaaS-API)
 + [Run Scenarios](https://github.com/MsaasAPI/API/wiki/Run-Postman---Partner-Scenarios)
 
-# [REFERENCES](https://github.com/MsaasAPI/API/wiki/References)
+# REFERENCES
++ [External References](https://github.com/MsaasAPI/API/wiki/References)
 + [Git Partial Download](https://github.com/MsaasAPI/API/wiki/Download-Certain-Project-from-Git-Repository)
