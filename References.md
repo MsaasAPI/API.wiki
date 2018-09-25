@@ -29,6 +29,7 @@
 
 ## Java
 + [Documentation Comments](https://www.oracle.com/technetwork/java/javase/tech/index-137868.html)
++ [Java Language and Virtual Machine Specifications](https://docs.oracle.com/javase/specs/#9.3)
 + [Keytool - Import *pfx into keystore](https://stackoverflow.com/a/4714112)
 + [Keytool - Key and Certificate Management Tool](https://docs.oracle.com/javase/7/docs/technotes/tools/solaris/keytool.html)
 + [Keytool - Oracle Keytool References](https://docs.oracle.com/javase/10/tools/keytool.htm#JSWOR-GUID-5990A2E4-78E3-47B7-AE75-6D1826259549)
