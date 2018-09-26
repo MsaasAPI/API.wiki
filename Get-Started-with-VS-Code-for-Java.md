@@ -1,6 +1,6 @@
-| ⏮[API Home](https://github.com/MsaasAPI/API/tree/master/Java) | [API Next](https://github.com/MsaasAPI/API/wiki/Set-up-SSL-Keystore-for-Java-Case-API-Application)⏭ |
+| [⏮API Home](https://github.com/MsaasAPI/API/tree/master/Java) | [API Next⏭](https://github.com/MsaasAPI/API/wiki/Set-up-SSL-Keystore-for-Java-Case-API-Application) |
 | --- | --- |
-| ⏮[**SB Home**](https://github.com/MsaasAPI/sb/) | [**SB Next**]() ⏭ |
+| [⏮**SB Home**](https://github.com/MsaasAPI/sb/) | [**SB Next**  ⏭]() |
 
 # CONTENTS
 + [Prerequisite](#prerequisite)  
