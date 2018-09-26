@@ -1,4 +1,5 @@
 📑For those interested in [API](https://github.com/MsaasAPI/API) or [SB](https://github.com/MsaasAPI/SB) sample apps, skip this wiki page📑
+📑This is stand-alone, and not particularly associated with other wiki pages📑
 
 # CONTENTS
 + [Prerequisite](#prerequisite)  
