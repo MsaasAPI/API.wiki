@@ -1,7 +1,11 @@
+| [⏮API Prev](https://github.com/MsaasAPI/API/wiki/Get-Started-with-VS-Code-for-Java) | [API Next⏭](https://github.com/MsaasAPI/API/wiki/Java-VS-Code-Case-API-Sample-Application) |
+| --- | --- |
+
 # CONTENTS
 + [Prerequisite](#prerequisite)  
 + [Create Keystore](#create-keystore)
 + [Import Private Key](#import-private-key)
++ [Next Step](#next-step)
 
 
 # PREREQUISITE
@@ -57,3 +61,7 @@
 ![](https://github.com/MsaasAPI/API/blob/master/Java/Images/051.png)
 
 7. Now, you are ready to proceed to coding.
+
+
+# NEXT STEP
+1. Now you are ready to install and run the [sample application](https://github.com/MsaasAPI/API/wiki/Java-VS-Code-Case-API-Sample-Application).
