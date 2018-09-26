@@ -1,9 +1,15 @@
+| [⏮API Prev](https://github.com/MsaasAPI/API/wiki/Java-VS-Code-Case-API-Sample-Application) | [API Next⏭](https://github.com/MsaasAPI/API/wiki/Get-Started-with-Skeleton-Project) |
+| --- | --- |
+
+
 📑This list is NOT intended to be exhaustive.📑
 # CONTENTS
 + [Dependency Resolution Issue](#dependency-resolution-issue)  
 + [GIT Detached HEAD](#git-detached-head)
 + [Log4j StaticLoggerBinder Loading Warnings](#log4j-staticloggerbinder-loading-warnings)
 + [Logger Appenders Not Found](#logger-appenders-not-found)
++ [Next Step] *<sup>optional</sup>*
+
 
 # COMMON ISSUES
 ### Dependency Resolution Issue
@@ -95,3 +101,5 @@
     ```
 
 
+# NEXT STEP
+1. *<sup>optional</sup>* In case interested, [Start Java Project from Scratch](https://github.com/MsaasAPI/API/wiki/Get-Started-with-Skeleton-Project) might be useful for the reader to start a brand new Java project in VS Code.
