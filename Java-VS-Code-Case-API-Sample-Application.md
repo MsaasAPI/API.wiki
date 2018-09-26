@@ -6,7 +6,7 @@
 + [Prerequisite](#prerequisite)  
 + [Install Demo02](#install-demo02)
 + [Demo02 Anatomy](#demo02-anatomy)
-+ [Next Step](#next-step)
++ [Next Step](#next-step) *<sup>optional</sup>*
 
 
 # PREREQUISITE
