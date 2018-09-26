@@ -1,7 +1,12 @@
+| [⏮API Prev](https://github.com/MsaasAPI/API/wiki/Set-up-SSL-Keystore-for-Java-Case-API-Application) | [API Next⏭](https://github.com/MsaasAPI/API/wiki/Java-VS-Code-Case-API-Troubleshooting) |
+| --- | --- |
+
+
 # CONTENTS
 + [Prerequisite](#prerequisite)  
 + [Install Demo02](#install-demo02)
 + [Demo02 Anatomy](#demo02-anatomy)
++ [Next Step](#next-step)
 
 
 # PREREQUISITE
@@ -51,3 +56,6 @@
 11. Press **F5** key to launch the debugger. During the first-time launch, select **Java** for the following pop-up query if prompted.
 ![](https://github.com/MsaasAPI/API/blob/master/Java/Images/030.png)
 
+
+# NEXT STEP
+1. *<sup>optional</sup>* The [Troubleshooting](https://github.com/MsaasAPI/API/wiki/Java-VS-Code-Case-API-Troubleshooting) wiki page collects some common issues which the reader might find useful.
