@@ -9,8 +9,8 @@
 + [Get Started](https://github.com/MsaasAPI/API/wiki/Get-Started-with-VS-Code-for-Java)
 + [Set Up Keystore](https://github.com/MsaasAPI/API/wiki/Set-up-SSL-Keystore-for-Java-Case-API-Application)
 + [Sample App](https://github.com/MsaasAPI/API/wiki/Java-VS-Code-Case-API-Sample-Application)
-+ [Start from Scratch](https://github.com/MsaasAPI/API/wiki/Get-Started-with-Skeleton-Project) <sup>*optional*</sup>
 + [Troubleshooting](https://github.com/MsaasAPI/API/wiki/Java-VS-Code-Case-API-Troubleshooting)
++ [Start from Scratch](https://github.com/MsaasAPI/API/wiki/Get-Started-with-Skeleton-Project) <sup>*optional*</sup>
 
 # NODEJS
 #### VS Code
