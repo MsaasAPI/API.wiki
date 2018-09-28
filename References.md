@@ -49,6 +49,7 @@
 + [MSaas API Swagger Documentation](https://msegksdev.trafficmanager.net/swagger/ui/index?sapId=2e12ea69-0884-9b66-8431-13094bcbe81e#!/Cases)
 
 ## POSTMAN
++ [Browser HAR Logging Guide](https://confluence.atlassian.com/kb/generating-har-files-and-analysing-web-requests-720420612.html)
 + [HTTP Response Status Codes](https://developer.mozilla.org/en-US/docs/Web/HTTP/Status)
 + [JWT Authentication with Postman](https://developer.sallinggroup.com/api-reference#guides-jwt-authentication-in-postman) 
 + [Postman Collection](https://www.getpostman.com/collection)
