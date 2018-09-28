@@ -16,6 +16,7 @@
 
 ## C#
 + [Documentation Comments](https://docs.microsoft.com/en-us/dotnet/csharp/codedoc)
++ [Fluent Builder Tutorial](http://www.stefanoricciardi.com/2010/04/14/a-fluent-builder-in-c/)
 
 ## GIT
 + [Pro GIT](https://git-scm.com/book/tr/v2) <sup>*free ebook*</sup>
