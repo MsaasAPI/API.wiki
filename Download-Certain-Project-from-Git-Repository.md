@@ -1,3 +1,13 @@
+# CONTENTS
++ [Motivation](#motivation)
++ [Approaches](#approaches)
+
+
+# MOTIVATION
+Due to the way the repository is structured, when downloading the entire [API](https://github.com/msaasapi/api) or [SB](https://github.com/msaasapi/sb) repository, multiple projects in other languages and irrelevant images are all downloaded in one bundle. The size can exceed 100 MB. Therefore, it might be worthwhile to consider the following approaches to selectively download the exact project folder within the repository.
+
+
+# APPROACHES
 1. There are multiple approaches to accomplish this:
     + Download entire repository: Navigate to [repository home page](https://github.com/MsaasAPI/API), and then click **Clone or download** button to download entire folder. This is NOT advisable due to its huge size (containing many images for wiki pages and projects in multiple programming languages. 
     ![](https://github.com/MsaasAPI/API/blob/master/Java/Images/057.png)
