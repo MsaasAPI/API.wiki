@@ -100,7 +100,7 @@
     ```
     ![](https://github.com/MsaasAPI/API/blob/master/Java/Images/025.png)
 
-12. *(optional)* If your JRE version is newer, consider setting to [higher Java Compiler Compliance level](https://www.eclipse.org/eclipse/news/4.8/jdt.php#Java10) than 1.8 to avoid compilation warning like *The compiler compliance for JRE 10 is used*, although it is optional.
+12. <sup>*optional*</sup> If your JRE version is newer, consider setting to [higher Java Compiler Compliance level](https://www.eclipse.org/eclipse/news/4.8/jdt.php#Java10) than 1.8 to avoid compilation warning like *The compiler compliance for JRE 10 is used*, although it is optional.
     ```
     <properties>
     <maven.compiler.source>9</maven.compiler.source>
@@ -142,7 +142,7 @@
 18. Verify the *Hello World!* message appears on the *[Debug Console](https://code.visualstudio.com/Docs/editor/debugging#_debug-console-repl)*.
 ![](https://github.com/MsaasAPI/API/blob/master/Java/Images/031.png)
 
-19. *(optional)* When launching console application in debug mode, there are three [console options](https://code.visualstudio.com/docs/editor/debugging#_launchjson-attributes) 1. internalConsole, 2. integratedTerminal, or 3. externalTerminal. This can be configured in *launch.json*. As seen below, there are two debug launch modes, each with its own console option. For consistency, consider assign same option for both launch modes.
+19. <sup>*optional*</sup> When launching console application in debug mode, there are three [console options](https://code.visualstudio.com/docs/editor/debugging#_launchjson-attributes) 1. internalConsole, 2. integratedTerminal, or 3. externalTerminal. This can be configured in *launch.json*. As seen below, there are two debug launch modes, each with its own console option. For consistency, consider assign same option for both launch modes.
 ![](https://github.com/MsaasAPI/API/blob/master/Java/Images/032.png)
     + Internal Console:
     ![](https://github.com/MsaasAPI/API/blob/master/Java/Images/033.png)    
