@@ -8,7 +8,8 @@
 + [GIT Detached HEAD](#git-detached-head)
 + [Log4j StaticLoggerBinder Loading Warnings](#log4j-staticloggerbinder-loading-warnings)
 + [Logger Appenders Not Found](#logger-appenders-not-found)
-+ [Next Step] *<sup>optional</sup>*
++ [Classpath Is Incomplete](#classpath-is-incomplete)
++ [Next Step](#next-step) *<sup>optional</sup>*
 
 
 # COMMON ISSUES
@@ -99,6 +100,15 @@
     import org.apache.log4j.BasicConfigurator;
     BasicConfigurator.configure();
     ```
+
+
+# CLASSPATH IS INCOMPLETE
++ [Symptom](https://github.com/redhat-developer/vscode-java/wiki/%22Classpath-is-incomplete%22-warning): When running console debugger (or simply open Program.java or App.java), the following warning appears.
+    ```
+    Classpath is incomplete. Only syntax errors will be reported.
+    ```
+    ![](https://user-images.githubusercontent.com/148698/37247458-ac9336c8-2480-11e8-85fa-f80ee427b268.png)
++ Suggestions: If this happens after following [this wiki page](https://github.com/MsaasAPI/API/wiki/Get-Started-with-Skeleton-Project) to set up a skeleton project, it is possible some step(s) is missing, especially if the first two steps of [Configure Project](https://github.com/MsaasAPI/API/wiki/Get-Started-with-Skeleton-Project#configure-skeleton-project) is missing. Cleanest approach might be start over the project initialization process.
 
 
 # NEXT STEP
