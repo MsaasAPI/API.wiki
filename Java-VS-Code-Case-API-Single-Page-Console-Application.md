@@ -12,7 +12,7 @@
 
 
 # INSTALL DEMO01
-1. Download the [project source code](https://github.com/MsaasAPI/API/tree/master/Java/Demo01) by [partially downloading the repository](https://github.com/MsaasAPI/API/wiki/Download-Certain-Project-from-Git-Repository) <sup>advisable</sup> or by downloading the entire [API repository](https://github.com/MsaasAPI/API) <sup>not advisable</sup>.
+1. Download the [project source code](https://github.com/MsaasAPI/API/tree/master/Java/Demo01) by [partially downloading the repository](https://github.com/MsaasAPI/API/wiki/Download-Certain-Project-from-Git-Repository) <sup>*advisable*</sup> or by downloading the entire [API repository](https://github.com/MsaasAPI/API) <sup>*not advisable*</sup>.
 
 2. Unzip/Extract the folder.
 
