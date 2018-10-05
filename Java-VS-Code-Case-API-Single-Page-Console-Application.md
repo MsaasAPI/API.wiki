@@ -16,7 +16,7 @@
 
 2. Unzip/Extract the folder.
 
-3. Open VS Code. Then open the project folder by either a. click Open Folder button, b. hotkey **Ctrl K** + **Ctrl O**, or c. **File** > **Open Folder…**.
+3. Open VS Code. Then open the project folder by either a. clicking Open Folder button, b. hotkey **Ctrl K** + **Ctrl O**, or c. **File** > **Open Folder…**.
 ![](https://github.com/MsaasAPI/API/blob/master/Java/Images/008.png)
 ![](https://github.com/MsaasAPI/API/blob/master/Java/Images/009.png)
 
