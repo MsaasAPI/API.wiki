@@ -30,7 +30,7 @@
 5. The Integrated Terminal shall appear at the bottom right corner. Note that there are [several shells available](https://code.visualstudio.com/docs/editor/integrated-terminal#_configuration): *Windows Command Line*, *PowerShell*, *Bash*, and *Git Bash*, which may be specified in [User Settings](https://code.visualstudio.com/docs/getstarted/settings).
 ![](https://github.com/MsaasAPI/API/blob/master/Java/Images/012.png)
 
-6. Run the following command based on the [prescribed template](https://stackoverflow.com/questions/46671308/how-to-create-a-java-maven-project-that-works-in-visual-studio-code/46727175#46727175) to create a new Maven project.
+6. Run the following command based on the [prescribed template](https://stackoverflow.com/questions/46671308/how-to-create-a-java-maven-project-that-works-in-visual-studio-code/46727175#46727175) to create a new Maven console project.  For other type of projects, see [Maven Archetype](https://maven.apache.org/guides/introduction/introduction-to-archetypes.html) page for alternative DarchetypeArtifcactId values.
 ![](https://github.com/MsaasAPI/API/blob/master/Java/Images/013.png)
 
     ```
