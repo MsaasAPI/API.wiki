@@ -36,6 +36,7 @@
 + [Keytool - Import *pfx into keystore](https://stackoverflow.com/a/4714112)
 + [Keytool - Key and Certificate Management Tool](https://docs.oracle.com/javase/7/docs/technotes/tools/solaris/keytool.html)
 + [Keytool - Oracle Keytool References](https://docs.oracle.com/javase/10/tools/keytool.htm#JSWOR-GUID-5990A2E4-78E3-47B7-AE75-6D1826259549)
++ [Maven Archetype List](https://maven.apache.org/guides/introduction/introduction-to-archetypes.html)
 + [On pom.xml](https://maven.apache.org/guides/introduction/introduction-to-the-pom.html)
 
 ## JavaScript
