@@ -76,6 +76,7 @@
 ## VS Code
 + [Debugging](https://code.visualstudio.com/Docs/editor/debugging)
 + [Java Troubleshooting by RedHat Developer](https://github.com/redhat-developer/vscode-java/wiki/Troubleshooting)
++ [Java Web App Get Started](https://code.visualstudio.com/docs/java/java-tutorial)
 + [Official Get Started with C#](https://code.visualstudio.com/docs/languages/csharp)
 + [Official Get Started with Java](https://code.visualstudio.com/docs/languages/java)
 + [Official Get Started with JavaScript](https://code.visualstudio.com/docs/languages/javascript)
