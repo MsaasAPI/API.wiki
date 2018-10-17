@@ -38,6 +38,7 @@
 + [Keytool - Oracle Keytool References](https://docs.oracle.com/javase/10/tools/keytool.htm#JSWOR-GUID-5990A2E4-78E3-47B7-AE75-6D1826259549)
 + [Maven Archetype List](https://maven.apache.org/guides/introduction/introduction-to-archetypes.html)
 + [On pom.xml](https://maven.apache.org/guides/introduction/introduction-to-the-pom.html)
++ [Spring MVC Showcase Project](https://github.com/spring-projects/spring-mvc-showcase)
 
 ## JavaScript
 + [Documentation Comments](http://usejsdoc.org/)
